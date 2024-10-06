@@ -98,6 +98,7 @@ Insights learned, future speculation.  Utilize the [discussion on future directi
 * Can we produce interesting examples of irreducible implications EquationX -> EquationY (no intermediate EquationZ can interpose)
 * Degree of satisfiability results, e.g., if a central groupoid obeys the natural central groupoid axiom 99% of the time, is it a natural central groupoid?
 * Kisielewicz's question: does 5105 have any infinite models?
+* "Insight mining" the large corpus of automated proofs that have been generated.
 
 
 ## Acknowlegements
