@@ -25,7 +25,9 @@ Describe the Lean framework we used to formalize the project, covering technical
 * "Universe hell" issues
 * Additional verification (axiom checking, Leanchecker, etc.)
 
-## Workflow
+## Project management
+
+Shreyas Srinivas has volunteered to take the lead on this section.
 
 Discuss topics such as
 
