@@ -50,6 +50,7 @@ Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/eq
 
 Describe various sources of example magmas used in counterexamples.  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
 
+* Discuss semi-automated creation of finite counterexamples (as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Counterexamples.20by.20Enumerating.20Words.20in.20Quotient.20Magma))
 ## Metatheorems
 
 List some notable metatheorems (e.g., duality).
@@ -85,6 +86,8 @@ Discuss how the data was handled, and how it will be stored going forward
 ## Reflections
 
 Testimonies from individual participants (but perhaps this is more suited for a retrospective paper).  Utilize the [thoughts and reflections thread](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread).
+
+* Automation often overtook the rate of human progress, for instance in developing metatheorems.  Does this create an opportunity cost?  Raised as a possible discussion point [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions) by Zoltan Kocsis.
 
 ## Conclusions and future directions
 
