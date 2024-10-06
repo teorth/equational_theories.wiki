@@ -47,6 +47,10 @@ Describe various sources of example magmas used in counterexamples
 
 Describe various automated theorem provers deployed in the project, with some statistics on performance
 
+## AI-assisted contributions
+
+Right now not much - besides Claude assistance in coding front ends - but perhaps more will arise near the end of the project.
+
 ## User interface
 
 Describe visualizations and explorer tools
@@ -67,6 +71,12 @@ Testimonies from individual participants (but perhaps this is more suited for a 
 
 Insights learned, future speculation
 
+## Acknowlegements
+
+Can thank the broader Lean Zulip community, and many small contributions from anyone who for whatever reason did not wish to be listed as an author
+
 ## Appendix: author contributions
 
 List author contributions, possibly using the [CRediT categories](https://docs.google.com/document/d/1aJxrQXYHW5U6By3KEAHrx1Iho6ioeh3ohNsRMwsoGPM/edit#heading=h.bkwyjpjjzcq0) .  We may wish to elaborate on how we are interpreting each category at the beginning of the appendix, and possibly add subcategories to make more fine-grained distinctions.
+
+Also add affiliations and grant acknowledgments.
