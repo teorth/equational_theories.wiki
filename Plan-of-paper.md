@@ -68,6 +68,8 @@ Describe various automated theorem provers deployed in the project, with some st
 * More elementary substitutions
 * egg
 
+Any comparative study of semi-automated methods with fully automated ones?
+
 ## AI-assisted contributions
 
 Right now not much - besides Claude assistance in coding front ends - but perhaps more will arise near the end of the project.
