@@ -1,67 +1,67 @@
-# Equation [1 `x = x`](https://teorth.github.io/equational_theories/implications/?1): the trivial law
+## Equation [1 `x = x`](https://teorth.github.io/equational_theories/implications/?1): the trivial law
 
 This is the weakest law, satisfied by all magmas.  No other law is equivalent to this law.
 
-# Equation [2 `x = y`](https://teorth.github.io/equational_theories/implications/?2): the singleton law
+## Equation [2 `x = y`](https://teorth.github.io/equational_theories/implications/?2): the singleton law
 
 This is the strongest law, satisfied only by the trivial magmas: the singleton and empty magmas. Many laws are equivalent to this law; informally, they are so ``overdetermined'' that they can only be satisfied by trivial magmas.
 
-# Equations [14 `x = y ◇ (x ◇ y)`](https://teorth.github.io/equational_theories/implications/?14), [29 `x = (y ◇ x) ◇ y`](https://teorth.github.io/equational_theories/implications/?29): 2001 Putnam laws
+## Equations [14 `x = y ◇ (x ◇ y)`](https://teorth.github.io/equational_theories/implications/?14), [29 `x = (y ◇ x) ◇ y`](https://teorth.github.io/equational_theories/implications/?29): 2001 Putnam laws
 
 Problem A1 of the 2001 Putnam asked to show (in our language) that [Equation 14 implies Equation 29](https://teorth.github.io/equationl_theories/blueprint/sect0004.html#14_implies_29).
 
-# Equation [43 `x ◇ y = y ◇ x`](https://teorth.github.io/equational_theories/implications/?43): the commutative law
+## Equation [43 `x ◇ y = y ◇ x`](https://teorth.github.io/equational_theories/implications/?43): the commutative law
 
 One of the most famous laws in all of algebra.
 
-# Equation [46 `x ◇ y = z ◇ w`](https://teorth.github.io/equational_theories/implications/?46): the constant law
+## Equation [46 `x ◇ y = z ◇ w`](https://teorth.github.io/equational_theories/implications/?46): the constant law
 
 A very strong law, that makes the entire multiplication table constant.
 
-# Equation [168 `x = (y ◇ x) ◇ (x ◇ z)`](https://teorth.github.io/equational_theories/implications/?168): the central groupoid law
+## Equation [168 `x = (y ◇ x) ◇ (x ◇ z)`](https://teorth.github.io/equational_theories/implications/?168): the central groupoid law
 
 This law defines central groupoids, which are magmas with some interesting combinatorial structure.  For instance, all finite central groupoids have a cardinality that is necessarily a square number.  [This paper of Knuth](https://teorth.github.io/equational_theories/blueprint/sect0014.html#knuth) establishes many of the basic properties of these objects.
 
-# Equations [381 `x ◇ y = (x ◇ z) ◇ y`](https://teorth.github.io/equational_theories/implications/?381), [3722 `x ◇ y = (x ◇ y) ◇ (x ◇ y)`](https://teorth.github.io/equational_theories/implications/?3722), [3744 `x ◇ y = (x ◇ z) ◇ (w ◇ y)`](https://teorth.github.io/equational_theories/implications/?3744): 1978 Putnam laws
+## Equations [381 `x ◇ y = (x ◇ z) ◇ y`](https://teorth.github.io/equational_theories/implications/?381), [3722 `x ◇ y = (x ◇ y) ◇ (x ◇ y)`](https://teorth.github.io/equational_theories/implications/?3722), [3744 `x ◇ y = (x ◇ z) ◇ (w ◇ y)`](https://teorth.github.io/equational_theories/implications/?3744): 1978 Putnam laws
 
 Problem A4 of the 1978 Putnam asked to show (in our language) that [Equation 3744 implies Equations 3722 and 381](https://teorth.github.io/equational_theories/blueprint/sect0004.html#3744_implies_3722_381).
 
-# Equation [387 `x ◇ y = (y ◇ y) ◇ x`](https://teorth.github.io/equational_theories/implications/?387): a law from MathOverflow
+## Equation [387 `x ◇ y = (y ◇ y) ◇ x`](https://teorth.github.io/equational_theories/implications/?387): a law from MathOverflow
 
 [This response by pastebee](https://mathoverflow.net/a/450905/766) to a [MathOverflow question](https://mathoverflow.net/questions/450890/is-there-an-identity-between-the-commutative-identity-and-the-constant-identity) established that there was an equational law strictly between the constant law 46 and the commutative law 43, namely Equation 387.
 
-# Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
+## Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
 
 It was shown [by Mendelsohn and Padmanabhan](https://teorth.github.io/equational_theories/blueprint/sect0014.html#mendelsohn-padmanabhan) that [this law characterizes abelian groups of exponent 2](https://teorth.github.io/equational_theories/blueprint/sect0004.html#1571_impl).
 
-# Equation [1689 `x = (y ◇ x) ◇ ((x ◇ z) ◇ z)`](https://teorth.github.io/equational_theories/implications/?1689): a non-trivially singleton law
+## Equation [1689 `x = (y ◇ x) ◇ ((x ◇ z) ◇ z)`](https://teorth.github.io/equational_theories/implications/?1689): a non-trivially singleton law
 
 This law was [identified by Kisielewicz](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz2) as a law that collapses to the singleton law 2, but all known proofs are [surprisingly lengthy](https://teorth.github.io/equational_theories/blueprint/sect0004.html#1689_equiv_2).
 
-# Equation [4512 `x ◇ (y ◇ z) = (x ◇ y) ◇ z`](https://teorth.github.io/equational_theories/implications/?4512): the associative law
+## Equation [4512 `x ◇ (y ◇ z) = (x ◇ y) ◇ z`](https://teorth.github.io/equational_theories/implications/?4512): the associative law
 
 One of the most famous laws in all of algebra.
 
-# Equations [3588 `x ◇ y = z ◇ ((x ◇ y) ◇ z)`](https://teorth.github.io/equational_theories/implications/?3588), [3994 `x ◇ y = (z ◇ (x ◇ y)) ◇ z`](https://teorth.github.io/equational_theories/implications/?3944): An Austin pair
+## Equations [3588 `x ◇ y = z ◇ ((x ◇ y) ◇ z)`](https://teorth.github.io/equational_theories/implications/?3588), [3994 `x ◇ y = (z ◇ (x ◇ y)) ◇ z`](https://teorth.github.io/equational_theories/implications/?3944): An Austin pair
 
 It was shown as part of this project that Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm).
 
-# Equation 5105 `x = y ◇ (y ◇ (y ◇ (x ◇ (z ◇ y))))`: A conjectural Austin law
+## Equation 5105 `x = y ◇ (y ◇ (y ◇ (x ◇ (z ◇ y))))`: A conjectural Austin law
 
 An Austin law is a law which has infinite models, but no non-trivial finite models.  [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz2) that [this law has no non-trivial finite models](https://teorth.github.io/equational_theories/blueprint/sect0002.html#5105-nontrivial), but it remains open whether there is an infinite model.
 
-# Equation 28393 `x = (((x ◇ x) ◇ x) ◇ y) ◇ (x ◇ z)`: An Austin law
+## Equation 28393 `x = (((x ◇ x) ◇ x) ◇ y) ◇ (x ◇ z)`: An Austin law
 
 [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz2) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/sect0002.html#kis-thm2).  He also showed there is no shorter Austin law.
 
-# Equation ??? `x = y ◇ ((z ◇ x) ◇ w) ◇ (x ◇ w)`: the natural central groupoid law
+## Equation ??? `x = y ◇ ((z ◇ x) ◇ w) ◇ (x ◇ w)`: the natural central groupoid law
 
 It was shown [by Knuth](https://teorth.github.io/equational_theories/blueprint/sect0014.html#knuth) that [this law characterizes](https://teorth.github.io/equational_theories/blueprint/sect0004.html#natural-central-groupoid) "natural central groupoids", which, up to isomorphisms, are Cartesian squares `S × S` with magma operation `(a,b) ∘ (c,d) = (b,c)`. These are special cases of central groupoids (Equation 168).
 
-# Equation 374794 `x = (((y ◇ y) ◇ y) ◇ x) ◇ ((y ◇ y) ◇ z)`: An Austin law
+## Equation 374794 `x = (((y ◇ y) ◇ y) ◇ x) ◇ ((y ◇ y) ◇ z)`: An Austin law
 
 It was shown [by Kisielewicz](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/sect0002.html#kis-thm).
 
-# Equation ??? `x = y ◇ ((x ◇ y) ◇ y) ◇ (x ◇ (z ◇ y))`: the Sheffer stroke law
+## Equation ??? `x = y ◇ ((x ◇ y) ◇ y) ◇ (x ◇ (z ◇ y))`: the Sheffer stroke law
 
 It was shown [by McCune, Veroff, Fitelson, Harris, Feist, and Wos](https://teorth.github.io/equational_theories/blueprint/sect0014.html#mccune_et_al) that [this law defines](https://teorth.github.io/equational_theories/blueprint/sect0004.html#sheffer) the [Sheffer stroke](https://en.wikipedia.org/wiki/Sheffer_stroke).
