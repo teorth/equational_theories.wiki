@@ -50,13 +50,13 @@ It was shown as part of this project that Equation 3944 implies Equation 3588 [f
 
 An Austin law is a law which has infinite models, but no non-trivial finite models.  [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz2) that [this law has no non-trivial finite models](https://teorth.github.io/equational_theories/blueprint/sect0002.html#5105-nontrivial), but it remains open whether there is an infinite model.
 
+## Equation 26302 `x = (y ◇ ((z ◇ x) ◇ w)) ◇ (x ◇ w)`: the natural central groupoid law
+
+It was shown [by Knuth](https://teorth.github.io/equational_theories/blueprint/sect0014.html#knuth) that [this law characterizes](https://teorth.github.io/equational_theories/blueprint/sect0004.html#natural-central-groupoid) "natural central groupoids", which, up to isomorphisms, are Cartesian squares `S × S` with magma operation `(a,b) ∘ (c,d) = (b,c)`. These are special cases of central groupoids (Equation 168).
+
 ## Equation 28393 `x = (((x ◇ x) ◇ x) ◇ y) ◇ (x ◇ z)`: An Austin law
 
 [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz2) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/sect0002.html#kis-thm2).  He also showed there is no shorter Austin law.
-
-## Equation ??? `x = y ◇ ((z ◇ x) ◇ w) ◇ (x ◇ w)`: the natural central groupoid law
-
-It was shown [by Knuth](https://teorth.github.io/equational_theories/blueprint/sect0014.html#knuth) that [this law characterizes](https://teorth.github.io/equational_theories/blueprint/sect0004.html#natural-central-groupoid) "natural central groupoids", which, up to isomorphisms, are Cartesian squares `S × S` with magma operation `(a,b) ∘ (c,d) = (b,c)`. These are special cases of central groupoids (Equation 168).
 
 ## Equation 374794 `x = (((y ◇ y) ◇ y) ◇ x) ◇ ((y ◇ y) ◇ z)`: An Austin law
 
