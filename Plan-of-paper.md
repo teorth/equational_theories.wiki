@@ -48,12 +48,16 @@ Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/eq
 
 ## Finite magmas and other sources of counterexamples
 
-Describe various sources of example magmas used in counterexamples.  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
+Describe various sources of example magmas used in counterexamples, including the ones listed [here](https://teorth.github.io/equational_theories/blueprint/sect0005.html).  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
 
 * Discuss semi-automated creation of finite counterexamples (as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Counterexamples.20by.20Enumerating.20Words.20in.20Quotient.20Magma))
+* Also note some "negative results" - classes of finite magmas that did not yield many additional refutations, e.g. commutative 5x5 magmas.
+
+Discuss computational and memory efficiencies needed to brute force over extremely large sets of magmas.
+
 ## Metatheorems
 
-List some notable metatheorems (e.g., duality).
+List some notable metatheorems (e.g., duality).  Also include metatheorems that did not mature in time for deployment before the automated tools resolved most implications.  They could still be useful for future researchers!
 
 ## Automated theorem proving
 
