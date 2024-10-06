@@ -1,0 +1,65 @@
+## Author list
+
+This should be alphabetical (but see Appendix).
+
+## Introduction
+
+### Magmas and equational laws
+
+Introduce the key definitions, list some past results
+
+### Equational Theories Project
+
+Describe the initial aims and history of the project
+
+### Results
+
+List new mathematical results established by the project
+
+## Formal foundations
+
+Describe the Lean framework we used to formalize the project, covering technical issues such as
+
+* `Magma` operation symbol issues
+* Syntax (`LawX`) versus semantics (`EquationX`)
+* "Universe hell" issues
+* Additional verification (axiom checking, Leanchecker, etc.)
+
+## Workflow
+
+Discuss topics such as
+
+* Github issue management
+* Use of continuous integration
+* Use of blueprint
+* Use of Lean Zulip
+
+Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/equational_theories/actions/metrics/usage
+
+## Finite magmas and other sources of counterexamples
+
+Describe various sources of example magmas used in counterexamples
+
+## Automated theorem proving
+
+Describe various automated theorem provers deployed in the project, with some statistics on performance
+
+## User interface
+
+Describe visualizations and explorer tools
+
+## Statistics and experiments
+
+Data analysis of the implication graph
+
+## Data management
+
+Discuss how the data was handled, and how it will be stored going forward
+
+## Conclusions and future directions
+
+Insights learned, future speculation
+
+## Appendix: author contributions
+
+List author contributions, possibly using the [CRediT categories](https://docs.google.com/document/d/1aJxrQXYHW5U6By3KEAHrx1Iho6ioeh3ohNsRMwsoGPM/edit#heading=h.bkwyjpjjzcq0) 
