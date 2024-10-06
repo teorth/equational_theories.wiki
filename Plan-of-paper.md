@@ -85,6 +85,8 @@ Data analysis of the implication graph
 * Mention the long chain 2 => 5 => 2499 => 2415 => 238 => 2716 => 28 => 2973 => 270 => 3 => 3715 => 375 => 359 => 4065 => 1 (discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/visualization.20of.20graph.20closure)).
 * What are the "most difficult" implications?
 
+Is there a way to generate a standard test set of implication problems of various difficulty levels?  Can one then use this to benchmark various automated and semi-automated methods?
+
 ## Data management
 
 Discuss how the data was handled, and how it will be stored going forward
@@ -105,6 +107,7 @@ Insights learned, future speculation.  Utilize the [discussion on future directi
 * Degree of satisfiability results, e.g., if a central groupoid obeys the natural central groupoid axiom 99% of the time, is it a natural central groupoid?
 * Kisielewicz's question: does 5105 have any infinite models?
 * "Insight mining" the large corpus of automated proofs that have been generated.
+* How machine-learnable is the implication graph?  
 
 
 ## Acknowlegements
