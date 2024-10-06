@@ -87,7 +87,14 @@ Testimonies from individual participants (but perhaps this is more suited for a 
 
 ## Conclusions and future directions
 
-Insights learned, future speculation.  Utilize the [discussion on future directions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions).
+Insights learned, future speculation.  Utilize the [discussion on future directions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions). Some ideas from that list:
+
+* A database of triple implications (EquationX and EquationY imply EquationZ)
+* Are there any equational laws that have no non-trivial finite models, but have [surjunctive](https://en.wikipedia.org/wiki/Surjunctive_group) models?
+* Can we produce interesting examples of irreducible implications EquationX -> EquationY (no intermediate EquationZ can interpose)
+* Degree of satisfiability results, e.g., if a central groupoid obeys the natural central groupoid axiom 99% of the time, is it a natural central groupoid?
+* Kisielewicz's question: does 5105 have any infinite models?
+
 
 ## Acknowlegements
 
