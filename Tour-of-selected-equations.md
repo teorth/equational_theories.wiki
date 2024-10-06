@@ -30,7 +30,7 @@ Problem A4 of the 1978 Putnam asked to show (in our language) that [Equation 374
 
 [This response by pastebee](https://mathoverflow.net/a/450905/766) to a [MathOverflow question](https://mathoverflow.net/questions/450890/is-there-an-identity-between-the-commutative-identity-and-the-constant-identity) established that there was an equational law strictly between the constant law 46 and the commutative law 43, namely Equation 387.
 
-# Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`]((https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
+# Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
 
 It was shown [by Mendelsohn and Padmanabhan](https://teorth.github.io/equational_theories/blueprint/sect0014.html#mendelsohn-padmanabhan) that [this law characterizes abelian groups of exponent 2](https://teorth.github.io/equational_theories/blueprint/sect0004.html#1571_impl).
 
@@ -42,7 +42,7 @@ This law was [identified by Kisielewicz](https://teorth.github.io/equational_the
 
 One of the most famous laws in all of algebra.
 
-# Equations [3588 `x ◇ y = z ◇ ((x ◇ y) ◇ z)`](https://teorth.github.io/equational_theories/implications/?3588), [3994 `x ◇ y = (z ◇ (x ◇ y)) ◇ z`]((https://teorth.github.io/equational_theories/implications/?3944): An Austin pair
+# Equations [3588 `x ◇ y = z ◇ ((x ◇ y) ◇ z)`](https://teorth.github.io/equational_theories/implications/?3588), [3994 `x ◇ y = (z ◇ (x ◇ y)) ◇ z`](https://teorth.github.io/equational_theories/implications/?3944): An Austin pair
 
 It was shown as part of this project that Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm).
 
