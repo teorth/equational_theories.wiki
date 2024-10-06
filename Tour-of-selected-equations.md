@@ -54,7 +54,7 @@ An Austin law is a law which has infinite models, but no non-trivial finite mode
 
 [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0014.html#Kisielewicz2) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/sect0002.html#kis-thm2).  He also showed there is no shorter Austin law.
 
-# Equation ??? `y ◇ ((z ◇ x) ◇ w) ◇ (x ◇ w)`: the natural central groupoid law
+# Equation ??? `x = y ◇ ((z ◇ x) ◇ w) ◇ (x ◇ w)`: the natural central groupoid law
 
 It was shown [by Knuth](https://teorth.github.io/equational_theories/blueprint/sect0014.html#knuth) that [this law characterizes](https://teorth.github.io/equational_theories/blueprint/sect0004.html#natural-central-groupoid) "natural central groupoids", which, up to isomorphisms, are Cartesian squares `S × S` with magma operation `(a,b) ∘ (c,d) = (b,c)`. These are special cases of central groupoids (Equation 168).
 
