@@ -75,6 +75,12 @@ Insights learned, future speculation
 
 Can thank the broader Lean Zulip community, and many small contributions from anyone who for whatever reason did not wish to be listed as an author
 
+## Appendix: proofs of theoretical results
+
+I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.
+
+* A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm)
+
 ## Appendix: author contributions
 
 List author contributions, possibly using the [CRediT categories](https://docs.google.com/document/d/1aJxrQXYHW5U6By3KEAHrx1Iho6ioeh3ohNsRMwsoGPM/edit#heading=h.bkwyjpjjzcq0) .  We may wish to elaborate on how we are interpreting each category at the beginning of the appendix, and possibly add subcategories to make more fine-grained distinctions.
