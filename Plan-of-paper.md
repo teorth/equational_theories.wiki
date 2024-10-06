@@ -48,7 +48,11 @@ Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/eq
 
 ## Finite magmas and other sources of counterexamples
 
-Describe various sources of example magmas used in counterexamples
+Describe various sources of example magmas used in counterexamples.  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
+
+## Metatheorems
+
+List some notable metatheorems (e.g., duality).
 
 ## Automated theorem proving
 
