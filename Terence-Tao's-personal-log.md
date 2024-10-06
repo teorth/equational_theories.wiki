@@ -70,7 +70,7 @@ I've set up branch protection, and have had to learn the discipline of having to
 
 We rolled out the first major refactor today - a change in the magma operation symbol to make the Lean code compile significantly faster. Hopefully there will not be too many secondary impacts of this simple, but rather broad, change.
 
-A [future research question](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions) was resolved by Daniel Weber : it is now established (and proven in Lean in [equational#244](https://github.com/teorth/equational_theories/pull/244)) that the implication Equation3994 -> Equation3588 is false, but that all counterexamples were infinite. This is an early example of the type of result that is enabled by this sort of systematic search, as this implication was flagged as a possible candidate via the Vampire run.
+A [future research question](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions) was resolved by Daniel Weber : it is now established (and proven in Lean in [#244](https://github.com/teorth/equational_theories/pull/244)) that the implication Equation3994 -> Equation3588 is false, but that all counterexamples were infinite. This is an early example of the type of result that is enabled by this sort of systematic search, as this implication was flagged as a possible candidate via the Vampire run.
 
 # Day 9 (Oct 4)
 
