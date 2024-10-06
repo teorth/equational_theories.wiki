@@ -1,0 +1,1 @@
+This page would point out some "equations of interest" among the ones studied in this project.
