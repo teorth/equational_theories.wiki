@@ -52,6 +52,11 @@ Describe various sources of example magmas used in counterexamples
 
 Describe various automated theorem provers deployed in the project, with some statistics on performance
 
+* Z3 prover
+* Vampire
+* More elementary substitutions
+* egg
+
 ## AI-assisted contributions
 
 Right now not much - besides Claude assistance in coding front ends - but perhaps more will arise near the end of the project.
