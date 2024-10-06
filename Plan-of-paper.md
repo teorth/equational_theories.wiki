@@ -83,11 +83,11 @@ Discuss how the data was handled, and how it will be stored going forward
 
 ## Reflections
 
-Testimonies from individual participants (but perhaps this is more suited for a retrospective paper).
+Testimonies from individual participants (but perhaps this is more suited for a retrospective paper).  Utilize the [thoughts and reflections thread](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread).
 
 ## Conclusions and future directions
 
-Insights learned, future speculation
+Insights learned, future speculation.  Utilize the [discussion on future directions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions).
 
 ## Acknowlegements
 
