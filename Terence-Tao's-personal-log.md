@@ -82,7 +82,7 @@ Soon we will have exhausted most of the low hanging fruit, and it seems we will 
 
 There are some interesting discussions over at [#Equational > Future directions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions) on how one can use the increasingly complete data we have to explore other questions in universal algebra, and also some nascent attempts to experimentally probe the graph for insights. I am hoping we identify some anomalous structures centered around some equational laws that are mathematically interesting, but have not received much attention in previous literature.
 
-I briefly mentioned this project in a recent interview (partially paywalled) at https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/
+I briefly mentioned this project in a recent interview (partially paywalled) at [the Atlantic](https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/).
 
 # Day 10 (Oct 5)
 
