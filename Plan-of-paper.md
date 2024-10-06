@@ -36,6 +36,7 @@ Discuss topics such as
 * Use of blueprint
 * Use of Lean Zulip
 * Mention that some forethought in setting up a Github organizational structure with explicit admin roles etc. may have had some advantages if we had done so in the planning stages of the project, but it was workable without this structure (the main issue is that a single person - Terry - had to be the one to perform various technical admin actions).
+
 Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/equational_theories/actions/metrics/usage
 
 ## Finite magmas and other sources of counterexamples
