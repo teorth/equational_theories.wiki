@@ -59,6 +59,8 @@ Describe visualizations and explorer tools
 
 Data analysis of the implication graph
 
+* Mention the long chain 2 => 5 => 2499 => 2415 => 238 => 2716 => 28 => 2973 => 270 => 3 => 3715 => 375 => 359 => 4065 => 1 (discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/visualization.20of.20graph.20closure)).
+
 ## Data management
 
 Discuss how the data was handled, and how it will be stored going forward
