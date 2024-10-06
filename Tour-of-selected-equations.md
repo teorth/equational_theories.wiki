@@ -8,7 +8,7 @@ This is the strongest law, satisfied only by the trivial magmas: the singleton a
 
 ## Equations [14 `x = y ◇ (x ◇ y)`](https://teorth.github.io/equational_theories/implications/?14), [29 `x = (y ◇ x) ◇ y`](https://teorth.github.io/equational_theories/implications/?29): 2001 Putnam laws
 
-Problem A1 of the 2001 Putnam asked to show (in our language) that [Equation 14 implies Equation 29](https://teorth.github.io/equationl_theories/blueprint/sect0004.html#14_implies_29).
+Problem A1 of the 2001 Putnam asked to show (in our language) that [Equation 14 implies Equation 29](https://teorth.github.io/equationl_theories/blueprint/sect0004.html#14_implies_29). In fact, the two laws are equivalent.
 
 ## Equation [43 `x ◇ y = y ◇ x`](https://teorth.github.io/equational_theories/implications/?43): the commutative law
 
