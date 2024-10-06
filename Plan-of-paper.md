@@ -56,6 +56,10 @@ Data analysis of the implication graph
 
 Discuss how the data was handled, and how it will be stored going forward
 
+## Reflections
+
+Testimonies from individual participants (but perhaps this is more suited for a retrospective paper).
+
 ## Conclusions and future directions
 
 Insights learned, future speculation
