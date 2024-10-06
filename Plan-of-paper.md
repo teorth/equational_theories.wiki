@@ -14,7 +14,9 @@ Describe the initial aims and history of the project
 
 ### Results
 
-List new mathematical results established by the project
+I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.  Proofs can be deferred to an appendix.
+
+* A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm)
 
 ## Formal foundations
 
@@ -89,9 +91,7 @@ Can thank the broader Lean Zulip community, and many small contributions from an
 
 ## Appendix: proofs of theoretical results
 
-I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.
-
-* A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm)
+Here we add the interesting proofs mentioned in the results section; for really routine proofs we can just refer to blueprint/lean.
 
 ## Appendix: author contributions
 
