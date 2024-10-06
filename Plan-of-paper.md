@@ -24,6 +24,11 @@ Describe the Lean framework we used to formalize the project, covering technical
 * Syntax (`LawX`) versus semantics (`EquationX`)
 * "Universe hell" issues
 * Additional verification (axiom checking, Leanchecker, etc.)
+* use of `conjecture` keyword
+
+### Contributions to Mathlib
+
+None yet, but presumably some of what we do is uploadable and should be mentioned.
 
 ## Project management
 
