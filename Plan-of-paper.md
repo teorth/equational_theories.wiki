@@ -27,11 +27,11 @@ Describe the Lean framework we used to formalize the project, covering technical
 
 ## Project management
 
-Shreyas Srinivas has volunteered to take the lead on this section.
+Shreyas Srinivas and Pietro Monticone have volunteered to take the lead on this section.
 
 Discuss topics such as
 
-* Github issue management
+* Github issue management 
 * Use of continuous integration
 * Use of blueprint
 * Use of Lean Zulip
