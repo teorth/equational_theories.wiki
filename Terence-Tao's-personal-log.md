@@ -100,5 +100,5 @@ Amusingly, a significant amount of progress was obtained mostly by fixing an acc
 
 We have started a [plan for the paper](https://github.com/teorth/equational_theories/wiki/Plan-of-paper), and had some [interesting discussions about authorship](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Authorship.2C.20Security.2C.20and.20Red.20Teaming.20Project.20vulnerabil.2E.2E.2E), with a tentative plan to use the [CRediT categories](https://docs.google.com/document/d/1aJxrQXYHW5U6By3KEAHrx1Iho6ioeh3ohNsRMwsoGPM/edit#heading=h.bkwyjpjjzcq0) (with our own interpretation and elaboration) in an appendix to list author's contributions.  We also discussed the possibility of attaching a second Github repository to this project to coordinate the writing, but not to attempt to make any significant changes to the organizational structure of the current repository.  (But if we were to do it all over again, we should probably have planned out the Github organizational structure and roles more thoughtfully.)
 
-
+Thanks to Vlad Tsyrklevich, we now have a second (experimental) visualization tool: [Graphiti](https://tsyrklevi.ch/graphiti/), that lets one explore portions of the graph displayed as a Hasse diagram.  Hopefully this will also get integrated nicely with our equation explorer to find an appealing way to understand the geometry of this space!
 
