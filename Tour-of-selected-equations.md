@@ -18,7 +18,7 @@ One of the most famous laws in all of algebra.
 
 A very strong law, that makes the entire multiplication table constant.
 
-## Equation [65 `x = y ◇ (x ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?65): A "village of indominitable Gauls"
+## Equation [65 `x = y ◇ (x ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?65): A "village of indomitable Gauls"
 
 This is one of the simplest equations for which several outgoing implications remain unresolved, see [this ongoing discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20Equation.20359).  One of the issues is that there seems to be a difference of behavior between the finite and infinite models of this equation.
 
