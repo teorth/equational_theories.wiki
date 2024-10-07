@@ -46,6 +46,8 @@ Discuss topics such as
 
 Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/equational_theories/actions/metrics/usage
 
+Also mention some early human-managed efforts ("outstanding tasks", manually generated Hasse diagram, etc.) which suffices for the first one or two days of the project but rapidly became unable to handle the scale of the project.
+
 ## Finite magmas and other sources of counterexamples
 
 Describe various sources of example magmas used in counterexamples, including the ones listed [here](https://teorth.github.io/equational_theories/blueprint/sect0005.html).  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
