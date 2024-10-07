@@ -39,9 +39,9 @@ Shreyas Srinivas and Pietro Monticone have volunteered to take the lead on this 
 Discuss topics such as
 
 * Project generation from [template](https://github.com/pitmonticone/LeanProject) (which will be extended with all the relevant project design and management lessons learnt during the development of this project)
-* Github issue management 
-* Use of continuous integration
-* Use of blueprint
+* Github issue management ([labels](https://github.com/teorth/equational_theories/labels), [task management dashboard](https://github.com/users/teorth/projects/1))
+* Use of continuous integration (project build, blueprint compilation, task status transition)
+* Use of blueprint 
 * Use of Lean Zulip (e.g. use of polls)
 
 Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/equational_theories/actions/metrics/usage
