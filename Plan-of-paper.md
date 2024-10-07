@@ -82,7 +82,7 @@ Describe various automated theorem provers deployed in the project, with some st
 * More elementary substitutions
 * egg
 
-Any comparative study of semi-automated methods with fully automated ones?
+Any comparative study of semi-automated methods with fully automated ones?  In principle the semi-automated approach could be more automated using a script or "agent" to call various theorem provers.  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/A.20magma.20of.20order.20.3C.2013.20-.20for.20Equation2531.3F).
 
 Draw upon the discussion [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20of.20Using.20ATPs) on the various ways of integrating ATPs with Lean.  This project primarily used the least integrated approach, "Option 3", as it was fastest and required no dependencies on the other contributors, but it also has drawbacks.
 
