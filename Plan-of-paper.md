@@ -44,7 +44,7 @@ Discuss topics such as
 * Github issue management ([labels](https://github.com/teorth/equational_theories/labels), [task management dashboard](https://github.com/users/teorth/projects/1))
 * Use of continuous integration (project build, blueprint compilation, task status transition)
 * Pre-push git hooks to save actions usage 
-* Use of blueprint 
+* Use of blueprint [small note, see #406: blueprint chapters should be given names for stable URLs)
 * Use of Lean Zulip (e.g. use of polls)
 
 Maybe give some usage statistics, e.g. drawing from https://github.com/teorth/equational_theories/actions/metrics/usage
