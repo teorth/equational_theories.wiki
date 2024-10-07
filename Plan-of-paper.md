@@ -8,6 +8,8 @@ This should be alphabetical (but see Appendix).
 
 Introduce the key definitions, list some past results
 
+Need to understand the state of the art of undecidability.  In particular, is it known that the `EquationX => Equation Y` problem for a single variable is undecidable in general?
+
 ### Equational Theories Project
 
 Describe the initial aims and history of the project
