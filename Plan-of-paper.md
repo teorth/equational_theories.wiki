@@ -99,7 +99,7 @@ Data analysis of the implication graph
 * Mention the long chain 2 => 5 => 2499 => 2415 => 238 => 2716 => 28 => 2973 => 270 => 3 => 3715 => 375 => 359 => 4065 => 1 (discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/visualization.20of.20graph.20closure)).
 * What are the "most difficult" implications?
 
-Is there a way to generate a standard test set of implication problems of various difficulty levels?  Can one then use this to benchmark various automated and semi-automated methods?
+Is there a way to generate a standard test set of implication problems of various difficulty levels?  Can one then use this to benchmark various automated and semi-automated methods?  Challenge: how does one automatically assign a difficulty level to a given (anti-)implication?
 
 ## Data management
 
