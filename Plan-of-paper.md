@@ -41,6 +41,7 @@ Discuss topics such as
 * Project generation from [template](https://github.com/pitmonticone/LeanProject) (which will be extended with all the relevant project design and management lessons learnt during the development of this project)
 * Github issue management ([labels](https://github.com/teorth/equational_theories/labels), [task management dashboard](https://github.com/users/teorth/projects/1))
 * Use of continuous integration (project build, blueprint compilation, task status transition)
+* Pre-push git hooks to save actions usage 
 * Use of blueprint 
 * Use of Lean Zulip (e.g. use of polls)
 
