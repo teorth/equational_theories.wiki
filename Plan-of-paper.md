@@ -22,7 +22,7 @@ I don't expect a large number of theoretically interesting results, but there ma
 
 ## Mathematical foundations
 
-Free magmas (including those relative to theories), completeness theorem, some abstract nonsense.  
+Free magmas (including those relative to theories), completeness theorem, some abstract nonsense.  Confluence (unique simplification)
 
 ## Formal foundations
 
