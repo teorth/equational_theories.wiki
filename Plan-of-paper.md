@@ -82,6 +82,8 @@ Describe various automated theorem provers deployed in the project, with some st
 
 Any comparative study of semi-automated methods with fully automated ones?
 
+Draw upon the discussion [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20of.20Using.20ATPs) on the various ways of integrating ATPs with Lean.  This project primarily used the least integrated approach, "Option 3", as it was fastest and required no dependencies on the other contributors, but it also has drawbacks.
+
 ## AI-assisted contributions
 
 Right now not much - besides Claude assistance in coding front ends - but perhaps more will arise near the end of the project.
