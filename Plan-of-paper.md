@@ -6,7 +6,7 @@ This should be alphabetical (but see Appendix).
 
 ### Magmas and equational laws
 
-Introduce the key definitions, list some past results
+Introduce the key definitions, list some past results.  Also mention OEIS sequences for number of equations with a given number of operations
 
 Need to understand the state of the art of undecidability.  In particular, is it known that the `EquationX => Equation Y` problem for a single variable is undecidable in general?
 
@@ -19,6 +19,10 @@ Describe the initial aims and history of the project
 I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.  Proofs can be deferred to an appendix.
 
 * A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm)
+
+## Mathematical foundations
+
+Free magmas (including those relative to theories), completeness theorem, some abstract nonsense.  
 
 ## Formal foundations
 
