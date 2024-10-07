@@ -38,6 +38,7 @@ Shreyas Srinivas and Pietro Monticone have volunteered to take the lead on this 
 
 Discuss topics such as
 
+* Project generation from [template](https://github.com/pitmonticone/LeanProject) (which will integrate all the relevant project design and management lessons learnt during the development of this project)
 * Github issue management 
 * Use of continuous integration
 * Use of blueprint
