@@ -18,6 +18,10 @@ One of the most famous laws in all of algebra.
 
 A very strong law, that makes the entire multiplication table constant.
 
+## Equation [65 `x = y ◇ (x ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?65): A "village of indominitable Gauls"
+
+This is one of the simplest equations for which several outgoing implications remain unresolved, see [this ongoing discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20Equation.20359).  One of the issues is that there seems to be a difference of behavior between the finite and infinite models of this equation.
+
 ## Equation [168 `x = (y ◇ x) ◇ (x ◇ z)`](https://teorth.github.io/equational_theories/implications/?168): the central groupoid law
 
 This law defines central groupoids, which are magmas with some interesting combinatorial structure.  For instance, all finite central groupoids have a cardinality that is necessarily a square number.  [This paper of Knuth](https://teorth.github.io/equational_theories/blueprint/sect0001.html#knuth) establishes many of the basic properties of these objects.
@@ -29,6 +33,10 @@ Problem A4 of the 1978 Putnam asked to show (in our language) that [Equation 374
 ## Equation [387 `x ◇ y = (y ◇ y) ◇ x`](https://teorth.github.io/equational_theories/implications/?387): a law from MathOverflow
 
 [This response by pastebee](https://mathoverflow.net/a/450905/766) to a [MathOverflow question](https://mathoverflow.net/questions/450890/is-there-an-identity-between-the-commutative-identity-and-the-constant-identity) established that there was an equational law strictly between the constant law 46 and the commutative law 43, namely Equation 387.
+
+## Equation [477 `x = y ◇ (x ◇ (y ◇ (y ◇ y)))`](https://teorth.github.io/equational_theories/implications/?477): a confluent law
+
+This law is a non-trivial example of a _confluent law_: a law in which every word has a unique shortest reduction using the law.  This makes it possible to easily determine which other equations are implied by this law, giving anti-implications that were not obtainable by other means.  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477).
 
 ## Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
 
@@ -54,14 +62,14 @@ An Austin law is a law which has infinite models, but no non-trivial finite mode
 
 It was shown [by Knuth](https://teorth.github.io/equational_theories/blueprint/sect0001.html#knuth) that [this law characterizes](https://teorth.github.io/equational_theories/blueprint/implications-chapter.html#natural-central-groupoid) "natural central groupoids", which, up to isomorphisms, are Cartesian squares `S × S` with magma operation `(a,b) ∘ (c,d) = (b,c)`. These are special cases of central groupoids (Equation 168).
 
-## Equation 28393 `x = (((x ◇ x) ◇ x) ◇ y) ◇ (x ◇ z)`: An Austin law
+## Equation 28770 `x = (((y ◇ y) ◇ y) ◇ x) ◇ (y ◇ z)`: An Austin law
 
 [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0001.html#Kisielewicz2) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#kis-thm2).  He also showed there is no shorter Austin law.
+
+## Equation 345169 `x = y ◇ ((x ◇ y) ◇ y) ◇ (x ◇ (z ◇ y))`: the Sheffer stroke law
+
+It was shown [by McCune, Veroff, Fitelson, Harris, Feist, and Wos](https://teorth.github.io/equational_theories/blueprint/sect0001.html#mccune_et_al) that [this law defines](https://teorth.github.io/equational_theories/blueprint/implications-chapter.html#sheffer) the [Sheffer stroke](https://en.wikipedia.org/wiki/Sheffer_stroke).
 
 ## Equation 374794 `x = (((y ◇ y) ◇ y) ◇ x) ◇ ((y ◇ y) ◇ z)`: An Austin law
 
 It was shown [by Kisielewicz](https://teorth.github.io/equational_theories/blueprint/sect0001.html#Kisielewicz) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#kis-thm).
-
-## Equation ??? `x = y ◇ ((x ◇ y) ◇ y) ◇ (x ◇ (z ◇ y))`: the Sheffer stroke law
-
-It was shown [by McCune, Veroff, Fitelson, Harris, Feist, and Wos](https://teorth.github.io/equational_theories/blueprint/sect0001.html#mccune_et_al) that [this law defines](https://teorth.github.io/equational_theories/blueprint/implications-chapter.html#sheffer) the [Sheffer stroke](https://en.wikipedia.org/wiki/Sheffer_stroke).
