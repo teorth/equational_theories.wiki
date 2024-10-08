@@ -35,6 +35,7 @@ Describe the Lean framework we used to formalize the project, covering technical
 * "Universe hell" issues
 * Additional verification (axiom checking, Leanchecker, etc.)
 * use of `conjecture` keyword
+* Use of namespaces to avoid collisions between contributions
 
 ### Contributions to Mathlib
 
