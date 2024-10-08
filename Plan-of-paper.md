@@ -14,6 +14,8 @@ Need to understand the state of the art of undecidability.  In particular, is it
 
 Describe the initial aims and history of the project
 
+Mention BusyBeaver challenge as a precursor
+
 ### Results
 
 I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.  Proofs can be deferred to an appendix.
@@ -63,6 +65,8 @@ Use of transitive reduction etc. to keep the Lean codebase manageable. Note that
 
 ### Other design considerations
 Explain what "trusting" lean really means in a large project. Highlight the kind of human issues that can interfere with this and how use of  tools like external checkers and PR reviews by people maintaining the projects still matters. Provide guidelines on good practices (such as  branch protection or watching out for spurious modifications in PRs, for example to the CI). Highlight the importance of following a proper process for discussing and accepting new tasks, avoiding overlaps etc. These issues are less likely to arise in projects with one clearly defined decision maker as in this case, and more likely to arise when the decision making has to be delegated to many maintainers.
+
+Note that despite the guarantees provided by Lean, non-Lean components still contained bugs.  For instance an off-by-one error in an ATP run created a large number of spurious conjectures, and some early implementations of duality reductions (external to Lean) were similarly buggy.  "Unit tests", e.g., checking conjectured outputs against Lean-validated outputs, or by theoretical results such as duality symmetry, were helpful, and the Equation Explorer visualization tool also helped human collaborators detect bugs.
 
 ## Finite magmas and other sources of counterexamples
 
