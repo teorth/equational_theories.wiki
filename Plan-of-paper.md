@@ -69,6 +69,8 @@ Explain what "trusting" lean really means in a large project. Highlight the kind
 
 Note that despite the guarantees provided by Lean, non-Lean components still contained bugs.  For instance an off-by-one error in an ATP run created a large number of spurious conjectures, and some early implementations of duality reductions (external to Lean) were similarly buggy.  "Unit tests", e.g., checking conjectured outputs against Lean-validated outputs, or by theoretical results such as duality symmetry, were helpful, and the Equation Explorer visualization tool also helped human collaborators detect bugs.
 
+Meta: documenting thoughts for the future record is quite valuable.  It would be extremely tedious to try to reconstruct real-time impressions long after the fact just from the github commit history and Zulip chat archive.
+
 ## Finite magmas and other sources of counterexamples
 
 Describe various sources of example magmas used in counterexamples, including the ones listed [here](https://teorth.github.io/equational_theories/blueprint/sect0005.html).  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
