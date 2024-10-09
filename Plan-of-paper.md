@@ -37,9 +37,15 @@ Describe the Lean framework we used to formalize the project, covering technical
 * use of `conjecture` keyword
 * Use of namespaces to avoid collisions between contributions
 
-### Contributions to Mathlib
+### Upstream contributions
+
+#### Mathlib
 
 None yet, but presumably some of what we do is uploadable and should be mentioned.
+
+#### LeanBlueprint 
+
+https://github.com/PatrickMassot/leanblueprint/pulls?q=is%3Apr+in%3Abody+EquationalTheories+
 
 ## Project management
 
