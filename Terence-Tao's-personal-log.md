@@ -126,7 +126,7 @@ Modern AI tools, so far, are the "[dog that didn't bark in the night](https://en
 
 # Day 14 (Oct 9)
 
-We have not yet set up an automated log of the dashboard stats, so I had been manually recording them on the front page, but I guess this is a better place to manually store them for now.
+We have [not yet set up](https://github.com/teorth/equational_theories/issues/171) an automated log of the dashboard stats, so I had been manually recording them on the front page, but I guess this is a better place to manually store them for now.
 
 Explicitly true: 30515.  Implicitly true: 8147764.  Explicitly false: 582132.  Implicitly false: 13272284.  No proof: 941.
 
