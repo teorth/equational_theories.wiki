@@ -16,6 +16,8 @@ Describe the initial aims and history of the project
 
 Mention BusyBeaver challenge as a precursor
 
+Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).
+
 ### Results
 
 I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.  Proofs can be deferred to an appendix.
