@@ -74,6 +74,8 @@ Mention that some forethought in setting up a Github organizational structure wi
 
 Use of transitive reduction etc. to keep the Lean codebase manageable. Note that the project is large enough that one cannot simply accept arbitrary amounts of Lean code into the codebase, as this could make compilation times explode.
 
+Technical debt issues, e.g., complications stemming from an early decision to make `Equations.lean` and `AllEquations.lean` the ground truth of equations for other analysis and visualization tools, leading to the need to refactor when `AllEquations.lean` had to be split up for performance reasons
+
 ### Other design considerations
 Explain what "trusting" lean really means in a large project. Highlight the kind of human issues that can interfere with this and how use of  tools like external checkers and PR reviews by people maintaining the projects still matters. Provide guidelines on good practices (such as  branch protection or watching out for spurious modifications in PRs, for example to the CI). Highlight the importance of following a proper process for discussing and accepting new tasks, avoiding overlaps etc. These issues are less likely to arise in projects with one clearly defined decision maker as in this case, and more likely to arise when the decision making has to be delegated to many maintainers.
 
