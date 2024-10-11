@@ -131,7 +131,7 @@ Is there a way to generate a standard test set of implication problems of variou
 
 ## Data management
 
-Discuss how the data was handled, and how it will be stored going forward
+Discuss how the data was handled, and how it will be stored going forward.  Upload to Zenodo?  mathbases.org?
 
 ## Reflections
 
