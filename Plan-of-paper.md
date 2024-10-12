@@ -16,6 +16,8 @@ Describe the initial aims and history of the project
 
 Mention BusyBeaver challenge as a precursor
 
+Contrast with "Polymath" projects
+
 Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).
 
 ### Results
