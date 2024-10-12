@@ -132,7 +132,7 @@ Explicitly true: 30515.  Implicitly true: 8147764.  Explicitly false: 582132.  I
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 197.  Implicitly false: 12.  No proof: 732.
+Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 197.  Implicitly false: 12.  No conjecture: 732.
 
 So, the progress is inching forward, mostly by formalizing more of the confluence constructions obtained previously, and recording the results of Vampire's saturation-based counterexamples as conjectures.  [It has been proposed](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Is.20it.20plausable.20that.20all.20remaining.20implications.20are.20false.3F) in fact that all outstanding implications are in fact false, though perhaps there are some implications left out there with enormous proofs that are too unusual to be picked up by automated theorem provers.
 
@@ -150,7 +150,7 @@ Explicitly true: 30515.  Implicitly true: 8147764.  Explicitly false: 582139.  I
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 190.  Implicitly false: 10.  No proof: 732.
+Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 190.  Implicitly false: 10.  No conjecture: 732.
 
 So, a relatively modest gain over yesterday, in which some of the conjectural anti-implications from Vampire were formalized.  However, progress is still advancing on other fronts; the recent breakthrough in the Asterix/Obelix cluster should soon be formalized, although [there are some unexpected obstructions in using the technique to resolve the other anti-implications](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).  Separately, [an infinite magma](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1661.20-.3E.201657.20-.20another.20one.20bites.20the.20dust) (a modification of a translation-invariant magma) was recently constructed by Zoltan Kocsis to resolve another anti-implication, with some hope that this method will generalize to handle others.
 
@@ -166,7 +166,7 @@ Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,156
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 174.  Implicitly false: 10.  No proof: 704.
+Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 174.  Implicitly false: 10.  No conjecture: 704.
 
 A lot of exciting progress, some of which is just now being formalized and will not show up in the above headline statistics for a day or two.  On the technical side, the number of explicit implications proven [was transitively reduced](https://github.com/teorth/equational_theories/pull/500) by Vlad Tsyrklevich, from 30,515 to 10,657, to improve compile times.  The confluence-based conjectures [continue to be formalized at a steady pace](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477), thanks to contributions by Amir Livne Bar-on, lyphyser, and others.  Several variants of the "Asterix !-> Oberlix" anti-implication [have](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability) [been](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203) discovered by Daniel Weber and Pace Nielsen, potentially resolving at least a hundred anti-implications (after applying duality) and there is hope that these sorts of arguments can be partially or fully automated.  Separately, Zoltan Kocsis has introduced a class of "modified translation-invariant models" that also have created [some new anti-implications](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1661.20-.3E.201657.20-.20another.20one.20bites.20the.20dust), for instance starting from 1661, and looks promisingly generalizable and automatable.  And, building on [his earlier contributions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Central.20groupoids) understanding the central groupoid law 168, [Bhavik Mehta has shown](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.202126) that some laws (such as 2126) admit complete sets of rewriting rules despite not being confluent, and again there are prospects of automating these as well.  So a lot of the outstanding implications look very attackable in the near term.
 
@@ -176,7 +176,7 @@ Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,133
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 233.  Implicitly false: 16.  No proof: 577.
+Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 233.  Implicitly false: 16.  No conjecture: 577.
 
 Steady progress on all previously reported fronts: the four methods previously discovered ("forcing" style infinite models, "modified translation-invariant models", "confluent law" verification, and "complete sets of rewriting rules") are in the process of being understood, (partially) automated, and deployed to various outstanding implications.  At this point it is not clear exactly how many of the outstanding implications will be resolved by these methods, but thus far we are seeing promising reductions in the raw numbers.  (There will also be some cheap gains to be made once we have a good enough duality metatheory.)  Other methods are still being explored, such as [*-linear constructions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Another.20approach.2C.20*-linear.20magmas) or [invariant-based arguments](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Automatically.20proving.20non-implications.20with.20invariants); so far, though, it seems that these arguments do not appear to rule out any additional implications, although they could provide simpler proofs of existing anti-implications.
 
