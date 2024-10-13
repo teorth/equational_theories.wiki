@@ -8,7 +8,7 @@ This should be alphabetical (but see Appendix).
 
 Introduce the key definitions, list some past results.  Also mention OEIS sequences for number of equations with a given number of operations
 
-Need to understand the state of the art of undecidability.  In particular, is it known that the `EquationX => Equation Y` problem for a single variable is undecidable in general?
+Need to understand the state of the art of undecidability.  In particular, is it known that the `EquationX => Equation Y` problem for a single variable is undecidable in general?  See: 1975 paper "On spectra, and the negative solution of the decision problem for identities having a finite nontrivial model" by Ralph McKenzie and [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/What.20is.20the.20literature.20on.20undecidable.20implications.3F)
 
 ### Equational Theories Project
 
