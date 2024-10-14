@@ -128,7 +128,7 @@ Note: when evaluating the performance of any particular automated implication to
 
 ## User interface
 
-Describe visualizations and explorer tools
+Describe visualizations and explorer tools: Equation Explorer, Finite Magma Explorer, Graphiti, ...
 
 ## Statistics and experiments
 
