@@ -99,7 +99,7 @@ Describe various sources of example magmas used in counterexamples, including th
 * Discuss semi-automated creation of finite counterexamples (as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Counterexamples.20by.20Enumerating.20Words.20in.20Quotient.20Magma))
 * Also note some "negative results" - classes of finite magmas that did not yield many additional refutations, e.g. commutative 5x5 magmas.
 * Translation-invariant magmas (see e.g., [this thread](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1648.20!.3D.3E.20206) for a nice example)
-* Using SAT solvers to find medium sized finite magmas obeying a given law?  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread/near/476834438).
+* Using SAT solvers to find medium sized finite magmas obeying a given law?  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Using.20SAT.20solvers.20for.20model.20generation).
 
 Discuss computational and memory efficiencies needed to brute force over extremely large sets of magmas.  SAT solving may be a better approach past a certain size!
 
