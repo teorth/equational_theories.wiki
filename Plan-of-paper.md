@@ -92,6 +92,10 @@ Note that despite the guarantees provided by Lean, non-Lean components still con
 
 Meta: documenting thoughts for the future record is quite valuable.  It would be extremely tedious to try to reconstruct real-time impressions long after the fact just from the github commit history and Zulip chat archive.
 
+### Maintenance 
+
+Describe the role of maintainers and explain why they need to be conversant in the mathematics being formalised, as well as lean. Explain the tasks maintainers must perform. These range from reviewing proofs, helping with them when people get stuck, showing how to produce shorter or more elegant proofs, ensuring some standards are met that make proofs robust to upstream changes, maintain CI processes, respond to task requests, evaluate theorem and definition formulations, suggest better ones where possible, ensure there is no excessive and pointless overlap of content etc (TODO: elaborate).
+
 ## Finite magmas and other sources of counterexamples
 
 Describe various sources of example magmas used in counterexamples, including the ones listed [here](https://teorth.github.io/equational_theories/blueprint/sect0005.html).  Note that linear magmas let one assign an "affine scheme" to each law that can be used to rule out many, but not all, implications.
