@@ -44,6 +44,7 @@ Describe the Lean framework we used to formalize the project, covering technical
 * Additional verification (axiom checking, Leanchecker, etc.)
 * use of `conjecture` keyword
 * Use of namespaces to avoid collisions between contributions
+* Use of `Facts` command to efficiently handle large numbers of anti-implications at once
 
 ### Upstream contributions
 
