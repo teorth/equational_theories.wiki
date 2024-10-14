@@ -94,7 +94,7 @@ Meta: documenting thoughts for the future record is quite valuable.  It would be
 
 ### Maintenance 
 
-Describe the role of maintainers and explain why they need to be conversant in the mathematics being formalised, as well as lean. Explain the tasks maintainers must perform. Examples: 
+Describe the role of maintainers and explain why they need to be conversant in the mathematics being formalised, as well as lean. As such the role of maintainers is often akin to postdocs or assistant profs in a research group who do some research of their own, but spend much of their time to guide others in performing their tasks, the key difference being that volunteers choose their own tasks. Explain the tasks maintainers must perform. Examples: 
 
 * reviewing proofs, 
 * helping with them when people get stuck,
