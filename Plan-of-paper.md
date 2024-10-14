@@ -122,7 +122,9 @@ Note: when evaluating the performance of any particular automated implication to
 
 ## AI-assisted contributions
 
-Right now not much - besides Claude assistance in coding front ends - but perhaps more will arise near the end of the project.
+* [Claude assistance in coding front ends](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/.E2.9C.94.20What.20shall.20we.20name.20our.20interactive.20equation.20tool.3F)
+* [ChatGPT to guess a complete rewriting system](https://chatgpt.com/share/670ce7db-8a44-800d-a5dc-8462c12eca3b)
+* Minor use of Github Copilot etc. to autocomplete code in Lean and other languages.
 
 ## User interface
 
