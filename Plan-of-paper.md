@@ -94,7 +94,7 @@ Meta: documenting thoughts for the future record is quite valuable.  It would be
 
 ### Maintenance 
 
-Describe the role of maintainers and explain why they need to be conversant in the mathematics being formalised, as well as lean. As such the role of maintainers is often akin to postdocs or assistant profs in a research group who do some research of their own, but spend much of their time to guide others in performing their tasks, the key difference being that volunteers choose their own tasks. Explain the tasks maintainers must perform. Examples: 
+Describe the role of maintainers and explain why they need to be conversant in the mathematics being formalised, as well as lean. As such the role of maintainers is often akin to postdocs or assistant profs in a research group who do some research of their own, but spend much of their time to guide others in performing their tasks, the key difference being that contributors are volunteers who choose their own tasks. Explain the tasks maintainers must perform. Examples: 
 
 * reviewing proofs, 
 * helping with proofs and theorem statements when people get stuck,
@@ -102,9 +102,9 @@ Describe the role of maintainers and explain why they need to be conversant in t
 * ensuring some basic standards are met in proof blocks that  make proofs robust to upstream changes, 
 * Creating and maintaining CI processes.
 * responding to task requests, 
-* evaluating theorem and definition formulations (for example unifying many theorem statements into one using `FactsSyntax`.
+* evaluating theorem and definition formulations (for example unifying many theorem statements into one using `FactsSyntax`).
 * suggesting better ones where possible, 
-* ensuring that there is no excessive and pointless overlap of content in different contributions (TODO: elaborate).
+* ensuring that there is no excessive and pointless overlap of content in different contributions (TODO: elaborate on what level of overlap was permissible and what we consider excessive).
 
 
 ## Finite magmas and other sources of counterexamples
