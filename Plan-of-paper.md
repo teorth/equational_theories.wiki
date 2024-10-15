@@ -97,15 +97,15 @@ Meta: documenting thoughts for the future record is quite valuable.  It would be
 Describe the role of maintainers and explain why they need to be conversant in the mathematics being formalised, as well as lean. As such the role of maintainers is often akin to postdocs or assistant profs in a research group who do some research of their own, but spend much of their time to guide others in performing their tasks, the key difference being that volunteers choose their own tasks. Explain the tasks maintainers must perform. Examples: 
 
 * reviewing proofs, 
-* helping with them when people get stuck,
-* showing how to produce shorter or more 
-* elegant proofs, ensuring some standards are met that 
-* make proofs robust to upstream changes, 
-* Create and maintain CI processes.
-* respond to task requests, 
-* evaluate theorem and definition formulations, 
-* suggest better ones where possible, 
-* ensure there is no excessive and pointless overlap of content (TODO: elaborate).
+* helping with proofs and theorem statements when people get stuck,
+* Offering suggestions and guidance on how to produce shorter or more elegant proofs, 
+* ensuring some basic standards are met in proof blocks that  make proofs robust to upstream changes, 
+* Creating and maintaining CI processes.
+* responding to task requests, 
+* evaluating theorem and definition formulations (for example unifying many theorem statements into one using `FactsSyntax`.
+* suggesting better ones where possible, 
+* ensuring that there is no excessive and pointless overlap of content in different contributions (TODO: elaborate).
+
 
 ## Finite magmas and other sources of counterexamples
 
