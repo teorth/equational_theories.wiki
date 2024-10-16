@@ -233,3 +233,17 @@ Bernard Reinke has [discovered a non-abelian version of the translation-invarian
 Michael Bucko is [experimenting with ways to visualize the Lean codebase](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/3.20categories.20in.20UMAP.20after.20tokenization.20of.20theorems).  It's still being tinkered with - much of the codebase is automatically generated and reduced, and these processes may create artefacts in the visualization - but there could well be insights (or at least some pleasing "eye candy") to come out of such visualizations.
 
 Zoltan Kocsis, who contributed hugely to this project already, has had to step away for a few weeks to focus on other obligations.  He wrote a [very nice record of his impressions working on the project](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread/near/477010864), which I recommend reading.
+
+# Day 21 (Oct 16)
+
+Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,315.  Implicitly false: 13,272,680.  No proof: 362.
+
+Of the unproven claims, we conjecturally have
+
+Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 71.  Implicitly false: 111.  No conjecture: 180.
+
+Most of the headline progress today comes from Daniel Weber [completing the automated runs](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203/near/476933251) of the greedy algorithm method, which knocked out a large fraction of the remaining implications (conjecturally at least), and Joachim Brietner, [who formalized](https://github.com/teorth/equational_theories/pull/599) Reinke's tree-based construction.  At the time of writing, only nineteen equations (up to equivalence and duality) remain to be analyzed for this project!  There is already an advance on two of them, the "Dupont/Dupond" pair 63/1692 (a variant of the Asterix/Obelix pair 65/1491); Pace Nielsen has just completed a modification of the (translation-invariant) greedy algorithm approach which looks like it can resolve the 24 implications stemming from this pair (and its duals). Bernard Reinke is also making [some preliminary progress](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1841.20.3F.3D.3E.20203) on another outstanding implication 1841->203.  
+
+We have started [collecting together the "bag of tricks" for analyzing equations](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Ways.20to.20analyze.20a.20given.20equation) that we have acquired in the course of this project; this will likely become a section in our paper.  
+
+Vlad Tsyrklevich [has pointed out](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread/near/477150727) that we are not systematically recording ways to replicate our automated results.  This had not been a previous consideration, since in my mind at least the main "product" of the project was to be the Lean-formalized implication graph, rather than the code used to generate it; however, the processes used to generate that graph have been at least as interesting as the graph itself.  We will need to have further discussion on this point.
