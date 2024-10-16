@@ -26,7 +26,7 @@ Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanpr
 
 I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.  Proofs can be deferred to an appendix.
 
-* A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm)
+* A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm).  Also: [206 !-> 1648](https://github.com/teorth/equational_theories/pull/606), and Asterix !-> Oberlix, and Oberlix !-> Asterix are additional Austin pairs.
 * A greedy construction, first implemented to disprove the "Asterix->Obelix" implication
 * Modified translation-invariant magma constructions
 
