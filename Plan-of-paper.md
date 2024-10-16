@@ -85,6 +85,8 @@ Use of transitive reduction etc. to keep the Lean codebase manageable. Note that
 
 Technical debt issues, e.g., complications stemming from an early decision to make `Equations.lean` and `AllEquations.lean` the ground truth of equations for other analysis and visualization tools, leading to the need to refactor when `AllEquations.lean` had to be split up for performance reasons
 
+Note that the "blueprint" that is now standard for guiding proof formalization projects is a bit too slow to keep up with this sort of project that is oriented instead about proving new results.  Often new results are stated and formalized without passing through the blueprint, which is then either updated after the fact, or not at all.  So the blueprint is more of an optional auxiliary guiding tool than an essential component of the workflow.
+
 ### Other design considerations
 Explain what "trusting" lean really means in a large project. Highlight the kind of human issues that can interfere with this and how use of  tools like external checkers and PR reviews by people maintaining the projects still matters. Provide guidelines on good practices (such as  branch protection or watching out for spurious modifications in PRs, for example to the CI). Highlight the importance of following a proper process for discussing and accepting new tasks, avoiding overlaps etc. These issues are less likely to arise in projects with one clearly defined decision maker as in this case, and more likely to arise when the decision making has to be delegated to many maintainers.
 
