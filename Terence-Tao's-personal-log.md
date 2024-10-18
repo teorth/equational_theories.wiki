@@ -130,11 +130,15 @@ Modern AI tools, so far, are the "[dog that didn't bark in the night](https://en
 
 We have [not yet set up](https://github.com/teorth/equational_theories/issues/171) an automated log of the dashboard stats, so I had been manually recording them on the front page, but I guess this is a better place to manually store them for now.
 
-Explicitly true: 30515.  Implicitly true: 8147764.  Explicitly false: 582132.  Implicitly false: 13272284.  No proof: 941.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 30515           | 8147764         | 582132           | 13272284         | 941      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 197.  Implicitly false: 12.  No conjecture: 732.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 197              | 12               | 732           |
 
 So, the progress is inching forward, mostly by formalizing more of the confluence constructions obtained previously, and recording the results of Vampire's saturation-based counterexamples as conjectures.  [It has been proposed](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Is.20it.20plausable.20that.20all.20remaining.20implications.20are.20false.3F) in fact that all outstanding implications are in fact false, though perhaps there are some implications left out there with enormous proofs that are too unusual to be picked up by automated theorem provers.
 
@@ -148,11 +152,15 @@ I am also pleased to see a very broad range of contributors, ranging from profes
 
 We [will soon be setting up](https://github.com/teorth/equational_theories/pull/479) automated logging of statistics (and even backfilling from previous days, thanks to the magic of github rollbacks).  Nevertheless, here is the current snapshot of progress.
 
-Explicitly true: 30515.  Implicitly true: 8147764.  Explicitly false: 582139.  Implicitly false: 13272286.  No proof: 932.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 30515           | 8147764         | 582139           | 13272286         | 932      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 190.  Implicitly false: 10.  No conjecture: 732.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 190              | 10               | 732           |
 
 So, a relatively modest gain over yesterday, in which some of the conjectural anti-implications from Vampire were formalized.  However, progress is still advancing on other fronts; the recent breakthrough in the Asterix/Obelix cluster should soon be formalized, although [there are some unexpected obstructions in using the technique to resolve the other anti-implications](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).  Separately, [an infinite magma](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1661.20-.3E.201657.20-.20another.20one.20bites.20the.20dust) (a modification of a translation-invariant magma) was recently constructed by Zoltan Kocsis to resolve another anti-implication, with some hope that this method will generalize to handle others.
 
@@ -164,21 +172,29 @@ The "age of automated theorem provers" in this project appears to be coming to a
 
 # Day 16 (Oct 11)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,156.  Implicitly false: 13,272,313.  No proof: 888.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582156           | 13272313         | 888      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 174.  Implicitly false: 10.  No conjecture: 704.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 174              | 10               | 704           |
 
 A lot of exciting progress, some of which is just now being formalized and will not show up in the above headline statistics for a day or two.  On the technical side, the number of explicit implications proven [was transitively reduced](https://github.com/teorth/equational_theories/pull/500) by Vlad Tsyrklevich, from 30,515 to 10,657, to improve compile times.  The confluence-based conjectures [continue to be formalized at a steady pace](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477), thanks to contributions by Amir Livne Bar-on, lyphyser, and others.  Several variants of the "Asterix !-> Obelix" anti-implication [have](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability) [been](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203) discovered by Daniel Weber and Pace Nielsen, potentially resolving at least a hundred anti-implications (after applying duality) and there is hope that these sorts of arguments can be partially or fully automated.  Separately, Zoltan Kocsis has introduced a class of "modified translation-invariant models" that also have created [some new anti-implications](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1661.20-.3E.201657.20-.20another.20one.20bites.20the.20dust), for instance starting from 1661, and looks promisingly generalizable and automatable.  And, building on [his earlier contributions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Central.20groupoids) understanding the central groupoid law 168, [Bhavik Mehta has shown](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.202126) that some laws (such as 2126) admit complete sets of rewriting rules despite not being confluent, and again there are prospects of automating these as well.  So a lot of the outstanding implications look very attackable in the near term.
 
 # Day 17 (Oct 12)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,133.  Implicitly false: 13,272,398.  No proof: 826.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582133           | 13272398         | 826      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 233.  Implicitly false: 16.  No conjecture: 577.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 233              | 16               | 577           |
 
 Steady progress on all previously reported fronts: the four methods previously discovered ("forcing" style infinite models, "modified translation-invariant models", "confluent law" verification, and "complete sets of rewriting rules") are in the process of being understood, (partially) automated, and deployed to various outstanding implications.  At this point it is not clear exactly how many of the outstanding implications will be resolved by these methods, but thus far we are seeing promising reductions in the raw counts.  (There will also be some cheap gains to be made once we have a good enough duality metatheory.)  Other methods are still being explored, such as [*-linear constructions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Another.20approach.2C.20*-linear.20magmas) or [invariant-based arguments](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Automatically.20proving.20non-implications.20with.20invariants); so far, though, it seems that these arguments do not appear to rule out any additional implications, although they could provide simpler proofs of existing anti-implications.
 
@@ -186,11 +202,15 @@ Other than that, things are relatively quiet, with discussions about minor issue
 
 # Day 18 (Oct 13)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,269.  Implicitly false: 13,272,518.  No proof: 570.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582269           | 13272518         | 570      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 7.  Implicitly false: 15.  No conjecture: 548.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 7                | 15               | 548           |
 
 Our transitive closure algorithm now incorporates duality, permitting several duals of known results to be upgraded from "conjectured" to "proven", and we have also explicitly added as conjectures some results that had been worked out informally on the Lean Zulip.  Daniel Weber is [figuring out how to automate the greedy-algorithm technique](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203) that was successful in understanding the "Asterix" equation 65 (as well as some similar equations, namely 73, 1076, and the "Obelix" equation 1491), though the automated code we are employing is not optimal yet.  Meanwhile, a modification of the greedy approach was discovered by Pace Nielsen that looks like it gives the anti-implication "Obelix does not imply Asterix", finishing off the entire Asterix-related cluster of problems.
 
@@ -200,11 +220,15 @@ One random observation: this project requires a combination of quite distinct, b
 
 # Day 19 (Oct 14)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,279.  Implicitly false: 13,272,538.  No proof: 540.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582279           | 13272538         | 540      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 7.  Implicitly false: 15.  No conjecture: 518.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 7                | 15               | 518           |
 
 Only modest movement in the topline stats, but a lot of progress coming down the line.  Bernard Reinke has used a simple translation-invariant magma to [disprove some open anti-implications from 1648](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1648.20!.3D.3E.20206).  It also looks like [1659 might be non-trivially confluent](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.202126), using an infinite system of rewriting rules, as worked out through discussion between lyphyser, Daniel Weber, Fan Zheng, Bhavik Mehta, and [ChatGPT](https://chatgpt.com/share/670ce7db-8a44-800d-a5dc-8462c12eca3b) - thus potentially being an actual direct use of modern AI in the research side of the project.  Zoltan Kocsis has [separately resolved the implications from 1659](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Hard.20problems.20and.20negative.20results) by the modified translation invariant magma approach, and plans to use it as a  model example of the method in the forthcoming blueprint chapter on this approach.  And Daniel Weber has managed to automate the greedy algorithm approach, and [tested it on the 36 outstanding hypothesis equations (up to equivalence and duality)](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203), and it appears to work for about 15 of them.  The automation does not yet produce Lean code, but it should at least generate conjectures on the dashboard soon.  So I expect a lot of movement by tomorrow!
 
@@ -216,11 +240,15 @@ Some [interesting further suggestions](https://leanprover.zulipchat.com/#narrow/
 
 # Day 20 (Oct 15)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,314.  Implicitly false: 13,272,679.  No proof: 364.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582314           | 13272679         | 364      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 26.  Implicitly false: 64.  No conjecture: 274.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 26               | 64               | 274           |
 
 A significant chunk of the progress made in recent days has been either formalized or explicitly stated as a conjecture, leading to a sizeable reduction in the headline count of outstanding statistics.  And more is to come: Daniel Weber has [almost completed his automated run](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203/near/476933251) of greedy algorithm approaches to the outstanding equations, and identified ten new equations which should be completely resolvable by these techniques.  There are also an additional three equations (713, 1289, and 1447) with an interesting new phenomenon - the greedy algorithm for these equations does close, but only barely, with a sizeable SAT-solver calculation required.  This may create proofs of anti-implications (or possibly even implications, which would go against our [current conventional wisdom](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread/near/476812149)) that are so long that it would be non-trivial to formalize and verify them in Lean!  It will be interesting to see what happens with these three equations.
 
@@ -236,11 +264,15 @@ Zoltan Kocsis, who contributed hugely to this project already, has had to step a
 
 # Day 21 (Oct 16)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,315.  Implicitly false: 13,272,680.  No proof: 362.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582315           | 13272680         | 362      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 71.  Implicitly false: 111.  No conjecture: 180.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 71               | 111              | 180           |
 
 Most of the headline progress today comes from Daniel Weber [completing the automated runs](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203/near/476933251) of the greedy algorithm method, which knocked out a large fraction of the remaining implications (conjecturally at least), and Joachim Breitner, [who formalized](https://github.com/teorth/equational_theories/pull/599) Reinke's tree-based construction.  At the time of writing, only nineteen equations (up to equivalence and duality) remain to be analyzed for this project!  There is already an advance on two of them, the "Dupont/Dupond" pair 63/1692 (a variant of the Asterix/Obelix pair 65/1491); Pace Nielsen has just completed a modification of the (translation-invariant) greedy algorithm approach which looks like it can resolve the 24 implications stemming from this pair (and its duals). Bernard Reinke is also making [some preliminary progress](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1841.20.3F.3D.3E.20203) on another outstanding implication 1841->203.  
 
@@ -252,11 +284,15 @@ One small observation: this project has often been moving too fast for the bluep
 
 # Day 22 (Oct 17)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,315.  Implicitly false: 13,272,680.  No proof: 362.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582315           | 13272680         | 362      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 90.  Implicitly false: 140.  No conjecture: 132.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 90               | 140              | 132           |
 
 A relatively quiet day today.  Daniel Weber's greedy algorithm run has now been fully implemented on the conjectural level, and we do not expect any further progress from a "pure" greedy approach in which we try to fill in the multiplication table one entry at a time, making the minimum number of changes needed at each step.  However, Pace Nielsen's "modified" greedy approach, mentioned yesterday, remains a promising approach to resolve future implications (although oen of the previous instances of this approach required some [technical corrections](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Obelix.3A.20joining.20two.20approaches)).  Meanwhile, Bernhard Reinke has extended his nonabelian translation invariant approach to obtain [another anti-implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1648.20!.3D.3E.20206/near/477378333) (though this one also be covered by the greedy approach).
 
@@ -266,11 +302,15 @@ There was some discussion ([here](https://leanprover.zulipchat.com/#narrow/chann
 
 # Day 23 (Oct 18)
 
-Explicitly true: 10,657.  Implicitly true: 8,167,622.  Explicitly false: 582,315.  Implicitly false: 13,272,680.  No proof: 362.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582315           | 13272680         | 362      |
 
 Of the unproven claims, we conjecturally have
 
-Explicitly true: 0.  Implicitly true: 0.  Explicitly false: 91.  Implicitly false: 141.  No conjecture: 130.
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 91               | 141              | 130           |
 
 Another slow day; Bernard Reinke used the infinite tree construction to (conjecturally) [settle one more anti-implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1841.20.3F.3D.3E.20203), and hence its dual, but otherwise there has been no movement in the headline stats, although I expect a big transfer from the "conjectured" category to the "proved" category when the large tranche of implications currently conjecturally falsified by Daniel Weber's automated greedy algorithm becomes formalized into Lean.
 
