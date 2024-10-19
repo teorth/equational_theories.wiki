@@ -338,7 +338,7 @@ There was some [extensive discussion](https://leanprover.zulipchat.com/#narrow/c
 
 Some more additions to the blueprint recently, most notably [Cody Roux's contribution of a chapter on rewriting theories](https://teorth.github.io/equational_theories/blueprint/rewriting-chapter.html), and Zoltan Kocsis's [contribution on infinite magma constructions](https://teorth.github.io/equational_theories/blueprint/infinite-magma-constructions-chapter.html) (which also incorporates material from some chapters from previous versions of the blueprint.
 
-A few additional examples and observations were made on "weak central groupoids" (1485), but we are still far from obtaining a good understanding of these objects, and in particular constructing more exampes of such magmas that could be used to disprove several open outstanding implications.
+A [few additional examples and observations were made](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485) on "weak central groupoids" (1485), but we are still far from obtaining a good understanding of these objects, and in particular constructing more exampes of such magmas that could be used to disprove several open outstanding implications.
 
 Some [machine learning tools have been applied](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results) to the (nearly complete) implication graph, and it does appear that the graph is largely learnable by a standard neural network. It is not clear yet what features of the graph are being used by the network to discover it, though.
 
