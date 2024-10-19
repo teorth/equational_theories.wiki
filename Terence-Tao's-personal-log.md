@@ -319,3 +319,27 @@ Speaking of which, there is [now some debate](https://leanprover.zulipchat.com/#
 Joe McCann [has volunteered](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equation.20Explorer.20Enhancements) to make various enhancements to our primary "[Equation Explorer](https://teorth.github.io/equational_theories/implications/)" visualization tool, which is already acquiring some nice new features, such as the ability to export statistics of the graph to a CSV file.
 
 A [little bit of progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485) on the highest-yield target of [1485](https://teorth.github.io/equational_theories/implications/?1485); it has an intriguing graph-theoretic interpretation in terms of directed graphs with some special paths of length two, and a special axiom relating to cycles of length five.  Will Sawin suggests that we should now look for directed graphs with few five-cycles to find interesting classes of examples.  Hopefully more progress will be made on this front.
+
+# Day 24 (Oct 19)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 582316           | 13272681         | 361      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 92               | 142              | 126           |
+
+Progress is inching forward.  Bernhard Reinke [formalized the anti-implication](https://github.com/teorth/equational_theories/pull/639) that was informally obtained yesterday, and Pace Nielsen and I [independently resolved the "Dupont !=> Dupond" anti-implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Proposed.20new.20target.3A.2063.20and.201692.20.28.22Dupont.20and.20Dupond.22.29/near/477755611), at least informally, though the proof could conceivably be simplified. Pace also found a non-commutative translation-invariant greedy construction to (informally) [resolve a further implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equation.20879.20!.3D.3E.204065).
+
+There was some [extensive discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Automatically.20proving.20non-implications.20with.20invariants) on how one should convert from equations to laws and vice versa, and how this interacts with type universe issues.  Now that the implication graph is almost complete, some of these issues have become almost moot, but they remain relevant for the long-term goal of obtaining an exportable "final state" of the implication graph and its Lean justification, which also has its [own ongoing discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/A.20final.20end-to-end.20theorem.20in.20Lean).
+
+Some more additions to the blueprint recently, most notably [Cody Roux's contribution of a chapter on rewriting theories](https://teorth.github.io/equational_theories/blueprint/rewriting-chapter.html), and Zoltan Kocsis's [contribution on infinite magma constructions](https://teorth.github.io/equational_theories/blueprint/infinite-magma-constructions-chapter.html) (which also incorporates material from some chapters from previous versions of the blueprint.
+
+A few additional examples and observations were made on "weak central groupoids" (1485), but we are still far from obtaining a good understanding of these objects, and in particular constructing more exampes of such magmas that could be used to disprove several open outstanding implications.
+
+Some [machine learning tools have been applied](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results) to the (nearly complete) implication graph, and it does appear that the graph is largely learnable by a standard neural network. It is not clear yet what features of the graph are being used by the network to discover it, though.
+
+
