@@ -40,7 +40,7 @@ This law is a non-trivial example of a _confluent law_: a law in which every wor
 
 ## Equations [917 `x = y ◇ ((y ◇ y) ◇ (x ◇ y))`](https://teorth.github.io/equational_theories/implications/?917) "Hardy",  [1729 `x = (y ◇ y) ◇ ((y ◇ x) ◇ y)`](https://teorth.github.io/equational_theories/implications/?1729) "Ramanujan", and [2541 `x = (y ◇ ((y ◇ y) ◇ x)) ◇ y`](https://teorth.github.io/equational_theories/implications/?2541) "Littlewood"
 
-Three closely related equations.  They are [https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1](known to be equivalent for finite magmas).  For infinite magmas, Ramanujan implies Littlewood, but not conversely; and it is open whether Hardy or Ramanujan imply each other, or whether Hardy implies Littlewood.  (Littlewood does not imply Hardy.)
+Three closely related equations.  They are [known to be equivalent for finite magmas](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1).  For infinite magmas, Ramanujan implies Littlewood, but not conversely; and it is open whether Hardy or Ramanujan imply each other, or whether Hardy implies Littlewood.  (Littlewood does not imply Hardy.)
 
 ## Equation [1485 `x = (y ◇ x) ◇ (x ◇ (z ◇ y))`](https://teorth.github.io/equational_theories/implications/?1485): the weak central groupoid law
 
