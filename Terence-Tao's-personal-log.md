@@ -324,7 +324,7 @@ A [little bit of progress](https://leanprover.zulipchat.com/#narrow/channel/4586
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
-| 10657           | 8167622         | 582316           | 13272681         | 361      |
+| 10657           | 8167622         | 582316           | 13272681         | 360      |
 
 Of the unproven claims, we conjecturally have
 
