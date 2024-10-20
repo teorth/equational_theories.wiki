@@ -340,7 +340,7 @@ Some more additions to the blueprint recently, most notably [Cody Roux's contrib
 
 A [few additional examples and observations were made](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485) on "weak central groupoids" (1485), but we are still far from obtaining a good understanding of these objects, and in particular constructing more exampes of such magmas that could be used to disprove several open outstanding implications.
 
-Some [machine learning tools have been applied](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results) to the (nearly complete) implication graph, and it does appear that the graph is largely learnable by a standard neural network. It is not clear yet what features of the graph are being used by the network to discover it, though.
+Some [machine learning tools have been applied](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results) to the (nearly complete) implication graph, and it does appear that the graph is largely learnable by a convolutional neural network. It is not clear yet what features of the graph are being used by the network to discover it, though.
 
 # Day 25 (Oct 20)
 
