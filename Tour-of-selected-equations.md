@@ -18,7 +18,7 @@ One of the most famous laws in all of algebra.
 
 A very strong law, that makes the entire multiplication table constant.
 
-## Equations [65 `x = y ◇ (x ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?65), [1491 `x = (y ◇ x) ◇ (y ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?1491): "Asterix and Obelix"
+## Equations [65 `x = y ◇ (x ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?65) "Asterix", and [1491 `x = (y ◇ x) ◇ (y ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?1491) "Obelix"
 
 A surprisingly subtle pair of equations to analyze, see [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).  The ["Asterix" equation implies the "Obelix" equation for finite magmas, but not for infinite ones](https://teorth.github.io/equational_theories/blueprint/asterix-chapter.html); [similarly for the converse implication](https://github.com/teorth/equational_theories/issues/543).
 
