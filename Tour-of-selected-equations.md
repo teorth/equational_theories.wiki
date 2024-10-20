@@ -20,7 +20,7 @@ A very strong law, that makes the entire multiplication table constant.
 
 ## Equations [65 `x = y ◇ (x ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?65), [1491 `x = (y ◇ x) ◇ (y ◇ (y ◇ x))`](https://teorth.github.io/equational_theories/implications/?1491): "Asterix and Obelix"
 
-A surprisingly subtle pair of equations to analyze, see [this ongoing discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).  The ["Asterix" equation implies the "Obelix" equation for finite magmas, but not for infinite ones](https://teorth.github.io/equational_theories/blueprint/asterix-chapter.html).
+A surprisingly subtle pair of equations to analyze, see [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).  The ["Asterix" equation implies the "Obelix" equation for finite magmas, but not for infinite ones](https://teorth.github.io/equational_theories/blueprint/asterix-chapter.html); [similarly for the converse implication](https://github.com/teorth/equational_theories/issues/543).
 
 ## Equation [168 `x = (y ◇ x) ◇ (x ◇ z)`](https://teorth.github.io/equational_theories/implications/?168): the central groupoid law
 
@@ -37,6 +37,14 @@ Problem A4 of the 1978 Putnam asked to show (in our language) that [Equation 374
 ## Equation [477 `x = y ◇ (x ◇ (y ◇ (y ◇ y)))`](https://teorth.github.io/equational_theories/implications/?477): a confluent law
 
 This law is a non-trivial example of a _confluent law_: a law in which every word has a unique shortest reduction using the law.  This makes it possible to easily determine which other equations are implied by this law, giving anti-implications that were not obtainable by other means.  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477).
+
+## Equations [917 `x = y ◇ ((y ◇ y) ◇ (x ◇ y))`](https://teorth.github.io/equational_theories/implications/?917) "Hardy",  [1729 `x = (y ◇ y) ◇ ((y ◇ x) ◇ y)`](https://teorth.github.io/equational_theories/implications/?1729) "Ramanujan", and [2541 `x = (y ◇ ((y ◇ y) ◇ x)) ◇ y]`](https://teorth.github.io/equational_theories/implications/?2541) "Littlewood"
+
+Three closely related equations.  They are known to be equivalent for finite magmas.  For infinite magmas, Ramanujan implies Littlewood, but not conversely; and it is open whether Hardy or Ramanujan imply each other, or whether Hardy implies Littlewood.  (Littlewood does not imply Hardy.)
+
+## Equation [1485 `x = (y ◇ x) ◇ (x ◇ (z ◇ y))`](https://teorth.github.io/equational_theories/implications/?1485): the weak central groupoid law
+
+A weaker form of the central groupoid law (Equation 168).  Still [poorly understood at present](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485).
 
 ## Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
 
