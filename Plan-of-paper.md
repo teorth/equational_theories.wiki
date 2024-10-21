@@ -54,8 +54,6 @@ Describe the Lean framework we used to formalize the project, covering technical
 
 #### Mathlib
 
-None yet, but presumably some of what we do is uploadable and should be mentioned.
-
 https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Abody+EquationalTheories+
 
 #### LeanBlueprint 
