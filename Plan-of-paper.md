@@ -146,11 +146,12 @@ Note: when evaluating the performance of any particular automated implication to
 
 Make a note of the possible alternate strategy to prove implications [outlined here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Ideas.20for.20unknown.20implications).
 
-## AI-assisted contributions
+## AI/ML-assisted contributions
 
 * [Claude assistance in coding front ends](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/.E2.9C.94.20What.20shall.20we.20name.20our.20interactive.20equation.20tool.3F)
 * [ChatGPT to guess a complete rewriting system](https://chatgpt.com/share/670ce7db-8a44-800d-a5dc-8462c12eca3b)
 * Minor use of Github Copilot etc. to autocomplete code in Lean and other languages.
+* See [this discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results)
 
 ## User interface
 
