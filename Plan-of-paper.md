@@ -184,7 +184,7 @@ Insights learned, future speculation.  Utilize the [discussion on future directi
 * Are there any equational laws that have no non-trivial finite models, but have [surjunctive](https://en.wikipedia.org/wiki/Surjunctive_group) models?
 * Can we produce interesting examples of irreducible implications EquationX -> EquationY (no intermediate EquationZ can interpose)
 * Degree of satisfiability results, e.g., if a central groupoid obeys the natural central groupoid axiom 99% of the time, is it a natural central groupoid?
-* Kisielewicz's question: does 5105 have any infinite models?
+* Kisielewicz's question: does 5093 have any infinite models?
 * "Insight mining" the large corpus of automated proofs that have been generated.
 * How machine-learnable is the implication graph?  (See AI/ML section)
 
