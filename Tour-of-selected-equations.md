@@ -62,9 +62,9 @@ One of the most famous laws in all of algebra.
 
 It was shown as part of this project that 3944 and 3588 form an "Austin pair": Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#non_imp_3994_3588_thm).
 
-## Equation 5105 `x = y ◇ (y ◇ (y ◇ (x ◇ (z ◇ y))))`: A conjectural Austin law
+## Equation 5093 `x = y ◇ (y ◇ (y ◇ (x ◇ (z ◇ y))))`: A conjectural Austin law
 
-An Austin law is a law which has infinite models, but no non-trivial finite models (equivalently, this law and the trivial law (Equation 2) form an Austin pair).  [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0001.html#Kisielewicz2) that [this law has no non-trivial finite models](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#5105-nontrivial), but it remains open whether there is an infinite model.
+An Austin law is a law which has infinite models, but no non-trivial finite models (equivalently, this law and the trivial law (Equation 2) form an Austin pair).  [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0001.html#Kisielewicz2) that [this law has no non-trivial finite models](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#5093-nontrivial), but it remains open whether there is an infinite model.
 
 ## Equation 26302 `x = (y ◇ ((z ◇ x) ◇ w)) ◇ (x ◇ w)`: the natural central groupoid law
 
