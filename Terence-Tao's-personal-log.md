@@ -396,7 +396,6 @@ Weak central groupoids (equation 1485) seem to be emerging as the "final boss" o
 
 # Day 27 (Oct 22)
 
-
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
 | 10657           | 8167622         | 582365           | 13272742         | 250      |
@@ -410,3 +409,27 @@ Of the unproven claims, we conjecturally have
 The dashboard has improved, but this is mostly for technical reasons (some of the progress noted yesterday was not properly recorded as a conjecture).  Actually, we temporarily had negative progress on the project: the proof I had claimed for one of the equations (3485) turned out to have a gap, as was [discovered by Daniel Weber](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1/near/478205642) when he tried to formalize my argument and found that I had omitted a key step in my case analysis. In fact I later worked out from this that [my entire approach was obstructed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1/near/478320938).  However, mere hours after this setback, [Douglas McNeil found a finite counterexample](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1/near/478317056) to obtain this anti-implication, by guided use of automatic theorem provers.  This guided ATP approach has proven surprisingly useful in this late stage of the project, and we are beginning to make more use of it in attacking the three of the five remaining equations that are not known to be immune to finite magma attacks.  For instance, for the "final boss" of the weak central groupoid law, we now have a [large class of order 8 magma examples](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/478281294) which, while not yet creating any new anti-implications, are giving us useful insights as to what the structure of such magmas should look like.  I am pleased to see more "experimental mathematics" approaches come into play here, in which we make empirical observations about the various finite magmas uncovered by automatic searches, and test these hypotheses against both theory and experiment.
 
 There were some technical discussions involving [the porting to Mathlib](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/MATHLIB.3A.20What.20Should.20We.20Upstream.3F), and an [unfortunate numbering error](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equation.205105.20-.3E.20Equation.202/near/478252043) for one of the sporadic equations which has now been resolved.  [Michael Bucko](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Database.20and.20new.20graph.20visualizations) and [Eric Taucher](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Graph.20of.20.204697.20nodes.20using.20Cytoscape.2Ejs) have been experimenting with new ways to visualize the implication graph.
+
+# Day 28 (Oct 23)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586831           | 13268286         | 240      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 65               | 119              | 56            |
+
+The main movement on the dashboard here is to input the recently discovered finite magma counterexamples into the Lean codebase; this input procedure is mostly automated, but there were some temporary glitches on the manual side as we had not actually used this procedure before.
+
+We split up our discussion into threads focusing on individual equations.  Two of them (1729 "Ramanujan" and 1323) are being studied via traditional "slow individual" means by Shreyas Srinivas and Bernhard Reinke, who will report on their progress in due course.  The other three are being attacked by the complementary "fast collaborative" approach:
+
+* For weak central groupoids (1485), the thread has [reported significant progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485) thanks to the combined efforts of Jose Brox, Pace Nielsen, Bhavik Mehta, Kevin M, thormikkel, Ian Duleba, Daniel Weber, Michael Bucko, and others: we now understand the new order 8 examples reasonably well, as extensions of the order 2 weak central groupoid, but unfortunately they do not generate any new anti-implications.  It is possible that order 18 examples may do so, however (all known finite examples have order either a square, or twice a square).   In this thread in particular, "experimental mathematics" paradigms seem to be particularly promising; analysis of the various examples of weak central groupoids have been very useful in formulating fruitful conjectures and discussion.
+* For the [other outstanding three-variable law (854)](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854), we have a sporadic order 12 magma that has some intriguing properties, but is still somewhat mysterious.  Perhaps further examples are needed here.
+* For the [final outstanding law (1516)](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255), a large number of "immunities" for this problem have been collected, as well as some interesting identities that are "near misses" to the target goal 255.  Again, having more examples may help.
+
+[Vlad Tsyrklevich has made progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs) on understanding the finite magma version of the implication graph, in particular generating scores of new Austin pairs.
+
+There was [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Reconstructing.20the.204694.20expressions.20from.20the.20ground.20up.2E) about how easy it is to extend our numbering system to arbitrarily long equations, and whether it is worth refactoring to a different numbering system.
