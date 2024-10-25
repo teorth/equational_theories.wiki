@@ -455,3 +455,17 @@ But the five remaining equations are extremely resilient.  They are all known to
 The two three-variable equations, the [weak central groupoid law 1485](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485) and  [854](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854) have fewer immunities - in particular, either could still fall to a well-chosen finite counterexample as far as we know - but, despite a lot of progress in understanding these equations, we have not ruled out any anti-implications on either for a few days.  With weak central groupoids, we now have a reasonable number of new finite examples of order 8 and 16, but all of our examples are either central groupoids (whose order is a square), or an extension of an order 2 magma whose order is twice a square, and we now know that these types of examples cannot resolve any new anti-implications.  With 854, the equation is surprisingly "mutable", and we can generate a quite large number of examples by taking one multiplication table obeying the law and adjoining an additional element, but it seems that this technique needs to be iterated quite a few times before it actually generates a counterexample to the laws we want.  I feel of the five outstanding equations, this is the one where we are closest to solving the problem just by pursuing the iteration idea, but it is still work in progress.
 
 On a lighter note, we have [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/favicon.2Eico.20for.20the.20project) on what "favicon" would be best for an visualization feature Eric Taucher is proposing.  Feel free to weigh in with your suggestions!  We may soon put it to a vote.
+
+# Day 30 (Oct 25)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586832           | 13268287         | 238      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 64               | 118              | 56            |
+
+Perhaps the quietest day of the project so far.  No movement on the dashboard unfortunately; the proofs remaining to formalize are somewhat lengthy, and the five outstanding equations are proving extremely stubborn.  Greedy algorithm constructions have [helped a little bit](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/478934555) with the study of weak central groupoids, leading to several new constructions and a relaxation of the constraints needed to generate counterexamples, but no actual counterexamples have been found so far, and ATP searches are indicating that they are quite rare.  For the strangely mutable equation 854, [Douglas McNeil has been steadily building](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/478941848) examples of magmas with increasingly many violations of equation 10, a precursor to the actual equations we wish to refute, so hopefully we will see a breakthrough there soon.
