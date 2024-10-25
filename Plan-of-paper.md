@@ -18,7 +18,7 @@ Mention BusyBeaver challenge as a precursor
 
 Contrast with "Polymath" projects
 
-Cite https://arxiv.org/abs/math/0701714 
+Cite Phillips-Vojtechovsky https://arxiv.org/abs/math/0701714 and followup work (for a similar smaller scale project on Moufang loops).
 
 Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).
 
