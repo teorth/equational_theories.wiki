@@ -18,7 +18,7 @@ Mention BusyBeaver challenge as a precursor
 
 Contrast with "Polymath" projects
 
-Cite Phillips-Vojtechovsky https://arxiv.org/abs/math/0701714 and followup work (for a similar smaller scale project on Moufang loops), as well as [this blog post of Wolfram](https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/#axiom-systems-in-the-wild).
+Cite Phillips-Vojtechovsky https://arxiv.org/abs/math/0701714 and followup work (for a similar smaller scale project on Moufang loops), as well as [this blog post of Wolfram](https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/#axiom-systems-in-the-wild). Also this [paper of McCune](https://ftp.mcs.anl.gov/pub/tech_reports/reports/P901.pdf)
 
 Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability).
 
