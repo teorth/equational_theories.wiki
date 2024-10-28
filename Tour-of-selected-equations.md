@@ -38,6 +38,10 @@ Problem A4 of the 1978 Putnam asked to show (in our language) that [Equation 374
 
 This law is a non-trivial example of a _confluent law_: a law in which every word has a unique shortest reduction using the law.  This makes it possible to easily determine which other equations are implied by this law, giving anti-implications that were not obtainable by other means.  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477).
 
+## Equation [543 `x = y ◇ (z ◇ (x ◇ (y ◇ z)))`](https://teorth.github.io/equational_theories/implications/?543): Tarski's axiom
+
+In 1938, Tarski showed that this law describes abelian groups: a magma obeys this law if and only if it has the structure of an abelian group, for which the magma operation is given by subtraction: `x ◇ y = x - y`.
+
 ## Equations [917 `x = y ◇ ((y ◇ y) ◇ (x ◇ y))`](https://teorth.github.io/equational_theories/implications/?917) "Hardy",  [1729 `x = (y ◇ y) ◇ ((y ◇ x) ◇ y)`](https://teorth.github.io/equational_theories/implications/?1729) "Ramanujan", and [2541 `x = (y ◇ ((y ◇ y) ◇ x)) ◇ y`](https://teorth.github.io/equational_theories/implications/?2541) "Littlewood"
 
 Three closely related equations.  They are [known to be equivalent for finite magmas](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1).  For infinite magmas, Ramanujan implies Littlewood, but not conversely; and it is open whether Hardy or Ramanujan imply each other, or whether Hardy implies Littlewood.  (Littlewood does not imply Hardy.)
