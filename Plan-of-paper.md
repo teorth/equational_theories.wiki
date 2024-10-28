@@ -12,7 +12,7 @@ Need to understand the state of the art of undecidability.  In particular, is it
 
 ### Equational Theories Project
 
-Describe the initial aims and history of the project
+Describe the initial aims and history of the project.  Also discuss extension to finite magma implications (refer to Austin pair section).
 
 Mention BusyBeaver challenge as a precursor
 
@@ -25,14 +25,7 @@ Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanpr
 ### Summary of equation analysis techniques
 
 Some recapitulation of [this thread](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Ways.20to.20analyze.20a.20given.20equation).
-
-### Results
-
-I don't expect a large number of theoretically interesting results, but there may be some, that can be listed here, together with links to blueprint/lean etc. as needed.  Proofs can be deferred to an appendix.
-
-* A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm).  Also: [206 !-> 1648](https://github.com/teorth/equational_theories/pull/606), and Asterix !-> Oberlix, and Oberlix !-> Asterix are additional Austin pairs.
-* A greedy construction, first implemented to disprove the "Asterix->Obelix" implication
-* Modified translation-invariant magma constructions (also modified constant constructions, used in an "ad hoc" way).
+Several can be discussed in separate sections afterwards.
 
 ## Mathematical foundations
 
@@ -143,6 +136,12 @@ Draw upon the discussion [here](https://leanprover.zulipchat.com/#narrow/stream/
 Note: when evaluating the performance of any particular automated implication tool, we should do a fresh run on the entire base of implications, rather than rely on whatever implications produced by the tool remain in the Lean codebase by the time of writing the paper.  This is because (a) many of the previous runs focused only on those implications that were not already ruled out by earlier contributions, and (b) some pruning has been applied subsequent to the initial runs to improve compilation performance.  Of course, these runs would not need to be added to the (presumably optimized) codebase at that point, but would be purely for the purpose of gathering performance statistics. More discussion [here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/RECORDS.20REQUEST.3A.20data.20and.20performance.20automated.20run.20metrics).
 
 Make a note of the possible alternate strategy to prove implications [outlined here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Ideas.20for.20unknown.20implications).
+
+## Austin pairs
+
+A new short Austin pair: Equation 3944 implies Equation 3588 [for finite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#finite_imp_3994_3588), but [not for infinite magmas](https://teorth.github.io/equational_theories/blueprint/sect0002.html#non_imp_3994_3588_thm).  Also: [206 !-> 1648](https://github.com/teorth/equational_theories/pull/606), and Asterix !-> Oberlix, and Oberlix !-> Asterix are additional Austin pairs.
+
+Recap the results from [this thread[[https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs]
 
 ## AI/ML-assisted contributions
 
