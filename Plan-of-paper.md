@@ -47,7 +47,7 @@ Describe the Lean framework we used to formalize the project, covering technical
 * "Universe hell" issues
 * Additional verification (axiom checking, Leanchecker, etc.)
 * use of `conjecture` keyword
-* Use of namespaces to avoid collisions between contributions
+* Use of namespaces to avoid collisions between contributions.  (Note: we messed up with this with `FreeMagma`!  Should have namespaced back end results as well as front end ones.)
 * Use of `Facts` command to efficiently handle large numbers of anti-implications at once
 
 ### Upstream contributions
