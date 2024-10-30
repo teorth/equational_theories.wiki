@@ -128,6 +128,7 @@ Describe various automated theorem provers deployed in the project, with some st
 * Vampire
 * More elementary substitutions
 * egg
+* [duper](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/479643838)
 
 Any comparative study of semi-automated methods with fully automated ones?  In principle the semi-automated approach could be more automated using a script or "agent" to call various theorem provers.  See [this discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/A.20magma.20of.20order.20.3C.2013.20-.20for.20Equation2531.3F).
 
