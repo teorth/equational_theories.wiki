@@ -539,3 +539,17 @@ Of the unproven claims, we conjecturally have
 A quiet day, with no movement on the dashboard.  We [understand the syntactic approach to 854 better](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479390458); unfortunately, it does not seem to actually give any progress on the three remaining implications, despite resolving two others. For the last remaining implication (up to equivalence) for the weak central groupoid equation 1485, we are [beginning to explore the free magma with one generator for this law](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479392726) (inspired by the 854 progress), and have discovered an interesting [paper of Kundgen, Leander, and Thomassen](https://www.sciencedirect.com/science/article/pii/S0097316511000616) discussing ways to modify central groupoids that may be useful.  And for the Ramanujan-like equation 1323, [Bernard Reinke has proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/479434849) a somewhat sophisticated piecewise noncommutative linear ansatz that is not immediately ruled out by the many "immunities" that this problem has, and could be the way forward.  
 
 [Alex Meiburg proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543/near/479506013) a variant of the project in which we study implications of laws "up to change of operation".  For instance, [Tarski's axiom 543](https://teorth.github.io/equational_theories/implications/?543), which codifies subtraction in an abelian group, is neither commutative or associative, but it can define an addition law on the same group, which is both commutative and associative.  This is a type of relationship that our current project is not well equipped to detect.
+
+# Day 35 (Oct 30)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586838           | 13268317         | 202      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 64               | 118              | 20            |
+
+Another slow day. [I had convinced myself](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479592862) at one point that the unique factorization property recently discovered for the free 854 magma could "fix" the previously failed greedy algorithm approach; on working out the details the argument fell apart, but it did uncover a previously unnoticed partial ordering on 854 magmas which could be a useful clue.  Bernhard Reinke and Pace Nielsen are [continuing to probe](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) the piecewise noncommutative linear approach to equations such as 1323, with some highly nontrivial Grobner basis computations showing up.  [Kevin M has proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479613790) a potential infinite model for weak central groupoids involving a special zero-like element.
