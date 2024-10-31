@@ -553,3 +553,17 @@ Of the unproven claims, we conjecturally have
 | 0               | 0               | 64               | 118              | 20            |
 
 Another slow day. [I had convinced myself](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479592862) at one point that the unique factorization property recently discovered for the free 854 magma could "fix" the previously failed greedy algorithm approach; on working out the details the argument fell apart, but it did uncover a previously unnoticed partial ordering on 854 magmas which could be a useful clue.  Bernhard Reinke and Pace Nielsen are [continuing to probe](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) the piecewise noncommutative linear approach to equations such as 1323, with some highly nontrivial Grobner basis computations showing up.  [Kevin M has proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479613790) a potential infinite model for weak central groupoids involving a special zero-like element.
+
+# Day 35 (Oct 30)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586838           | 13268317         | 202      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 66               | 122              | 14            |
+
+Some significant progress on the theoretical front.  [The greedy algorithm approach on 854 has been repaired](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479794847), by adding an additional axiom that rules out the partial ordering discovered previously from becoming non-trivial.  Matthew Bolan was then able to use this greedy algorithm to resolve all remaining implications from 854, which is now (pending Lean formalization, which Mario Carneiro is working on with impressive efficiency) should officially "close off" this cluster of implications, although our understanding of the 854 rule is still somewhat incomplete, and this rule remains a fascinating object of study, being an algebraic structure with an alien blend of structure and randomness.  In parallel to this, [Jose Brox has revived](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/479884486) an old construction method of Kisielewicz which could provide a simpler solution to the 854 problems, but also possibly resolve some of the remaining implications as well.  And over on the 1485 thread, [Andy Jiang made some further analysis](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479806797) on Kevin's proposed infinite model.
