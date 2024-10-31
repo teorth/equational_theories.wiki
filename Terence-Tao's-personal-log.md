@@ -554,7 +554,7 @@ Of the unproven claims, we conjecturally have
 
 Another slow day. [I had convinced myself](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479592862) at one point that the unique factorization property recently discovered for the free 854 magma could "fix" the previously failed greedy algorithm approach; on working out the details the argument fell apart, but it did uncover a previously unnoticed partial ordering on 854 magmas which could be a useful clue.  Bernhard Reinke and Pace Nielsen are [continuing to probe](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) the piecewise noncommutative linear approach to equations such as 1323, with some highly nontrivial Grobner basis computations showing up.  [Kevin M has proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479613790) a potential infinite model for weak central groupoids involving a special zero-like element.
 
-# Day 35 (Oct 30)
+# Day 36 (Oct 31)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
