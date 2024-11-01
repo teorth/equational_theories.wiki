@@ -567,3 +567,17 @@ Of the unproven claims, we conjecturally have
 | 0               | 0               | 66               | 122              | 14            |
 
 Some significant progress on the theoretical front.  [The greedy algorithm approach on 854 has been repaired](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479794847), by adding an additional axiom that rules out the partial ordering discovered previously from becoming non-trivial.  Matthew Bolan was then able to use this greedy algorithm to resolve all remaining implications from 854, which is now (pending Lean formalization, which Mario Carneiro is working on with impressive efficiency) should officially "close off" this cluster of implications, although our understanding of the 854 rule is still somewhat incomplete, and this rule remains a fascinating object of study, being an algebraic structure with an alien blend of structure and randomness.  In parallel to this, [Jose Brox has revived](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/479884486) an old construction method of Kisielewicz which could provide a simpler solution to the 854 problems, but also possibly resolve some of the remaining implications as well.  And over on the 1485 thread, [Andy Jiang made some further analysis](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479806797) on Kevin's proposed infinite model.
+
+# Day 37 (Nov 1)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586840           | 13268321         | 196      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 59               | 123              | 14            |
+
+The dashboard shows a bit of movement.  [Mario Carneiro has formalized](https://github.com/teorth/equational_theories/pull/768) the recent resolution of the 854 cluster of implications; now only four equations (1485, 1516, 1323, and 1729) remain to be analyzed.  After [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Remaining.20unformalized.20theorems.3F) about the remaining unformalized tasks, some minor housekeeping was done to prune the number of explicit conjectures to be formalized slightly, down to 59.  Kevin M, Matthew Bolan, Andy Jiang, and Jose Brox are [continuing to make progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479997920) constructing an infinite model of the weak central groupoid law 1485 that will refute the remaining implications from that equation, in part with ATP assistance; the model is displaying some intriguing symmetries, but remains incomplete.
