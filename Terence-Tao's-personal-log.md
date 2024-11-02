@@ -581,3 +581,22 @@ Of the unproven claims, we conjecturally have
 | 0               | 0               | 59               | 123              | 14            |
 
 The dashboard shows a bit of movement.  [Mario Carneiro has formalized](https://github.com/teorth/equational_theories/pull/768) the recent resolution of the 854 cluster of implications; now only four equations (1485, 1516, 1323, and 1729) remain to be analyzed.  After [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Remaining.20unformalized.20theorems.3F) about the remaining unformalized tasks, some minor housekeeping was done to prune the number of explicit conjectures to be formalized slightly, down to 59.  Kevin M, Matthew Bolan, Andy Jiang, and Jose Brox are [continuing to make progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479997920) constructing an infinite model of the weak central groupoid law 1485 that will refute the remaining implications from that equation, in part with ATP assistance; the model is displaying some intriguing symmetries, but remains incomplete.
+
+# Day 38
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 59               | 123              | 8             |
+
+A significant advance on the dashboard: the weak central groupoid equation, which we had believed to be the "final boss" of this project, [has been completely resolved](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/480041197)!  The painstaking efforts by Kevin M, Matthew Bolan, Andy Jiang, and Jose Brox to construct a specific model for this equation by imposing additional axioms as guided by ATPs, has in fact paid off by producing a weak central groupoid of order 32 that refutes all outstanding implications from this law, and it was promptly entered into the database by Vlad Tsyrklevich.  This new example was initially mysterious, but it was quickly [illuminated by Bruno Le Floch](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/480128244), who gave an explicit form of the magma law that revealed it to be a fifth power of the order 2 weak central groupoid, "twisted" by an order 5 automorphism.  In retrospect one could have settled this particular equation long ago if we had observed it had this ability to twist its magmas if there was such an automorphism present.  Amir Livne Bar-On and Andy Jiang 
+then tested this technique on the other outstanding equations, but unfortunately the semigroup of twists appears to be trivial in those cases.  Nevertheless, this is a [nice pair of new methods](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Ways.20to.20analyze.20a.20given.20equation) to add to our growing list of techniques to analyze equational laws.
+
+Amusingly, our outstanding conjecture count is now so low that the completion percentage on the dashboard has been rounded up to "100.0000%".  
+
+A [technical issue has arisen](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Mathlib.20Bump) with some of the code we used to formalize syntactically the 4694 equations we have studied. In order to do the computation quickly, we use the `native_decide` method, which relies on trusting the Lean compiler to perform formal verifications.  Ideally for our final Lean-formalized theorem we would like to avoid this method (and use Lean's internal `decide` method instead, which is slower), but we have not yet settled on the best long-term fix.
