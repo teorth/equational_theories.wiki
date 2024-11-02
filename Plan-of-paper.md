@@ -25,7 +25,7 @@ Speculative: uncover "Mathematics from Mars", as discussed [here](https://leanpr
 ### Summary of equation analysis techniques
 
 Some recapitulation of [this thread](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Ways.20to.20analyze.20a.20given.20equation).
-Several can be discussed in separate sections afterwards.
+Several can be discussed in separate sections afterwards.  Perhaps make a separation between easily automatable techniques (that can be used to sweep the entire graph), and techniques that require human attention (which one would only perform either on selected subgraphs, or on survivors of automated sweeps).
 
 ## Mathematical foundations
 
