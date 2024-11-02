@@ -582,7 +582,7 @@ Of the unproven claims, we conjecturally have
 
 The dashboard shows a bit of movement.  [Mario Carneiro has formalized](https://github.com/teorth/equational_theories/pull/768) the recent resolution of the 854 cluster of implications; now only four equations (1485, 1516, 1323, and 1729) remain to be analyzed.  After [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Remaining.20unformalized.20theorems.3F) about the remaining unformalized tasks, some minor housekeeping was done to prune the number of explicit conjectures to be formalized slightly, down to 59.  Kevin M, Matthew Bolan, Andy Jiang, and Jose Brox are [continuing to make progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479997920) constructing an infinite model of the weak central groupoid law 1485 that will refute the remaining implications from that equation, in part with ATP assistance; the model is displaying some intriguing symmetries, but remains incomplete.
 
-# Day 38
+# Day 38 (Nov 2)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
