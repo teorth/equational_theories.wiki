@@ -602,3 +602,22 @@ Amusingly, our outstanding conjecture count is now so low that the completion pe
 A [technical issue has arisen](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Mathlib.20Bump) with some of the code we used to formalize syntactically the 4694 equations we have studied. In order to do the computation quickly, we use the `native_decide` method, which relies on trusting the Lean compiler to perform formal verifications.  Ideally for our final Lean-formalized theorem we would like to avoid this method (and use Lean's internal `decide` method instead, which is slower), but we have not yet settled on the best long-term fix.
 
 Some GUI improvements: Amir Livne Bar-On [has implemented](https://github.com/teorth/equational_theories/pull/766) a nice additional feature for "[Equation Explorer](https://teorth.github.io/equational_theories/implications/)": implications now have a "Show proof" button that can be used to see the chain of Lean statements used to prove that implication.  And Vlad Tsyrklevich [has implemented](https://github.com/teorth/equational_theories/pull/776) a "show neighborhood" feature for "[Graphiti](https://teorth.github.io/equational_theories/graphiti/)" that lets one see all implications within a certain distance in the Hasse diagram from a given set of laws.
+
+
+# Day 39 (Nov 3)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 59               | 123              | 8             |
+
+No movement on the dashboard today, but we have [some ideas on how to attack 1516](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255), and we have a better understanding of the "twisting semigroup" approach that resolves 1485 (and, we now realize, can be [retroactively viewed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/480287427) as implementing our previous resoution of 1117).
+
+The technical issue with using `native_decide` has been [largely resolved](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/LawsComplete.20by.20proof.20term.20generation) through a refactoring of the code.  Thanks to Mario Carneiro, Joachim Breitner, Pietro Monticone, and Shreyas Srinivas for working tirelessly to resolve the problem!
+
+Harald Husum has created a [nice interactive plot](https://leanprover.zulipchat.com/user_uploads/3121/_9C2SC3Hf7EOsSDmgAKpJWoA/stats_with_color.html) of the different equations in the graph, depicting how many (equivalence classes) of other laws they imply, or are implied by, as well as the number of variables in the equation.  This shows visually that equations with many variables tend to imply a lot of equations but are in turn implied by relatively few equations, and conversely for equations with few variables.
