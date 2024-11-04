@@ -88,4 +88,4 @@ It was shown [by Kisielewicz](https://teorth.github.io/equational_theories/bluep
 
 ## Equations 910472 `x ◇ (y ◇ (x ◇ z)) = (x ◇ (y ◇ x)) ◇ z`, 930594 `x ◇ ((y ◇ z) ◇ y) = ((x ◇ y) ◇ z) ◇ y`, 914612 `x ◇ (y ◇ (x ◇ z)) = ((x ◇ y) ◇ x) ◇ z`, 916037 `x ◇ (y ◇ (z ◇ y)) = ((x ◇ y) ◇ z) ◇ y`, 936498 `(x ◇ y) ◇ (z ◇ x) = (x ◇ (y ◇ z)) ◇ x`, 921941 `x ◇ ((y ◇ z) ◇ x) = (x ◇ y) ◇ (z ◇ x)`: the Bol-Moufang axioms
 
-The equations for [Bol-Moufang loops](https://en.wikipedia.org/wiki/Bol_loop).
+The first two equations 910472, 930594 are the axioms for [left and right Bol loops](https://en.wikipedia.org/wiki/Bol_loop) (if one also assumes the loop axiom that an identity element exists).  A [Moufang loop](https://en.wikipedia.org/wiki/Moufang_loop) is a loop that is both left Bol and right Bol; this is equivalent (for loops) to any one of the other four equations 914612, 916037, 936498, 921941 holding.
