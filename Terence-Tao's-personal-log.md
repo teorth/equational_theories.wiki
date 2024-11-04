@@ -621,3 +621,17 @@ No movement on the dashboard today, but we have [some ideas on how to attack 151
 The technical issue with using `native_decide` has been [largely resolved](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/LawsComplete.20by.20proof.20term.20generation) through a refactoring of the code.  Thanks to Mario Carneiro, Joachim Breitner, Pietro Monticone, and Shreyas Srinivas for working tirelessly to resolve the problem!
 
 Harald Husum has created a [nice interactive plot](https://leanprover.zulipchat.com/user_uploads/3121/_9C2SC3Hf7EOsSDmgAKpJWoA/stats_with_color.html) of the different equations in the graph, depicting how many (equivalence classes) of other laws they imply, or are implied by, as well as the number of variables in the equation.  This shows visually that equations with many variables tend to imply a lot of equations but are in turn implied by relatively few equations, and conversely for equations with few variables.
+
+# Day 40 (Nov 4)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 59               | 123              | 8             |
+
+Another quiet day.  Alex Meiburg has [proven some basic implications](https://github.com/teorth/equational_theories/pull/785) concerning the Bol/Moufang laws, which are not in our initial set of 4694 equations but are in an extended set.  [Jose Brox, Bernhard Reinke, and others are experimenting](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) with Kisiliewicz-type constructions to resolve 1323, but the constructions aren't quite obeying the law in all cases yet.  For 1516, we have a [difficult possible approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480328962) based on completely classifying the free magma, as well as a [potentially simpler approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480274735) in which we impose some additional axioms, such as requiring cubes to be constant.
