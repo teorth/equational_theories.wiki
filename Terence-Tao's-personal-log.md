@@ -635,3 +635,23 @@ Of the unproven claims, we conjecturally have
 | 0               | 0               | 59               | 123              | 8             |
 
 Another quiet day.  Alex Meiburg has [proven some basic implications](https://github.com/teorth/equational_theories/pull/785) concerning the Bol/Moufang laws, which are not in our initial set of 4694 equations but are in an extended set.  [Jose Brox, Bernhard Reinke, and others are experimenting](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) with Kisielewicz-type constructions to resolve 1323, but the constructions aren't quite obeying the law in all cases yet.  For 1516, we have a [difficult possible approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480328962) based on completely classifying the free magma, as well as a [potentially simpler approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480274735) in which we impose some additional axioms, such as requiring cubes to be constant.
+
+# Day 41 (Nov 5)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 59               | 123              | 8             |
+
+Again no movement on the primary dashboard, but a secondary project [has been fully resolved](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs) (mostly by Vlad Tsyrklevich): the version of the implication graph for finite magmas (as opposed to arbitrary magmas) is (conjecturally) fully complete!  This is not in conflict with the above dashboard, because the 8 remaining anti-implications in the original project were known to be "immune" to finite counterexamples (and are thus listed as true implications for the finite magma version of the implication graph).  In fact, a couple hundred such implications were found to automatically be of this form (using the fact that on a finite set, surjectivity implies injectivity and vice versa).  There were still four outstanding implications that could not be resolved through this approach (or through the existing work on the primary project), but it turns out that there is a [cute variant](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/480601897) of the "surjectivity is equivalent to injectivity for finite sets" statement that finishes the job there.
+
+We are inching towards few viable strategies to resolve 1516, in particular we [may have a candidate](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480750136) for an (over-complete) rewriting system for this equation.  And Matthew Bolan has computed the twisting monoid for all 4694 equations, thus finding all possible implications that could have been refuted by the method (unfortunately this list does not include any of the currently unformalized implications).
+
+There was a previous technical issue that some of our Lean verification checks had not been implemented properly.  Now that they are, they are picking up [some versioning issues](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Mathlib.20Bump/near/480728965) in upgrading to the latest version of Mathlib.  Pietro Monticone and Shreyas Srinivas are currently working to fix the problems.
+
+Harald Husum [produced a variant of his previous interactive image](https://leanprover.zulipchat.com/user_uploads/3121/-LQNeHqYP_owMWfJpujxOdjy/stats.html) of the implication graph, now colored by the size of the smallest known finite magma (if it exists).  This illustrated that most equations have an order 2 model, and the few that do not, imply very few other equations.
