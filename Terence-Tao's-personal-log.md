@@ -655,3 +655,5 @@ We are inching towards few viable strategies to resolve 1516, in particular we [
 Our regular weekly updates to the latest version of Mathlib has generated [some breakages in our project](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Mathlib.20Bump/near/480728965).  Pietro Monticone and Shreyas Srinivas are currently working to fix the problems.  We are considering reducing the frequency of the Mathlib updates to reduce the amount of maintainance needed to deal with these sorts of issues. UPDATE: It appears that all the breakages have now been fixed.
 
 Harald Husum [produced a variant of his previous interactive image](https://leanprover.zulipchat.com/user_uploads/3121/-LQNeHqYP_owMWfJpujxOdjy/stats.html) of the implication graph, now colored by the size of the smallest known finite magma (if it exists).  This illustrated that most equations have an order 2 model, and the few that do not, imply very few other equations.
+
+Note: starting from this date, updates will become less frequent.
