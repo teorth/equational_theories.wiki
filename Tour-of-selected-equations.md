@@ -86,6 +86,10 @@ It was shown [by McCune, Veroff, Fitelson, Harris, Feist, and Wos](https://teort
 
 It was shown [by Kisielewicz](https://teorth.github.io/equational_theories/blueprint/sect0001.html#Kisielewicz) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#kis-thm).
 
+## Equation 906021: `x ◇ (y ◇ (x ◇ x)) = (x ◇ y) ◇ (x ◇ x)`
+
+The second law of a [Jordan algebras](https://en.wikipedia.org/wiki/Jordan_algebra).  (The first is the commutative law, Equation 43.)
+
 ## Equations 910472 `x ◇ (y ◇ (x ◇ z)) = (x ◇ (y ◇ x)) ◇ z`, 930594 `x ◇ ((y ◇ z) ◇ y) = ((x ◇ y) ◇ z) ◇ y`, 914612 `x ◇ (y ◇ (x ◇ z)) = ((x ◇ y) ◇ x) ◇ z`, 916037 `x ◇ (y ◇ (z ◇ y)) = ((x ◇ y) ◇ z) ◇ y`, 936498 `(x ◇ y) ◇ (z ◇ x) = (x ◇ (y ◇ z)) ◇ x`, 921941 `x ◇ ((y ◇ z) ◇ x) = (x ◇ y) ◇ (z ◇ x)`: the Bol-Moufang axioms
 
 The first two equations 910472, 930594 are the axioms for [left and right Bol loops](https://en.wikipedia.org/wiki/Bol_loop) (if one also assumes the loop axiom that an identity element exists).  A [Moufang loop](https://en.wikipedia.org/wiki/Moufang_loop) is a loop that is both left Bol and right Bol; this is equivalent (for loops) to any one of the other four equations 914612, 916037, 936498, 921941 holding.
