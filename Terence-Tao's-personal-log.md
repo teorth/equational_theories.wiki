@@ -657,3 +657,21 @@ Our regular weekly updates to the latest version of Mathlib has generated [some 
 Harald Husum [produced a variant of his previous interactive image](https://leanprover.zulipchat.com/user_uploads/3121/-LQNeHqYP_owMWfJpujxOdjy/stats.html) of the implication graph, now colored by the size of the smallest known finite magma (if it exists).  This illustrated that most equations have an order 2 model, and the few that do not, imply very few other equations.
 
 Note: starting from this date, updates will become less frequent.
+
+# Day 43 (Nov 7)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 59               | 123              | 8             |
+
+Again, no movement on the dashboard the last two days, but work is ongoing in many different directions.  We are slowly learning how to use ATPs to help explore various strategies.  For 1323, Jose Brox and Bernhard Reinke [have been experimenting](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/481113076) to adding various additional laws to try to simplify the structure of the magma, without accidentally proving the law we want to disprove, with ATPs helping to rapidly rule out suggestions that won't work.  [Kevin M, Pace Nielsen and myself have been doing similar things](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480718003) over at 1516, though with a rather different approaches (trying to add as few additional rules as possible to close the argument, rather than as many); my approach for 1516 was becoming too complex (it has quite a lot of "sporadic" consequences, particularly regarding squares and cubes), but following a suggestion [from Andy Jiang](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/481024094), I have proposed a simpler version of it for 1323.  [Amir Livne Bar-On also has clarified](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480794355) an interesting order 8 model for 1516, while Ibrahim Tencer introduced a [modified abelian ansatz](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/481116740) for 1323, while Jose Brox and Bruno Le Floch [analyzed a piecewise linear ansatz](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/481214264) for the same equation.
+
+[Alex Meiburg and Bruno Le Floch have been studying laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) that are in some sense "definably equivalent" to a law for groups or abelian groups.  Even pinning down what "definably equivalent" means is non-trivial, but things are gradually getting clearer.
+
+The many recent issues related to Mathlib updates [has triggered an extensive discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Mathlib.20Bump) on how frequently we should keep updating to Mathlib, and more generally what the relationship with Mathlib should be going forward.  We don't exactly have a consensus on these questions yet, but it is healthy to have these discussions, and hopefully we can converge to a sustainable solution.
