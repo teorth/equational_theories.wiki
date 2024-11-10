@@ -42,13 +42,18 @@ This law is a non-trivial example of a _confluent law_: a law in which every wor
 
 In 1938, Tarski showed that this law describes abelian groups: a magma obeys this law if and only if it has the structure of an abelian group, for which the magma operation is given by subtraction: `x ◇ y = x - y`.
 
+## Equation [854 `x = x ◇ ((y ◇ z) ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/blueprint/854-chapter.html): A "liquid" law.
+
+Most laws tend to feel either "solid", in that their models have a lot of algebraic structure (or are forced to be almost trivial), or "gaseous", in that there is extensive freedom in their models, and little structure.  This law is at an unusual intermediate state, that one might call "liquid".  One the one hand, it [implies many other laws](https://teorth.github.io/equational_theories/graphiti/?render=true&highlight_red=854&implies=854) and its models have intriguing structure, including a an associated directed graph and pre-order.  Its free magma, while difficult to describe, does obey some interesting laws, such as a unique factorization property that can already be used to refute some implications.  On the other hand, there are many sporadic solutions, including a [specific example of order 12](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1/near/478094170) that was discovered through an ATP and could also refute implications.  Furthermore, given a finite magma solving this law, it is often possible to extend it by adding one more element, in sharp contrast to say the situation with finite groups, creating quite a large class of additional examples of this law.
+
+
 ## Equations [917 `x = y ◇ ((y ◇ y) ◇ (x ◇ y))`](https://teorth.github.io/equational_theories/implications/?917) "Hardy",  [1729 `x = (y ◇ y) ◇ ((y ◇ x) ◇ y)`](https://teorth.github.io/equational_theories/implications/?1729) "Ramanujan", and [2541 `x = (y ◇ ((y ◇ y) ◇ x)) ◇ y`](https://teorth.github.io/equational_theories/implications/?2541) "Littlewood"
 
 Three closely related equations.  They are [known to be equivalent for finite magmas](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1).  For infinite magmas, Ramanujan implies Littlewood, but the other five implications between these laws are now known to be false (with [rather sophisticated counterexamples](https://teorth.github.io/equational_theories/blueprint/1323-chapter.html) in some cases).
 
 ## Equation [1485 `x = (y ◇ x) ◇ (x ◇ (z ◇ y))`](https://teorth.github.io/equational_theories/implications/?1485): the weak central groupoid law
 
-A weaker form of the central groupoid law (Equation 168).  Still [poorly understood at present](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485).
+A weaker form of the central groupoid law (Equation 168).  Has some intriguing structure; for instance, all known finite examples have cardinality that is either a perfect square, or twice a perfect square, and such weak central groupoids can be associated to a directed graph obeying an intriguing axiom on its 5-cycles.  A specific such example, of order 32, has led to the development of a "twisting semigroup" method that can rule out a small number of select implications.  Discussed extensively [here](https://teorth.github.io/equational_theories/blueprint/weak-central-groupoids-chapter.html).
 
 ## Equation [1571 `x = (y ◇ z) ◇ (y ◇ (x ◇ z))`](https://teorth.github.io/equational_theories/implications/?1571): a law for abelian groups of exponent 2
 
