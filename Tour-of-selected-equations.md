@@ -78,7 +78,7 @@ It was shown [by Knuth](https://teorth.github.io/equational_theories/blueprint/s
 
 [Kisielewicz showed](https://teorth.github.io/equational_theories/blueprint/sect0001.html#Kisielewicz2) that this law is an Austin law: [it has no non-trivial finite models, but it has an infinite model](https://teorth.github.io/equational_theories/blueprint/infinite-model-chapter.html#kis-thm2).  He also showed there is no shorter Austin law.
 
-## Equation 345169 `x = y ◇ ((x ◇ y) ◇ y) ◇ (x ◇ (z ◇ y))`: the Sheffer stroke law
+## Equation 345169 `x = (y ◇ ((x ◇ y) ◇ y)) ◇ (x ◇ (z ◇ y))`: the Sheffer stroke law
 
 It was shown [by McCune, Veroff, Fitelson, Harris, Feist, and Wos](https://teorth.github.io/equational_theories/blueprint/sect0001.html#mccune_et_al) that [this law defines](https://teorth.github.io/equational_theories/blueprint/implications-chapter.html#sheffer) the [Sheffer stroke](https://en.wikipedia.org/wiki/Sheffer_stroke).
 
