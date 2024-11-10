@@ -93,3 +93,7 @@ The second law of a [Jordan algebras](https://en.wikipedia.org/wiki/Jordan_algeb
 ## Equations 910472 `x ◇ (y ◇ (x ◇ z)) = (x ◇ (y ◇ x)) ◇ z`, 930594 `x ◇ ((y ◇ z) ◇ y) = ((x ◇ y) ◇ z) ◇ y`, 914612 `x ◇ (y ◇ (x ◇ z)) = ((x ◇ y) ◇ x) ◇ z`, 916037 `x ◇ (y ◇ (z ◇ y)) = ((x ◇ y) ◇ z) ◇ y`, 936498 `(x ◇ y) ◇ (z ◇ x) = (x ◇ (y ◇ z)) ◇ x`, 921941 `x ◇ ((y ◇ z) ◇ x) = (x ◇ y) ◇ (z ◇ x)`: the Bol-Moufang axioms
 
 The first two equations 910472, 930594 are the axioms for [left and right Bol loops](https://en.wikipedia.org/wiki/Bol_loop) (if one also assumes the loop axiom that an identity element exists).  A [Moufang loop](https://en.wikipedia.org/wiki/Moufang_loop) is a loop that is both left Bol and right Bol; this is equivalent (for loops) to any one of the other four equations 914612, 916037, 936498, 921941 holding.
+
+## Equation 42323216 `x = y ◇ ((((y ◇ y) ◇ x) ◇ z) ◇ (((y ◇ y) ◇ y) ◇ z))`: the Higman-Neumann axiom
+
+This axiom characterizes division in a (not necessarily abelian) group, as was [worked out by Higman and Neumannin in 1956](https://mathscinet.ams.org/mathscinet/relay-station?mr=57866).  [It appears to be the shortest such axiom](https://www.cs.unm.edu/~mccune/projects/gtsax/).
