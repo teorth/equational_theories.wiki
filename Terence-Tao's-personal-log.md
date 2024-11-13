@@ -698,7 +698,6 @@ Elsewhere, more clarity has been achieved on the finite magma variant of the pro
 
 # Day 47 (Nov 11)
 
-
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
 | 10657           | 8167622         | 586845           | 13268322         | 190      |
@@ -714,3 +713,22 @@ More progress on the dashboard: the "squares first!" method that resolved 1323, 
 [Matthew Bolan, Daniel Weber, and others have made progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/713.2C.201289.2C.201447) on three equations (representing 20 implications) that we had previously resolved using a greedy approach powered by large SAT solver calculations, which made them unsuitable for formalizing in our current version of Lean.  By introducing a new technique of imposing constraints in the greedy algorithm, such as ruling out idempotents or forcing a homomorphism to a given reference magma, many of the rules in the greedy ruleset could be eliminated.  In one of the three equations, the proof is now SAT-solver free and suitable (in principle) for translation into Lean; the other two are still being worked on.  It is also possible that similar techniques could handle other outstanding unformalized equations, in particular 1076 which is responsible for 80 of the 190 outstanding implications.
 
 Shreyas Srinivas [gave a preliminary update](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/About.201729.20vs.20817) on the last remaining unresolved equation, the "Ramanujan" equation 1729.  Thus far the results have mostly reported negative progress, but this follows a similar trajectory in other equations in which a number of initially promising approaches are gradually ruled out one by one until the eventually successful method is finally brought into view.
+
+# Day 49 (Nov 13)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 62               | 126              | 2             |
+
+The dashboard is again static, but a lot of progress behind the scenes.  We now [have an approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/About.201729.20vs.20817/near/482047070) to resolve the last remaining implication (1729=>255) and its dual, based on the "squares first!" method that also was behind the previous two resolutions; one needs a suitable base model on the squares to get started, but Shreyas Srinivas has some ideas on using some data structure-inspired constructions to do this.  For the remaining outstanding implications, we have [found proofs of most of them](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/713.2C.201289.2C.201447/near/482096595) that avoid the translation-invariant greedy approach and are closer to the "vanilla greedy" method that is already automated; this will hopefully allow for many of the unformalized resolutions to be resolved in a semi-automated fashion.
+
+The finite magma (or "Austin pair") variant of the project is becoming more tightly integrated into the main project.  Vlad Tsyrklevich [has implemented support](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Finite.20graph.20support.20in.20equation.20explorer.2Fgraphiti) for the finite implications into [Equation Explorer](https://teorth.github.io/equational_theories/implications/) and [Graphiti](https://teorth.github.io/equational_theories/graphiti/); the status of the finite implication graph is perhaps a couple weeks behind that of the classic implication graph, but the gap does not seem insurmountable.  Vlad has also [started systematically investigating](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205) "Austin laws of order 5": laws that are trivial for finite magmas, but non-trivial for infinite magmas, aided by a <A HREF="https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Statistics.20of.20higher-order.20equations/near/482068948">new script</A> by Bruno Le Floch to quickly look up the equation id of any reasonable length equation.
+
+[Alex Meiburg, Bruno Le Floch, and others are discussing ways](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) in which operations obeying one law can define (slightly different) operations obeying another law, for instance an operation obeying a law for addition in an abelian group could define a law for subtraction.  It seems that one might be able to get definitive answers here for laws defining well known operations, such as multiplication or division in a non-abelian group.
+
