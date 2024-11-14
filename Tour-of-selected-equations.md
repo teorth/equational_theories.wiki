@@ -101,4 +101,4 @@ The first two equations 910472, 930594 are the axioms for [left and right Bol lo
 
 ## Equation 42323216 `x = y ◇ ((((y ◇ y) ◇ x) ◇ z) ◇ (((y ◇ y) ◇ y) ◇ z))`: the Higman-Neumann axiom
 
-This axiom characterizes division in a (not necessarily abelian) group, as was [worked out by Higman and Neumannin in 1956](https://mathscinet.ams.org/mathscinet/relay-station?mr=57866).  [It appears to be the shortest such axiom](https://www.cs.unm.edu/~mccune/projects/gtsax/).
+This axiom characterizes division in a (not necessarily abelian) group, as was [worked out by Higman and Neumannin in 1956](https://mathscinet.ams.org/mathscinet/relay-station?mr=57866).  [It is one of the shortest such axioms](https://www.cs.unm.edu/~mccune/projects/gtsax/).
