@@ -732,3 +732,23 @@ The finite magma (or "Austin pair") variant of the project is becoming more tigh
 
 [Alex Meiburg, Bruno Le Floch, and others are discussing ways](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) in which operations obeying one law can define (slightly different) operations obeying another law, for instance an operation obeying a law for addition in an abelian group could define a law for subtraction.  It seems that one might be able to get definitive answers here for laws defining well known operations, such as multiplication or division in a non-abelian group.
 
+
+# Day 49 (Nov 13)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586845           | 13268322         | 190      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 62               | 126              | 2             |
+
+No explicit movement on the dashboard, but [two](https://github.com/teorth/equational_theories/pull/831) [implications](https://github.com/teorth/equational_theories/pull/830) (and their duals) are very close to being formalized, and the final (again up to duality) unresolved implication mainly just needs a suitable base model to start the "squares first" argument.  So I expect movement on these fronts.  Bernhard Reinke also [uncovered an issue](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/482611201) with a recently (informally) established refutation I had written, but a [patch has been implemented](https://github.com/teorth/equational_theories/pull/837).
+
+Bruno le Floch and Jose Brox have been [investigating a spinoff question](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups), which is to locate all the order 8 "Higman-Neumann laws": laws that characterize division in a non-abelian group.  It is known that any such law must have order 8, and Higman and Neumann produced a single such example of an order 8 law, but it appears that there are some additional equivalent laws of equal length.  One consequence of these sorts of investigations is that we are [learning more](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Bug.20in.20Mace4.20isofilter.20.28Windows.29) [about the](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Big.20difference.20with.20Mace4) strengths and weaknesses of different ATPs.
+
+The finite magma graph had 26 outstanding implications (after reducing by conjectures and duality); five of them [have now been resolved](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/482525422).  [Steady progress is also being made](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205) by multiple contributors on determining all the laws of order 5 that only have trivial models.
+
+Eric Taucher has [made a prototype](https://github.com/EricGT/Equational-implication-graph-four-operations) "Finite Magma game" in which one can attempt to fill in a magma in a "Sudoku" style to obey various axioms.  It is still in very early stages of development, but this could be a very nice outreach tool to popularize the project in the long term.
