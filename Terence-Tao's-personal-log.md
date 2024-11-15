@@ -733,7 +733,7 @@ The finite magma (or "Austin pair") variant of the project is becoming more tigh
 [Alex Meiburg, Bruno Le Floch, and others are discussing ways](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) in which operations obeying one law can define (slightly different) operations obeying another law, for instance an operation obeying a law for addition in an abelian group could define a law for subtraction.  It seems that one might be able to get definitive answers here for laws defining well known operations, such as multiplication or division in a non-abelian group.
 
 
-# Day 49 (Nov 13)
+# Day 51 (Nov 15)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
