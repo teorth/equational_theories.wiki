@@ -752,3 +752,21 @@ Bruno le Floch and Jose Brox have been [investigating a spinoff question](https:
 The finite magma graph had 26 outstanding implications (after reducing by conjectures and duality); five of them [have now been resolved](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/482525422).  [Steady progress is also being made](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205) by multiple contributors on determining all the laws of order 5 that only have trivial models.
 
 Eric Taucher has [made a prototype](https://github.com/EricGT/Equational-implication-graph-four-operations) "Finite Magma game" in which one can attempt to fill in a magma in a "Sudoku" style to obey various axioms.  It is still in very early stages of development, but this could be a very nice outreach tool to popularize the project in the long term.
+
+# Day 53 (Nov 17)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586846           | 13268323         | 188      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 61               | 125              | 2             |
+
+A little bit of movement on the dashboard; [Bernhard Reinke has formalized](https://github.com/teorth/equational_theories/pull/831) one of the translation-invariant greedy constructions, and is now looking to adapt that formalization to some other currently unformalized refutations.
+
+There was a scare with the 1323 construction, when Bruno Le Floch [pointed out an important typo](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/482802785) in the blueprint argument for this equation; fortunately it was possible to patch this argument, though at the cost of making it more inelegant.  On the other hand, this also uncovered a problem with adapting this construction to the outstanding implication 1729->817: [it turns out](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/About.201729.20vs.20817/near/482880664) that all such constructions also automatically obey 817!  Presumably this can again be fixed by making the model more complicated, but it is still an annoying obstacle for the final unresolved implication.
+
+In [the search to classify all order 8 Higman-Neumann axioms for group division](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups), Bruno Le Floch, Jose Brox, and Vlad Tsyrklevich have determined the list up to about 80 potential candidates. Interestingly, some of them can be proven to be are group division axioms for finite magmas, but there is a chance that a greedy construction can show at least some of them are not of this type in the infinite case.
