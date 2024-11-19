@@ -770,3 +770,40 @@ A little bit of movement on the dashboard; [Bernhard Reinke has formalized](http
 There was a scare with the 1323 construction, when Bruno Le Floch [pointed out an important typo](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/482802785) in the blueprint argument for this equation; fortunately it was possible to patch this argument, though at the cost of making it more inelegant.  On the other hand, this also uncovered a problem with adapting this construction to the outstanding implication 1729->817: [it turns out](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/About.201729.20vs.20817/near/482880664) that all such constructions also automatically obey 817!  Presumably this can again be fixed by making the model more complicated, but it is still an annoying obstacle for the final unresolved implication.
 
 In [the search to classify all order 8 Higman-Neumann axioms for group division](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups), Bruno Le Floch, Jose Brox, and Vlad Tsyrklevich have determined the list up to about 80 potential candidates. Interestingly, some of them can be proven to be group division axioms for finite magmas, but there is a chance that a greedy construction can show at least some of them are not of this type in the infinite case.
+
+# Day 55 (Nov 19)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586854           | 13268337         | 166      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 51               | 113              | 2             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10736           | 8167997         | 586201           | 13268288         | 414      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 25              | 339             | 4                | 6                | 40            |
+
+As you can see, [Vlad Tsyrklevich has added the statistics](https://github.com/teorth/equational_theories/pull/843) for the finite magma implications to the dashboard.  The statistics are close to the infinite magma implication graph, but with a few more positive implications (including several that require formalization), and fewer refutations, in particular most of the refutations based on greedy constructions are unavailable in the finite case.  Progress there is lagging behind the primary project, but some progress is being made.  For instance, [recently we obtained some new finite refutations](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/483160464) for implications that had previously been refuted by an automated, but infinitary, greedy approach, which is why the finite conjecture dashboard contains both explicitly true and explicitly false statements.  The finite counterexample can be verified by computer, but is a little too large to fit into the Lean codebase without slowing the compilation time down noticeably, so we are currently working to shrink its size (initially it was of size 84, but [Douglas McNeal has managed to get it down](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/483160464) to size 50, which is nearly within range of reasonable Lean compilation).
+
+One byproduct of this analysis is that we have finally have at least a partial explanation for the mysterious "twinning" phenomenon of two equations, 503 and 476, that had been observed a month ago: for [finite magmas](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Numerical.20coincidence.3A.20476.20~.20503) at least, there is a simple way to transform a 503 magma to a 476 magma and vice versa.
+
+Bernhard Reinke has been making steady progress in formalizing the translation-invariant greedy constructions, although an [obstacle has arisen](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1/near/483229472) in that some of the constructions of initial seeds contained typos. However, some refutations could be salvaged, and we are close to finding replacement seeds (albeit at the cost of abandoning the translation invariant approach, as the remaining problematic implications are now known to be immune to translation-invariant models).
+
+Jose Brox and Bruno Le Floch [continue to whittle away](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups) at the candidate Higman-Neumann laws of order 8; there are now about 40 candidate laws whose status is not fully resolved.
+
+The last remaining implication needed to complete the primary project, 1729->817, remains challenging, but [Shreyas Srinivas did report](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/About.201729.20vs.20817) whether certain simplifying axioms could safely be added to the problem (unfortunately, it appears that many such axioms automatically imply 817 and so cannot be used).
+
+Frédéric Chapoton has added some commentary to two equations that already appear in the literature: the "[NAP law](https://teorth.github.io/equational_theories/implications/?4673)" for non-associative permutative operads, and the "[flexible algebra](https://teorth.github.io/equational_theories/implications/?4435) law".
+
