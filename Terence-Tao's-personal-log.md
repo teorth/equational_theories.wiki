@@ -807,3 +807,35 @@ The last remaining implication needed to complete the primary project, 1729->817
 
 Frédéric Chapoton has added some commentary to two equations that already appear in the literature: the "[NAP law](https://teorth.github.io/equational_theories/implications/?4673)" for non-associative permutative operads, and the "[flexible algebra](https://teorth.github.io/equational_theories/implications/?4435) law".
 
+# Day 57 (Nov 21)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586856           | 13268339         | 162      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 52               | 110              | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10739           | 8168042         | 586201           | 13268288         | 366      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 19              | 297             | 4                | 6                | 40            |
+
+A key milestone today: the last of the unresolved implications from the main project, 1729 -> 817, has now (pending verification) [been resolved](https://teorth.github.io/equational_theories/blueprint/1729-chapter.html).  In the end, a rather complicated version of the "squares first" strategy did work, after building the rest of the multiplication table in the right order (it seems the thing to do is to first build the "non-squares x squares" portion of the table, then reduce the "squares x non-squares" portion to the "0 x non-squares" row, and build that row concurrently with the "non-squares x non-squares" portion by a complex greedy algorithm.  There may be simpler approaches to resolve this implication, and we will continue looking for such as the current argument may be challenging to formalize, but this particular implication is known to have a large number of "immunities" which suggests that any construction cannot be overly simple.
+
+With this milestone, we have just [opened up a discussion on how to write the paper](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Drafting.20the.20paper); thanks to previous planning, a draft skeleton is [already in place](https://github.com/teorth/equational_theories/blob/main/paper/main.pdf), but there will be a lot of work needed to update it and convert it into a submittable form.
+
+Formalization of previous arguments (by [Bernhard Reinke](https://github.com/teorth/equational_theories/pull/860) and [Amir Livne Bar-on](https://github.com/teorth/equational_theories/pull/830) on the original project, and [Vlad Tsyrklevich](https://github.com/teorth/equational_theories/pull/870) for the finite magma project) continues at a steady pace, and [Matthew Bolan has also been filling in](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/713.2C.201289.2C.201447/near/483735768) some of the sketchier human-written greedy arguments by supplying proper seeds (the lack of which had temporarily created gaps in some of our claimed proofs).  Many of the outstanding arguments share features in common, and hopefully we can leverage that to formalize them in bulk more efficiently than if we had to write a custom argument for each implication.
+
+Jose Brox and Vlad Tsyrklevich [have also made progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205) in classifying which of the order 5 equations have only trivial models, in both the finite magma and arbitrary magma settings. Interestingly, it appears that for such lengthy laws, the choice of parameters for ATP runs becomes quite decisive in being able to use such tools effectively with reasonable computational costs.  Jose Brox [also reported some progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/483583803) in resolving some of the order 8 equations whose equivalence to the Higman-Neumann equation for group division was unknown.
+
