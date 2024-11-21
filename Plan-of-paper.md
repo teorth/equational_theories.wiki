@@ -1,3 +1,6 @@
+This plan is no longer maintained, in favor of the actual paper draft in [this folder](https://github.com/teorth/equational_theories/tree/main/paper).
+
+
 ## Author list
 
 This should be alphabetical (but see Appendix).
