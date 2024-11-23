@@ -839,7 +839,7 @@ Formalization of previous arguments (by [Bernhard Reinke](https://github.com/teo
 
 Jose Brox and Vlad Tsyrklevich [have also made progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205) in classifying which of the order 5 equations have only trivial models, in both the finite magma and arbitrary magma settings. Interestingly, it appears that for such lengthy laws, the choice of parameters for ATP runs becomes quite decisive in being able to use such tools effectively with reasonable computational costs.  Jose Brox [also reported some progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/483583803) in resolving some of the order 8 equations whose equivalence to the Higman-Neumann equation for group division was unknown.
 
-# Day 59 (Nov 22)
+# Day 59 (Nov 23)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
