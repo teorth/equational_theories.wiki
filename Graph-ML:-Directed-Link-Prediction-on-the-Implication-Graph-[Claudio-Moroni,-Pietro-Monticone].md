@@ -1,5 +1,3 @@
-# Graph ML: Directed link prediction on the implication graph
-
 ## Motivation
 
 Directed Link Prediction [[1]](https://doi.org/10.48550/arXiv.1611.07308) is a method enabling machine / deep learning models to predict missing edges in a directed graph. For our implication graph, this translates to predicting the truth values of unproven implications. This task serves as a necessary first step for advancing in the following directions:
