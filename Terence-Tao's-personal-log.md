@@ -866,3 +866,37 @@ and
 With the primary goal provisionally completed, work is settling down to a more sedate pace.  Not much explicit movement on the dashboards, with the lone update coming from Vlad Tsyrklevich [discovering another finite counterexample](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/484000482) for one of the outstanding implications (and its dual) for the finite magma graph.  The draft is [beginning to take shape](https://github.com/teorth/equational_theories/blob/main/paper/main.pdf), with a [process in place](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Drafting.20the.20paper/near/484084951) for co-authors to declare their contributions.  Some of the informal proofs [are being corrected](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/713.2C.201289.2C.201447/near/483959135) or [simplified](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/713.2C.201289.2C.201447/near/484085126) to assist with the formalization process.
 
 Going forward, I plan to update every three days, rather than every two days.
+
+# Day 62 (Nov 25)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586865           | 13268354         | 138      |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 45               | 93               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10739           | 8168042         | 586203           | 13268290         | 362      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 19              | 297             | 4                | 6                | 36            |
+
+The pile of unformalized proofs on the main project is steadily shrinking, in large part due to Bernard Reinke's [ongoing](https://github.com/teorth/equational_theories/pull/915) [formalization](https://github.com/teorth/equational_theories/pull/906) of the implications proven by the non-translation-invariant greedy method, which ends up being a little easier to formalize than the older translation-invariant greedy method that we had used to locate human proofs of these implications.  Vlad Tsyrklevich also [used Vampire to find](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/484381243) a further small magma counterexample that resolved one of the outstanding implications in the finite graph. Some other small observations on other outstanding implications here have been collected by Matthew Bolan and myself, although no major breakthroughs have occurred on this front yet.
+
+Several sections of [the paper](https://github.com/teorth/equational_theories/blob/main/paper/main.pdf) now exist in draft form, and [others have been set up](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Drafting.20the.20paper/near/484408286) as Github "issues" for contributors to work on, so the writing is proceeding at a good pace, and hopefully will be in a satisfactory state by the time the formalization is completed (maybe by the end of this year?).
+
+There was [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/What.20are.20the.20hardest.20positive.20implications.20for.20an.20ATP.3F) as to whether we should try to formally benchmark the ATP performance on our project.  The consensus was that as we do not seem to have experts in ATP analysis, we should instead present a more informal "field report" of our observed experiences with ATPs, but leave it as an open problem to see if our project can somehow be used to develop high quality ATP benchmarks.
+
+Eric Taucher continues [to add features](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/The.20Finite.20Magma.20Game) to a "Finite Magma Game" that will hopefully make the basic concepts of magmas and equational laws accessible at the student level.
+
+The Higman-Neumann spinoff project has [located some positive implications](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/484160428) (involving laws of order 8) that are true, but take ATPs several minutes to establish.  This is in contrast with the original project involving order 4 equations, in which [all positive implications take mere seconds](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/What.20are.20the.20hardest.20positive.20implications.20for.20an.20ATP.3F/near/484163341) (and most take a fraction of a second).  This is something that we will likely note in the aforementioned "field report".
