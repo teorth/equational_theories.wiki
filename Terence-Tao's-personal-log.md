@@ -900,3 +900,33 @@ There was [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458
 Eric Taucher continues [to add features](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/The.20Finite.20Magma.20Game) to a "Finite Magma Game" that will hopefully make the basic concepts of magmas and equational laws accessible at the student level.
 
 The Higman-Neumann spinoff project has [located some positive implications](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/484160428) (involving laws of order 8) that are true, but take ATPs several minutes to establish.  This is in contrast with the original project involving order 4 equations, in which [all positive implications take mere seconds](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/What.20are.20the.20hardest.20positive.20implications.20for.20an.20ATP.3F/near/484163341) (and most take a fraction of a second).  This is something that we will likely note in the aforementioned "field report".
+
+# Day 65 (Nov 28)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586908           | 13268399         | 50       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 17               | 33               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10741           | 8168048         | 586205           | 13268294         | 348      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 18              | 292             | 4                | 6                | 28            |
+
+Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has [continued to formalize](https://github.com/teorth/equational_theories/pull/915) [many of the greedy constructions](https://github.com/teorth/equational_theories/pull/925), [including the ones from Equation 1076](https://github.com/teorth/equational_theories/pull/932) which had been responsible for 80 unformalized implications; [Bernhard, Matthew Bolan, and Shreyas Srinivas](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Formalising.20Counterexamples.20from.20the.20Greedy.20Method) are also working to streamline the code and make it easier to resolve the last few implications that can be handled by this method. Meanwhile, Vlad Tsyrklevich [formalized some finite implications](https://github.com/teorth/equational_theories/pull/931), while [Matthew Bolan](https://github.com/teorth/equational_theories/pull/940) [and I](https://github.com/teorth/equational_theories/pull/941) found some further finite counterexamples to outstanding implications.  The latter has introduced a new "semi-direct product" construction for magmas that has already proven useful for finding further examples: Matthew has [just found a counterexample](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/484951498) for another equation as of this time of writing.  The earlier construction of Matthew for 1486 (a variant of the "weak central groupoid" law that was our "final boss" for many weeks) has led to some [interesting further investigations](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Understanding.20Finite.201486.20Magmas) by Matthew, Douglas McNeil, and Bruno LeFloch on the restrictions on the size of finite models of this equation.
+
+The [Higman-Neumann project](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups) continues to slowly move forward with a few more implications resolved, though it is becoming clearer that having a more integrated suite of automated tooling to analyze magmas would be helpful, as a [possible future direction](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Future.20directions/near/484603347) after the primary goals of this project are completed.  But it at least has helped give experience in how to use the various theoretical and automated tools.
+
+
