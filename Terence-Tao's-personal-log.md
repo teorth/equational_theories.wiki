@@ -901,7 +901,7 @@ Eric Taucher continues [to add features](https://leanprover.zulipchat.com/#narro
 
 The Higman-Neumann spinoff project has [located some positive implications](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/484160428) (involving laws of order 8) that are true, but take ATPs several minutes to establish.  This is in contrast with the original project involving order 4 equations, in which [all positive implications take mere seconds](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/What.20are.20the.20hardest.20positive.20implications.20for.20an.20ATP.3F/near/484163341) (and most take a fraction of a second).  This is something that we will likely note in the aforementioned "field report".
 
-# Day 65 (Nov 29)
+# Day 64 (Nov 28)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
