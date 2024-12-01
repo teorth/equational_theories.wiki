@@ -929,4 +929,30 @@ Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has
 
 The [Higman-Neumann project](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups) continues to slowly move forward with a few more implications resolved, though it is becoming clearer that having a more integrated suite of automated tooling to analyze magmas would be helpful, as a [possible future direction](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Future.20directions/near/484603347) after the primary goals of this project are completed.  But it at least has helped give experience in how to use the various theoretical and automated tools.
 
+# Day 68 (Dec 1)
 
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586914           | 13268411         | 32       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 11               | 21               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10742           | 8168049         | 586210           | 13268301         | 334      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 17              | 291             | 7                | 9                | 10            |
+
+Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has [continued](https://github.com/teorth/equational_theories/pull/952) [to formalize](https://github.com/teorth/equational_theories/pull/939) several of the greedy constructions, and also unify some of the code used in these constructions.  On the finite front, Matthew Bolan and Douglas McNeil [were able to construct many counterexamples](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs) to outstanding implications using the new "magma cohomology" method and an existing "extend and modify existing magmas using ATPs" method respectively, to the point where just two equations remain to be analyzed, 677 and 1518.
+
+Some very large ATP runs have made progress on the other problems we are tracking, namely the [order 5 Austin laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205/near/485033682) and the [Higman-Neumann order 8 laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/485477979) (the latter needing a 10 hour run on an ATP!).
