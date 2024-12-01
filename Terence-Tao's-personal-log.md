@@ -867,7 +867,7 @@ With the primary goal provisionally completed, work is settling down to a more s
 
 Going forward, I plan to update every three days, rather than every two days.
 
-# Day 62 (Nov 25)
+# Day 62 (Nov 26)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -901,7 +901,7 @@ Eric Taucher continues [to add features](https://leanprover.zulipchat.com/#narro
 
 The Higman-Neumann spinoff project has [located some positive implications](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/484160428) (involving laws of order 8) that are true, but take ATPs several minutes to establish.  This is in contrast with the original project involving order 4 equations, in which [all positive implications take mere seconds](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/What.20are.20the.20hardest.20positive.20implications.20for.20an.20ATP.3F/near/484163341) (and most take a fraction of a second).  This is something that we will likely note in the aforementioned "field report".
 
-# Day 65 (Nov 28)
+# Day 65 (Nov 29)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -929,7 +929,7 @@ Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has
 
 The [Higman-Neumann project](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups) continues to slowly move forward with a few more implications resolved, though it is becoming clearer that having a more integrated suite of automated tooling to analyze magmas would be helpful, as a [possible future direction](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Future.20directions/near/484603347) after the primary goals of this project are completed.  But it at least has helped give experience in how to use the various theoretical and automated tools.
 
-# Day 68 (Dec 1)
+# Day 67 (Dec 1)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
