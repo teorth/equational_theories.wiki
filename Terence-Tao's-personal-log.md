@@ -956,3 +956,34 @@ and
 Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has [continued](https://github.com/teorth/equational_theories/pull/952) [to formalize](https://github.com/teorth/equational_theories/pull/939) several of the greedy constructions, and also unify some of the code used in these constructions.  On the finite front, Matthew Bolan and Douglas McNeil [were able to construct many counterexamples](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs) to outstanding implications using the new "magma cohomology" method and an existing "extend and modify existing magmas using ATPs" method respectively, to the point where just two equations remain to be analyzed, 677 and 1518. Vlad Tsyrklevich [also formalized](https://github.com/teorth/equational_theories/pull/962) one of the outstanding positive implications for the finite graph.
 
 Some very large ATP runs by Jose Brox and Vlad Tsyrklevich have made progress on the other problems we are tracking, namely the [order 5 Austin laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205/near/485033682) and the [Higman-Neumann order 8 laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/485477979) (the latter needing more than 15 minutes for an ATP to resolve!).  ATPs were also deployed by Jose on the topic of understanding finite 1486 magmas, although here the [results were negative](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Understanding.20Finite.201486.20Magmas/near/485083857).
+
+# Day 70 (Dec 4)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10742           | 8168049         | 586210           | 13268301         | 334      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 17              | 291             | 11               | 13               | 2             |
+
+Some progress on the dashboard.  Amir Livne Bar-On [formalized](https://github.com/teorth/equational_theories/commit/cdabbdfe63b46704ab731065454b42b08284f379) an old target refutation (of the "Dupont->Dupond" implication) by the translation-invariant greedy method.  I [managed to locate](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/485737304) a rather large (order 522) counterexample to the outstanding implications from 1518; the counterexample can be easily verified in seconds by ordinary Pythons scripts (and by our finite magma explorer), but is too large to verify in Lean with our current tooling.  This has then sparked a lively discussion at the above thread as to whether it is possible to have Lean work efficiently with medium sized random access arrays to perform these sorts of verifications purely inside Lean (as opposed to having Lean call an external verifier that it would then have to trust as an axiom).  Separately to this, Mario Carneiro and I are discussing how to abstract the construction and try to verify it from the procedural rules generating the example (which was formed by a rather chaotic ad hoc process of putting together "good cycles" in finite carrier that obeyed certain axioms and avoided collisions) rather than brute force check the entire 522 x 522 table.
+
+There is now only a single equation, [677](https://teorth.github.io/equational_theories/implications/?677&finite), for which we do not even conjecturally understand the finite model implication (to [255](https://teorth.github.io/equational_theories/implications/?255)).  So we are close to the milestone of conjecturally completing the project for both the infinite and finite magma implication graphs!  Perhaps because the end is in sight, there is now [extensive discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/A.20final.20end-to-end.20theorem.20in.20Lean) by Mario Carneiro, Vlad Tsyrklevich, Joachim Breitner, Andrés Goens and Alex Meiburg on how to efficiently state and prove the "final theorem" in Lean that would completely verify the entire graph (in a fashion that does not require 22 million separate proofs!).
+
+There has been [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Future.20directions/near/485934238) by Douglas McNeil, Ibrahim Tencer, and others on the "future directions" thread about possible structural classifications of equational laws, in particular trying to formalize the notion of which laws are "rigid" with few solutions (and strong restrictions on their cardinality), and which ones are "mutable".
+
