@@ -988,3 +988,36 @@ There is now only a single equation, [677](https://teorth.github.io/equational_t
 There has been [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Future.20directions/near/485934238) by Douglas McNeil, Ibrahim Tencer, and others on the "future directions" thread about possible structural classifications of equational laws, in particular trying to formalize the notion of which laws are "rigid" with few solutions (and strong restrictions on their cardinality), and which ones are "mutable".
 
 The paper remains half-written, but one benefit to having the writing process done through Github is that minor corrections can be pointed out either by co-authors, or by visitors to the project; we have already collected [two](https://github.com/teorth/equational_theories/pull/971) [such](https://github.com/teorth/equational_theories/pull/975) corrections.  Traditionally, the writing process is a closed affair, with drafts only viewed by a small number of coauthors (and sometimes even individual coauthors, when tasked with writing a section, do not reveal their in-progress work to the other coauthors).  It thus requires a certain change of habit (and some self-confidence) to make the writing process more open, but with a large and complex collaboration such as this, it seems to be the best available option.
+
+# Day 73 (Dec 7)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10742           | 8168049         | 586214           | 13268309         | 322      |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 8               | 300             | 6                | 6                | 2             |
+
+The dashboard (which is now [significantly expanded](https://teorth.github.io/equational_theories/dashboard/) with additional statistics and downloadable links to data, [thanks to Vlad Tsyrklevich](https://github.com/teorth/equational_theories/pull/973)) has a bit of movement on the finite side: [Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/485516710) and [I](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/485516710) were able to shrink the large finite counterexamples down to the point where several can now be formalized directly in Lean, and have been shrunk to the size were some of them were able to be formalized as is.  The remaining two counterexamples now have order less than or equal to 256, and [Kyle Miller has developed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/486226698) a way to use Lean's native base 256 encoding to 
+manipulate arrays of this size, so in principle we should be able to formalize all the remaining refutation conjectures on the finite side.  (Also, Matthew has also been [able to represent](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/486359690) some of these counterexamples as low degree polynomials, leading to an alternate route to formalization through polynomial algebra.) As for the positive implications (which were previously only proved by the [combination of Lean and Duper](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Austin.20pairs/near/481257624)), Amir Livne Bar-On and I [now have human proofs](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20The.20Lean.2BDuper.20implications) of all of these that are relatively short, so there should be no obstacle to formalizing them either.
+
+This leaves the final unresolved implication 677 -> 255.  Here we have very few finite models to work with - the smallest non-trivial one is of order 5, and all of them are linear.  However, we are [beginning to make progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255), with many contributions from Ibrahim Tencer, Pace Nielsen, Douglas McNeil, Matthew Bolan, Bruno Le Floch, and Jose Brox; in particular, we have a fairly complete understanding of all the linear models, some negative results ruling out (or making unlikely) some possible constructions, and some emerging clues that right-cancellativity may be a key property to focus on.
+
+Eric Taucher has been working on developing a "[Finite Magma Game](https://github.com/EricGT/Finite-Magma-Game-Dev)" to illustrate in a non-technical way how magma laws work, with several demos now live.  He is [soliciting input](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/The.20Finite.20Magma.20Game) for possible improvements, please feel free to contribute suggestions!
+
+We are slowly setting up a workflow for collaboratively working on the paper, with one draft section (written by Andrés Goens) [currently on Github](https://github.com/teorth/equational_theories/pull/930) as a pull request undergoing review.  This very open way of writing papers is new to me, but I think it is worth experimenting with.  (So far I have been using my administrator privileges to push changes to the paper directly without review, but I will try to also adhere to the PR framework for any major paper edits going forward.)  Pietro Monticone has made some changes to the CI to make this process smoother (in particular removing conflicts with the PDF by having the central repository perform the task of compiling the PDF form of the paper.)
