@@ -1021,3 +1021,35 @@ This leaves the final unresolved implication 677 -> 255.  Here we have very few 
 Eric Taucher has been working on developing a "[Finite Magma Game](https://github.com/EricGT/Finite-Magma-Game-Dev)" to illustrate in a non-technical way how magma laws work, with several demos now live.  He is [soliciting input](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/The.20Finite.20Magma.20Game) for possible improvements, please feel free to contribute suggestions!
 
 We are slowly setting up a workflow for collaboratively working on the paper, with one draft section (written by Andrés Goens) [currently on Github](https://github.com/teorth/equational_theories/pull/930) as a pull request undergoing review.  This very open way of writing papers is new to me, but I think it is worth experimenting with.  (So far I have been using my administrator privileges to push changes to the paper directly without review, but I will try to also adhere to the PR framework for any major paper edits going forward.)  Pietro Monticone has made some changes to the CI to make this process smoother (in particular removing conflicts with the PDF by having the central repository perform the task of compiling the PDF form of the paper.)
+
+# Day 76 (Dec 10)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10746           | 8168337         | 586220           | 13268315         | 18       |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 4               | 12              | 0                | 0                | 2             |
+
+We've made a push to formalize the outstanding implications on the finite graph, to the point where progress on formalizing that graph is in fact now slightly ahead of that for the infinite graph.  Now that all the counterexamples were of order 256 or less, efficient verification in Lean of both old and new counterexamples [became possible](https://github.com/teorth/equational_theories/pull/994) (thanks to the efforts of Kyle Miller, Vlad Tsyrklevich, Matthew Bolan, and others); and the positive implications initially found with a combination of Lean and Duper had simple enough proofs that they [were not](https://github.com/teorth/equational_theories/pull/1009) [too difficult](https://github.com/teorth/equational_theories/pull/1010) [to formalize](https://github.com/teorth/equational_theories/pull/1011).  The infinite implications remain a challenge, being essentially three quite complex constructions; but [two of](https://github.com/teorth/equational_theories/issues/922) [them have been claimed](https://github.com/teorth/equational_theories/issues/869) by project participants, and [the third](https://github.com/teorth/equational_theories/pull/831) has partial progress.
+
+Progress on [the paper](https://teorth.github.io/equational_theories/paper.pdf) also continues, with the most significant addition being a [draft section](https://github.com/teorth/equational_theories/pull/930) by Andrés Goens on the use of automated theorem provers.  The paper also continues to recieve a stream of small corrections and updates from various sources, which I certainly appreciate!
+
+Jose Brox has uncovered [some strange bugs](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Bug.20in.20Mace4.20isofilter.20.28Windows.29) in Mace4's isomorphism filter as a result of our heavy use of this tool - perhaps another unintended product of our project.  A good reminder that even quite established software tools that are not formally verified can contain bugs!
+
+Andy Jiang, Adam Topaz, and others have [initiated an interesting discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/clarification.20about.20magma.20cohomology) as to whether the newly discovered magma cohomology can be connected to more established cohomological concepts, for instance whether there is a topological interpretation in terms of classifying spaces.  The lack of associativity does seem to present real obstacles, though.
