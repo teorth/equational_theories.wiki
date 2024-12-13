@@ -1053,3 +1053,33 @@ Progress on [the paper](https://teorth.github.io/equational_theories/paper.pdf) 
 Jose Brox has uncovered [some strange bugs](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Bug.20in.20Mace4.20isofilter.20.28Windows.29) in Mace4's isomorphism filter as a result of our heavy use of this tool - perhaps another unintended product of our project.  A good reminder that even quite established software tools that are not formally verified can contain bugs!
 
 Andy Jiang, Adam Topaz, and others have [initiated an interesting discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/clarification.20about.20magma.20cohomology) as to whether the newly discovered magma cohomology can be connected to more established cohomological concepts, for instance whether there is a topological interpretation in terms of classifying spaces.  The lack of associativity does seem to present real obstacles, though.
+
+# Day 79 (Dec 13)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+The last of the positive implications for the finite implication graph have now been [formalized by Vlad Tsyrklevich](https://github.com/teorth/equational_theories/pull/1015), leaving only the [extremely stubborn 677->255 finite implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255) to resolve there.  Bruno Le Floch has provided a helpful summary of the [state of knowledge](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/488745524) we have: a modest number of finite constructions (including some nonlinear ones), but none that seem to lead to a counterexample to 255, for which we have collected a number of "immunities" ruling out certain approaches.  It is tantalizing to be so close to being able to declare victory on the primary goals of the project, but some new mathematical idea seems needed.
+
+There have been some [interesting explorations](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/clarification.20about.20magma.20cohomology/near/488091097) of the magma cohomology construction by Bruno Le Floch, Adam Topaz and Andy Jiang, with a few specific equations (such as central groupoids) appearing to have a much fuller cohomological structure similar to the group cohomology arising from the associative law, with hints of higher structures such as A-infinity categories or homotopy coherence emerging.
+
+On a more whimsical note, [Jose Brox and Douglas McNeil set out](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Minimal.20countermodel.20to.20order.204.20equations) to find the smallest magma that doesn't obey any of the equations in our list other than the trivial ones.  It turns out that such a "maximally disobedient" magma has [order three](https://teorth.github.io/equational_theories/fme/?magma=1%202%200%0A2%200%200%0A1%202%200).
