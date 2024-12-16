@@ -1083,3 +1083,31 @@ The last of the positive implications for the finite implication graph have now 
 There have been some [interesting explorations](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/clarification.20about.20magma.20cohomology/near/488091097) of the magma cohomology construction by Bruno Le Floch, Adam Topaz and Andy Jiang, with a few specific equations (such as central groupoids) appearing to have a much fuller cohomological structure similar to the group cohomology arising from the associative law, with hints of higher structures such as A-infinity categories or homotopy coherence emerging.
 
 On a more whimsical note, [Jose Brox and Douglas McNeil set out](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Minimal.20countermodel.20to.20order.204.20equations) to find the smallest magma that doesn't obey any of the equations in our list other than the trivial ones.  It turns out that such a "maximally disobedient" magma has [order three](https://teorth.github.io/equational_theories/fme/?magma=1%202%200%0A2%200%200%0A1%202%200).
+
+# Day 82 (Dec 16)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+Not much movement the last few days.  A few new approaches to the final implication 677->254 were proposed, but the results have been largely negative (for instance, small translation-invariant models are now largely ruled out), and the possibility is emerging that this may have to remain an open problem at the conclusion of the project.
+
+Going forward, I plan to update every four or five days.
