@@ -1108,6 +1108,6 @@ and
 |-----------------|-----------------|------------------|------------------|---------------|
 | 0               | 0               | 0                | 0                | 2             |
 
-Not much movement the last few days.  A few new approaches to the final implication 677->254 were proposed, but the results have been largely negative (for instance, small translation-invariant models are now largely ruled out), and the possibility is emerging that this may have to remain an open problem at the conclusion of the project.
+Not much movement the last few days.  A few new approaches to the final implication 677->255 were proposed, but the results have been largely negative (for instance, small translation-invariant models are now largely ruled out), and the possibility is emerging that this may have to remain an open problem at the conclusion of the project.
 
 Going forward, I plan to update every four or five days.
