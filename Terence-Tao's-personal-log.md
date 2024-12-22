@@ -1111,3 +1111,31 @@ and
 Not much movement the last few days.  A few new approaches to the final implication 677->255 were proposed, but the results have been largely negative (for instance, small translation-invariant models are now largely ruled out), and the possibility is emerging that this may have to remain an open problem at the conclusion of the project.
 
 Going forward, I plan to update every four or five days.
+
+# Day 88 (Dec 22)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+I am currently on vacation and will be updating infrequently.  In any event, it has been quiet.  The implication 677 -> 255 for finite magmas remains stubborn, with a steady accumulation of negative results regarding ways to try to relax or otherwise simplify the problem; for instance, ATP investigations seem to have ruled out any "cheap" constructions based on group word maps, and the finite models that we do have do not seem to have any common properties beyond 677 that could help locate further models.
+
+On the other hand, Jose Brox (following a suggestion of Ibrahim Tencer) [initiated a study](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equations.20with.20full.20spectrum) of which of the 4692 laws have "full spectrum", in the sense that models exist at every finite cardinality.  It is a measure of our accumulated tools in this area that in short order, Jose, Douglas McNeil, Bruno Le Floch, and Zoltan Kocsis that this problem was completely solved in less than a day!
