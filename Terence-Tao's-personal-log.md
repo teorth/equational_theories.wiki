@@ -1139,3 +1139,29 @@ and
 I am currently on vacation and will be updating infrequently.  In any event, it has been quiet.  The implication 677 -> 255 for finite magmas remains stubborn, with a steady accumulation of negative results regarding ways to try to relax or otherwise simplify the problem; for instance, ATP investigations seem to have ruled out any "cheap" constructions based on group word maps, and the finite models that we do have do not seem to have any common properties beyond 677 that could help locate further models.
 
 On the other hand, Jose Brox (following a suggestion of Ibrahim Tencer) [initiated a study](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equations.20with.20full.20spectrum) of which of the 4694 laws have "full spectrum", in the sense that models exist at every finite cardinality.  It is a measure of our accumulated tools in this area that in short order, Jose, Douglas McNeil, Bruno Le Floch, and Zoltan Kocsis that this problem was solved completely in less than a day!
+
+# Day 93 (Dec 27)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+The holiday season continues with a lull in activity for the project.  Regarding the final unresolved implication 677 -> 255 for finite graphs, I was able to [finally construct](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/490772441) a finite non-right-cancellative model (as quickly [confirmed numerically by Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/490795390)), which is evidence towards the falsity of this implication, but unfortunately it is not structured in a way that directly helps construct a counterexample.  There are vague hints that one may need to solve some sort of "coloring problem" to resolve the implication.
