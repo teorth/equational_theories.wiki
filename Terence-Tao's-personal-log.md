@@ -1165,3 +1165,31 @@ and
 | 0               | 0               | 0                | 0                | 2             |
 
 The holiday season continues with a lull in activity for the project.  Regarding the final unresolved implication 677 -> 255 for finite graphs, I was able to [finally construct](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/490772441) a finite non-right-cancellative model (as quickly [confirmed numerically by Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/490795390)), which is evidence towards the falsity of this implication, but unfortunately it is not structured in a way that directly helps construct a counterexample.  There are vague hints that one may need to solve some sort of "coloring problem" to resolve the implication.
+
+# Day 100 (Jan 3)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+The holidays are ending, but still not much activity on the project at present.  Bruno Le Floch has extended the calculation of laws with full spectrum from [order 4 to order 5](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equations.20with.20full.20spectrum/near/491746251): 39024 equations have full spectrum and 23552 do not, and there are no unresolved cases - again demonstrating the progress the project has made in understanding equational theories.  On the other hand, the final finite implication 677 -> 255 remains stubbornly resistant.  I proposed a (somewhat desperate) [way to attack this implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/491579092) by decoupling it into two hopefully simpler conjectures, although already the first of these conjectures was demonstrated to be immune to many of our models.
+
+As the research portion of the project winds down, a bit more attention is being turned to writing up the results.  [Vlad Tsyrklevich contributed a section](https://github.com/teorth/equational_theories/pull/1035) on the user interfaces we developed for the project.
