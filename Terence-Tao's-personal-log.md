@@ -1193,3 +1193,37 @@ and
 The holidays are ending, but still not much activity on the project at present.  Bruno Le Floch has extended the calculation of laws with full spectrum from [order 4 to order 5](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equations.20with.20full.20spectrum/near/491746251): 39024 equations have full spectrum and 23552 do not, and there are no unresolved cases - again demonstrating the progress the project has made in understanding equational theories.  On the other hand, the final finite implication 677 -> 255 remains stubbornly resistant.  I proposed a (somewhat desperate) [way to attack this implication](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/491579092) by decoupling it into two hopefully simpler conjectures, although already the first of these conjectures was demonstrated to be immune to many of our models.
 
 As the research portion of the project winds down, a bit more attention is being turned to writing up the results.  [Vlad Tsyrklevich contributed a section](https://github.com/teorth/equational_theories/pull/1035) on the user interfaces we developed for the project.
+
+# Day 108 (Jan 11)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+Still no movement on the dashboard, but we are [starting a thread](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Finishing.20the.20formalization.20of.20anti-implications) to try to assess where we are at with the last few formalization tasks.  Bruno Le Floch has continued to extend [his exploration](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equations.20with.20full.20spectrum) of the full spectrum problem, resolving it for all but a handful of equations of order 6 and 7, in addition to the full resolution of equations of order up to 5 already established.  It has also been proposed to study the spectrum of magmas that are either "simple", "directly irreducible", or "subdirectly irreducible", but this is a more subtle problem, and so far only the [equations of order up to 2 are understood](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Simple.20spectrum).
+
+Bruno also [detected a (somewhat embarrassing) error](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Wrong.20ordering.20of.20equations) in the writeup of how we numbered our equations, but fortunately this did not affect any of the code, only the human-readable documentation. 
+
+Daniel Weber and Vlad Tsyrklevich will give a talk on this project next Tuesday as part of the "[Lean Together](https://leanprover-community.github.io/lt2025/schedule.html)" event.
+
+[Jose Brox and Zoltan Kocsis](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) pointed out several existing notions in the universal algebra literature, such as admissibility, representability, specialty, interpretability, term equivalence, and polynomial equivalence, that capture precise variants of some concepts we had been discussing regarding when magmas obeying one equational theory can be constructed out of magmas obeying another theory.
+
+A few more negative results were produced on the final unresolved implication of 677 -> 255 for finite magmas; a construction I proposed [was shown by Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/492642375) to not be possible to complete, and [Jose Brox reported](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/492642375) that ATPs excluded small order magmas from being counterexamples.  It now seems likely that this implication will remain open by the time the other implications are formalized, but perhaps the narrative of being able to resolve all but one of the implications makes for a better story than resolving all of them.
