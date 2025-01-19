@@ -1227,3 +1227,33 @@ Daniel Weber and Vlad Tsyrklevich will give a talk on this project next Tuesday 
 [Jose Brox and Zoltan Kocsis](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) pointed out several existing notions in the universal algebra literature, such as admissibility, representability, specialty, interpretability, term equivalence, and polynomial equivalence, that capture precise variants of some concepts we had been discussing regarding when magmas obeying one equational theory can be constructed out of magmas obeying another theory.
 
 A few more negative results were produced on the final unresolved implication of 677 -> 255 for finite magmas; a construction I proposed [was shown by Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/492642375) to not be possible to complete, and [Jose Brox reported](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/492642375) that ATPs excluded small order magmas from being counterexamples.  It now seems likely that this implication will remain open by the time the other implications are formalized, but perhaps the narrative of being able to resolve all but one of the implications makes for a better story than resolving all of them.
+
+# Day 115 (Jan 18)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586915           | 13268412         | 30       |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 10               | 20               | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+The project continues to be somewhat quiet. Bruno Le Floch [has done a detailed study](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Simple.20and.20.28sub.29directly.20irreducible.20spectrum) of all laws of order at most 2, in particular determining their simple spectrum.  As part of this analysis, the "Putnam laws" (14 and 29) were observed to be closely related to existing concepts from design theory, in particular Steiner triple systems.
+
+As for the stubborn anti-implication 677->255, a few more negative results were collected (ruling out several small magma models, and an explanation as to why the greedy algorithm was unlikely to produce left-invertible models), but not much forward progress.  
+
+Going forward, I plan to only update when there has been significant activity.
