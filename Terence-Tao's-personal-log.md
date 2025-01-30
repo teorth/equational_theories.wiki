@@ -1257,3 +1257,33 @@ The project continues to be somewhat quiet. Bruno Le Floch [has done a detailed 
 As for the stubborn anti-implication 677->255, a few more negative results were collected (ruling out several small magma models, and an explanation as to why the greedy algorithm was unlikely to produce left-invertible models), but not much forward progress.  
 
 Going forward, I plan to only update when there has been significant activity.
+
+# Day 127 (Jan 30)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586922           | 13268427         | 8        |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 3                | 5                | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+After a long pause, there is now movement on the dashboard; Aaron Hill has [completed a (rather heroic) formalization](https://github.com/teorth/equational_theories/pull/1069) of the many anti-implications stemming from 1692.  The [two-page human-written proof](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Proposed.20new.20target.3A.2063.20and.201692.20.28.22Dupont.20and.20Dupond.22.29/near/477191453) of Pace Nielsen ended up expanding out initially to 3407 lines of Lean code, although it is now down to "just" 3037 lines after some additional "golfing" of the proof by Pietro Monticone.  
+
+There are now three independent anti-implications remaining to be formalized (stemming from 1323, 1516, and 1729).  All three have rather tricky human proofs.  There were some [significant issues reported](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/GREEDY-GREEDY.20HYBRID.3A.20Refute.201516-.3E255/near/495917152) with formalizing the 1516 anti-implication: the human-written proof was expressed somewhat indirectly as a complex greedy algorithm, described by first describing an initial incomplete algorithm and then applying successive modifications to it until it worked completely, but without describing that completed algorithm in a single location.  This style of writing was close to how the proof was discovered; but it made it rather difficult to formalize.  The human-written proof [has now been rewritten](https://teorth.github.io/equational_theories/blueprint/1516-chapter.html) to make the final algorithm more explicit, and hopefully making the formalization process easier.
+
+Other than that, activity has been somewhat quiet.  A few minor corrections and updates have been made to the paper draft, and a few more negative computational results were collected on the sole remaining (up to duality) unresolved finite implication 677->255, which looks increasingly likely to be an open problem when the time comes to finalize the paper.
