@@ -1287,3 +1287,33 @@ After a long pause, there is now movement on the dashboard; Aaron Hill has [comp
 There are now three independent anti-implications remaining to be formalized (stemming from 1323, 1516, and 1729).  All three have rather tricky human proofs.  There were some [significant issues reported](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/GREEDY-GREEDY.20HYBRID.3A.20Refute.201516-.3E255/near/495917152) with formalizing the 1516 anti-implication: the human-written proof was expressed somewhat indirectly as a complex greedy algorithm, described by first describing an initial incomplete algorithm and then applying successive modifications to it until it worked completely, but without describing that completed algorithm in a single location.  This style of writing was close to how the proof was discovered; but it made it rather difficult to formalize.  The human-written proof [has now been rewritten](https://teorth.github.io/equational_theories/blueprint/1516-chapter.html) to make the final algorithm more explicit, and hopefully making the formalization process easier.
 
 Other than that, activity has been somewhat quiet.  A few minor corrections and updates have been made to the paper draft, and a [few more negative](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/495157354) [computational results](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/495546725) were collected by Jose Brox and Jihoon Hyun on the sole remaining (up to duality) unresolved finite implication 677->255, which looks increasingly likely to be an open problem when the time comes to finalize the paper.
+
+# Day 133 (Feb 5)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586923           | 13268428         | 6        |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 2                | 4                | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+Another implication has now been formalized: Lorenzo Luciolli and Pietro Monticone, building on prior work by Bernhard Reinke, have [formalized the refutation of 1516->255](https://github.com/teorth/equational_theories/pull/1054), leaving only two anti-implications remaining to be formalized for the main project.  As mentioned recently, there had been [issues with the blueprint containing errors](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/GREEDY-GREEDY.20HYBRID.3A.20Refute.201516-.3E255/near/495917152), as well as not being written in an ideal formalization-friendly fashion; however, after a rewriting of the blueprint, the remaining formalization was relatively smooth.  There was a [small speed bump](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/GREEDY-GREEDY.20HYBRID.3A.20Refute.201516-.3E255/near/497774549) in that the new version of the blueprint required a tweaking of the older construction of Bernard Reinke of a "base" 1516 magma; but fortunately this construction was written in such a way that only a few lines of Lean needed to be modified in order to achieve this.
+
+A small amount of progress on the stubbornly open 677->255 finite implication: some equivalent forms of 255 have been [worked out by Bruno LeFloch and Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/497633012), and verified by an ATP.  There are still some ideas proposed and other activity on this implication, but we seem to be missing a key breakthrough to truly make an advance on this implication at present.
+
+A listing of this project has been sent as a [pull request](https://github.com/MathBases/MathBases/pull/63) to mathbases.org, although it does not appear to have made it to the [live version of the database](https://mathbases.org/) yet.
