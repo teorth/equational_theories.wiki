@@ -1345,3 +1345,31 @@ and
 The formalization of the main project is almost done: Amir Livne Bar-On [has formalized the anti-implication 1323 !-> 2744]( https://github.com/teorth/equational_theories/pull/1021), leaving just one outstanding explicit anti-implication (1729 !-> 817) to be formalized!  The [proof given in the blueprint](https://teorth.github.io/equational_theories/blueprint/1323-chapter.html) was a little tricky to formalize directly - for instance, it used a greedy algorithm in which an infinite number of elements were added at each stage, instead of a finite number - but Amir was [able to adapt the argument](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Finishing.20the.20formalization.20of.20anti-implications/near/501287755) to push the formalization to the finish line. Similarly to the formalization of 1516 !->255, it was convenient to use carriers based on free non-abelian groups, which seem to be easier for Lean to handle even if they are less intuitive than standard number systems like the integers or rationals.
 
 Matthew Bolan has used computer algebra systems (most notably Singular's non-commutative Groebner basis packages) [to try to determine](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Non-commutative.20linear.20implications) exactly which anti-implications can be established by either commutative or non-commutative linear models.  A provisional answer has been given, but unfortunately the exercise seems to have turned up some non-trivial bugs in Singular.  In principle it may be possible to verify the output here in Lean, but this may require a future project.  In any event, this highlights the potential need for future computation-intensive projects for computer algebra packages to offer a way to output proof certificates in a formal language.
+
+# Day 177 (Mar 21)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586924           | 13268429         | 4        |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 1                | 3                | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+While the dashboard remains unchanged, we have [started a push](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Crowdsourcing.20the.20proof.20of.201729.20!.3D.20817/with/507397638) to formalize the last remaining anti-implication 1729 !-> 817, after some refactoring of the blueprint and Lean structure for this complex proof to break it up into about a dozen substeps.  Hopefully there will be visible progress on this final step soon.  After this, the main remaining primary task of the project will be to finalize the [draft paper](https://teorth.github.io/equational_theories/paper.pdf).
+
+Another small task completed: [an outstanding task](https://github.com/teorth/equational_theories/issues/148) to code an explicit formula for the number of laws of a given order has now been completed by [snburris](https://github.com/snburris).
