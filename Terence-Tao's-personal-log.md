@@ -1373,3 +1373,33 @@ and
 While the dashboard remains unchanged, we have [started a push](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Crowdsourcing.20the.20proof.20of.201729.20!.3D.20817/with/507397638) to formalize the last remaining anti-implication 1729 !-> 817, after some refactoring of the blueprint and Lean structure for this complex proof to break it up into about a dozen substeps.  Hopefully there will be visible progress on this final step soon.  After this, the main remaining primary task of the project will be to finalize the [draft paper](https://teorth.github.io/equational_theories/paper.pdf).
 
 Another small task completed: [an outstanding task](https://github.com/teorth/equational_theories/issues/148) to code an explicit formula for the number of laws of a given order has now been completed by [snburris](https://github.com/snburris).
+
+# Day 201 (Apr 14)
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10657           | 8167622         | 586925           | 13268432         | 0        |
+
+Of the unproven claims, we conjecturally have
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 0             |
+
+Restricting to finite magmas, the corresponding statistics are
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
+|-----------------|-----------------|------------------|------------------|----------|
+| 10750           | 8168349         | 586220           | 13268315         | 2        |
+
+and
+
+| Explicitly true | Implicitly true | Explicitly false | Implicitly false | No conjecture |
+|-----------------|-----------------|------------------|------------------|---------------|
+| 0               | 0               | 0                | 0                | 2             |
+
+It took a little longer than expected, but the primary goal of the project is now completed - all implications and anti-implications between the initial set of 4694 equational laws have now been formalized in Lean!  The final anti-implication, 1729 !=> 817, was extraordinarily complex, eventually requiring a [blueprint of nineteen](https://teorth.github.io/equational_theories/blueprint/1729-chapter.html) custom definitions, lemmas, and theorems, which were formalized [by a team effort](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Crowdsourcing.20the.20proof.20of.201729.20!.3D.20817/with/512062430) including Shreyas Srinivas, Aaron Hill, Bernhard Reinke, myself, and others.  While at its heart the construction was a greedy construction similar to that seen in previous anti-implications, the particular greedy construction here was extremely intricate, with a given step in the introduction making over a dozen changes to the "partial solution" which had to be verified to not collide with each other, generating over a hundred non-collision checks.  The initial blueprint for this contained several mistakes and gaps which required the definition of "partial solution" to be altered several times, and then the non-collision checks redone; but fortunately, with each such change, Lean could verify a significant number of the previous proofs continued to work under the new definitions.  This was perhaps a situation in which the current state of formalization was sufficient to make the completion of the proof *faster* than if it was done by traditional pen-and-paper methods, because of the burden of redoing a large number of case checks every time the definitions were updated.  The proof also required significant input from Mathlib's API on free groups, for instance using the fact that these groups admitted a large number of useful representations that could be used to ensure that various words that arose in the construction did not collide with each other.
+
+The notoriously stubborn 677=>255 implication for finite magmas remains unresolved; the tentative belief is that this implication is false, but we have largely exhausted our ideas on this and will likely leave this as an open question for the final paper.
+
+With this milestone, the project now enters its wrapping up phase.  We already have a [half-written draft](https://teorth.github.io/equational_theories/paper.pdf) of our results: there are several sections that still need to be contributed, but then it is "just" a matter of polishing and proofreading, then the paper can be submitted and the main phase of the project wound down.  (But the Github and Zulip channel will remain open, in case of any further queries, corrections, or spinoff projects.) 
