@@ -1,6 +1,6 @@
 Terence Tao's personal log on his experiences working on this project.
 
-# Day 1 (Sep 26)
+# Day 1 (Sep 26, 2024)
 
 The initial response has been quite enthusiastic, and the pace is significantly faster than I envisaged. The project is receiving a lot of technical support at the back end, and formalization and mathematical tasks are being completed extremely rapidly. Here I think this project has an advantage over other Lean projects in that the atomic tasks to complete are very small and most of them do not require extensive expertise in either Lean or math.
 It was important early on to have an agreed upon numbering system for the equations under study, which will hopefully stay stable for the duration of the primary goal of the project. Even refactoring eleven equations led to a lot of typos, I am glad I did not postpone the standardization of the numbering system until the project became far larger!
@@ -12,7 +12,7 @@ The existing infrastructure of github, zulip, blueprint, and also my blog, is ho
 
 This is perhaps invisible to other users, but I am finding Github Copilot very useful for the mundane task of entering in new Lean theorems to prove, or updating the blueprint to incorporate the latest PR'ed results. Basically it provides an easy way to translate between Lean and LaTeX: for instance to convert Lean to LaTeX I paste in the Lean code as a comment, start typing the LaTeX, and it usually autocompletes to what I want, particularly if several examples of similar text is already in the file. The text in both Lean and LaTeX is very standardized (to assist in machine readability), and this seems to increase the effectiveness of Github Copilot.
 
-# Day 2 (Sep 27)
+# Day 2 (Sep 27, 2024)
 
 This project has moved far, far quicker, and scaled up much much faster, than I had expected - only 48 hours in and already a large fraction of the implications are likely to be resolved soon! I thought the 3-week PFR project was fast, but this is an insane additional level of speed. It seems that projects that consist of extremely large numbers of independent pieces, each of which are easy to understand and attackable by a variety of methods, are a very good use case for these crowdsourced projects, and can really leverage the "wisdom of crowds" in ways that a highly centralized project cannot.
 
@@ -20,7 +20,7 @@ In particular, this is soon going to be a project that cannot be directed by jus
 
 Automated tools to visualize the status of the project are going to be needed quite soon. Certainly the hand-drawn Hasse diagram that is supposed to guide the "outstanding tasks" is rapidly reaching the limits of usability.
 
-# Day 3 (Sep 28)
+# Day 3 (Sep 28, 2024)
 
 After an extremely hectic two days, things are beginning to stabilize. The new Github project/issues workflow to manage tasks like completing the subgraph of implications is significantly more convenient on my end than the older approach of manually updating an "Outstanding tasks" thread, which was becoming extraordinarily time-consuming. It is perhaps too early to say for certain, but at this point I would recommend other collaborative Lean projects transition over to a Github project for task management.
 
@@ -30,7 +30,7 @@ Once we have automated tools to compile all the known implications and anti-impl
 
 I am looking forward to seeing how the proof_wanted approach to capturing all non-Lean contributions to the implication graph (both human-generated and computer-generated) integrates with the Lean contributions (formalized via `theorem` rather than `proof_wanted`). Figuring out a viable general workflow to combine formal contributions, human contributions, and other computer-generated contributions (such as AI-generated contributions) has been one of my main motivations for this project.
 
-# Day 4 (Sep 29)
+# Day 4 (Sep 29, 2024)
 
 The project seems to be successfully decentralizing; in particular, there is now a lot of activity going on now that I am not fully aware of. This thread would be a good place for other participants to report on any progress not otherwise mentioned here, especially that which would be relevant to various other components of the project. (I guess this would be called a "stand-up meeting" in software engineering?)
 
@@ -42,7 +42,7 @@ Speaking of which, I certainly plan to write a paper on this project, probably s
 
 The task management workflow is now quite a painless experience for me, freeing up my time to deal with other aspects of the project, such as discussing how to transition smoothly from the current "semantic" Equation-based foundation of the project to a "syntactic" Law-based foundation. I am very grateful to the other moderators (Pietro Monticone , Shreyas Srinivas , and Joachim Breitner ) for taking the lead on running so much of the project!
 
-# Day 5 (Sep 30)
+# Day 5 (Sep 30, 2024)
 
 While there is plenty of activity on many fronts, it is beginning to decentralize quite smoothly, and I no longer feel like I have to be involved in most of the different directions here. I mostly have been focusing on some more theoretical aspects to the project, such as slowly setting out tasks for the metatheory of equations and for formalizing the counts for the number of equations.
 
@@ -50,7 +50,7 @@ We have already established enough easy implications from the original set of ~2
 
 The number of distinct equational laws with n operations is now on the OEIS as [A376640](https://oeis.org/A376640).
 
-# Day 6 (Oct 1)
+# Day 6 (Oct 1, 2024)
 
 Looks like we are getting most of the way to having an automated generation of implications, statistics, and visualizations set up, which will be useful both for contributors who want to conduct runs on the remaining outstanding implications, and also for more casual observers who could use some "eye candy" and quick summaries of progress. Also, I hope that now we have a few partial data sets, that some interesting data visualization and data analysis from new participants will emerge.
 
@@ -58,13 +58,13 @@ Much of the time I devoted to the project today was over "big-endian/little-endi
 
 I did have some speculation over at [#Equational > Ideas for unknown implications](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Ideas.20for.20unknown.20implications) regarding a possible future "assembly line" type workflow in which different teams work independently on sequentially connected components of the project, but perhaps we have not yet scaled up our infrastructure and participation to reach that point yet.
 
-# Day 7 (Oct 2)
+# Day 7 (Oct 2, 2024)
 
 Based on the polls, I requested one minor refactor of the codebase (reversing the order on laws), though this is relatively low priority and has not yet been implemented. The most striking progress today has been firstly on the front end, where we now have a nice [dashboard](https://teorth.github.io/equational_theories/dashboard/) for our results, and some significant new progress in whittling down the number of implications; at one point we thought we had achieved a huge reduction, proving or conjecturing 99.958% of all implications; while this was a reporting error, we still have a respectable 95% or so of implications resolved now once the most recent PRs resolve.
 
 Another cute result in the literature is now formalized within the project: it turns out that Equation1571 is equivalent to being an abelian group of exponent 2 (which then obeys a whole slew of additional equations). This is an old result of Mendelsohn and Padmanabhan from 1975.
 
-# Day 8 (Oct 3)
+# Day 8 (Oct 3, 2024)
 
 Several contributions made the verified component of implications inch up to 87% or so, with a large PR of conjectural implications still in review. We now have a very nice [experimental tool](https://nicholas.carlini.com/tmp/view.html) to explore the implication graph, which should help locate interesting areas of the graph to focus on to make further progress.
 
@@ -74,7 +74,7 @@ We rolled out the first major refactor today - a change in the magma operation s
 
 A [future research question](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Future.20directions) was resolved by Daniel Weber : it is now established (and proven in Lean in [#244](https://github.com/teorth/equational_theories/pull/244)) that the implication Equation3994 -> Equation3588 is false, but that all counterexamples were infinite. This is an early example of the type of result that is enabled by this sort of systematic search, as this implication was flagged as a possible candidate via the Vampire run.
 
-# Day 9 (Oct 4)
+# Day 9 (Oct 4, 2024)
 
 Progress continues on several fronts. Most visibly, the completion rate of the implication graph is now an impressive 99.866%! (We will soon need more digits of precision on our percentage displays). This is largely thanks to the Vampire run, the positive implications of which have now been formalized in Lean. I'm very grateful to all the contributors who worked behind the scenes to build in mere days the infrastructure to efficiently accept large automated Lean contributions, reduce them to something that can be compiled by Lean in reasonable time, and interpret the output.
 
@@ -86,7 +86,7 @@ There are some interesting discussions over at [#Equational > Future directions]
 
 I briefly mentioned this project in a recent interview (partially paywalled) at [the Atlantic](https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/).
 
-# Day 10 (Oct 5)
+# Day 10 (Oct 5, 2024)
 
 I learned today about the wiki feature of a github repository, and so this personal log is moving from the Lean Zulip to the Github wiki.
 
@@ -96,7 +96,7 @@ Spent significant time today on "meta" discussions, including [whether to interp
 
 The completion rate has ticked up to above 99%, with the production of finite counterexamples becoming more systematic and streamlined.  However, at some point we will presumably have to turn to infinite, or large finite counterexamples to complete the graph.  One promising proposal has just been introduced by [Pace Nielsen here](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/An.20old.20new.20idea).
 
-# Day 11 (Oct 6)
+# Day 11 (Oct 6, 2024)
 
 Amusingly, a significant amount of progress was obtained mostly by fixing an accounting error - our count of missing implications counted some extra equations beyond the original 4694, and removing those lowered the outstanding implications to 1121 - or [just 440](https://github.com/teorth/equational_theories/blob/main/data/unknowns_10_06.txt) if we quotient out by equivalences and duality.  The end is in sight, with the completion rate up to an impressive-looking 99.9957%!  The linear magmas proposed yesterday have helped somewhat in getting this count down so low, though there are still many mysterious implications that are resistant to this approach.  I expect the last few stubborn holdouts to be quite challenging to dislodge, although progress has proceeded to date far faster than I had anticipated, so I may well be surprised on this.
 
@@ -104,7 +104,7 @@ We have started a [plan for the paper](https://github.com/teorth/equational_theo
 
 Thanks to Vlad Tsyrklevich, we now have a second (experimental) visualization tool: [Graphiti](https://tsyrklevi.ch/graphiti/), that lets one explore portions of the graph displayed as a Hasse diagram.  Hopefully this will also get integrated nicely with our equation explorer to find an appealing way to understand the geometry of this space!
 
-# Day 12 (Oct 7)
+# Day 12 (Oct 7, 2024)
 
 Some slight movement in the completion statistics: the number of outstanding implications ticked downwards from 1121 to 999, with the linear magma counterexamples being formalized, and a few other implications resolved as well.  A new approach by Fan Zheng, based on studying equational laws that are "confluent" (have unique simplification), looks like it will settle two dozen or more additional implications, particularly those concerning [equation 477](https://teorth.github.io/equational_theories/implications/?477) and similar equations; see [this thread](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477).  We will be working on formalizing these somewhat intricate arguments.
 
@@ -114,7 +114,7 @@ There was some [quite insightful discussion](https://leanprover.zulipchat.com/#n
 
 We're already beginning to see how the various tools can be used to work together.  As displayed on our [Equation Explorer](https://teorth.github.io/equational_theories/implications/), there are seven equations for which it is open whether [equation 65](https://teorth.github.io/equational_theories/implications/?65) implies them. The simplest is 359, so [our discussion has focused](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20Equation.20359) on whether 65 implies 359.  However, after [using our Graphiti tool to diagram these implications](https://teorth.github.io/equational_theories/graphiti/?render=true&implies=65,359,614,817,1426,1491,3862&highlight_red=65&highlight_blue=359,614,817,1426,1491,3862), it now appears that it is in fact the implication 65 => 1491, as well as its converse, which are the more critical implications to resolve.  This will hopefully help direct future progress on this front. 
 
-# Day 13 (Oct 8)
+# Day 13 (Oct 8, 2024)
 
 The heady days of order of magnitude improvement in the outstanding implications are likely over, but progress is still being made (and, on the plus side from the maintainer end, we are no longer running around desperately trying to ensure that the project management tools are scaling up with the project).  The [raw number of unresolved implications](https://teorth.github.io/equational_theories/dashboard/) has been pared down to 950, largely thanks to increasing formalization of the anti-implications obtained from confluent laws - an idea introduced to the project by Fan Zheng, with some impressively rapid formalization by Joachim Breitner, and [much further discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477) on how to systematically exploit this idea.  We also have an additional 200 or so anti-implications conjecturally resolved, due to a bug in previous Vampire runs (revealed upon retesting Vampire against the implications we are studying by hand) that caused those runs to skip some statements to check.  After we quotient out by symmetries and duality, the number of independent statements we have to check drops down to roughly 300.  (There is some overlap here with the confluent progress, as Vampire's methods often seem able to detect confluence.)
 
@@ -126,7 +126,7 @@ We've [had some discussion](https://leanprover.zulipchat.com/#narrow/stream/4586
 
 Modern AI tools, so far, are the "[dog that didn't bark in the night](https://en.wikipedia.org/wiki/The_Adventure_of_Silver_Blaze)".  We are making *major* use of "[good old-fashioned AI](https://en.wikipedia.org/wiki/GOFAI)", in the form of automated theorem provers such as [Vampire](https://en.wikipedia.org/wiki/Vampire_(theorem_prover)); but the  primary use cases of more modern large language models or other machine learning-based software thus far have been Github Copilot (to speed up writing code and Lean proofs through AI-powered autocomplete), and Claude (to help create our visualization tools, most notably [Equation Explorer](https://teorth.github.io/equational_theories/implications/), which [Claude charmingly named](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/.E2.9C.94.20What.20shall.20we.20name.20our.20interactive.20equation.20tool.3F) "Advanced Equation Implication Table" initially).  I have also found ChatGPT to be useful for getting me up to speed on the finer aspects of universal algebra.  I have been told from a major AI company in the first few days of the project that their tools were able to resolve a large fraction (over 99.9%) of the implications, but with quite long and inelegant proofs.  But now that we have isolated some particularly challenging problems, I believe these AI tools will become more relevant.
 
-# Day 14 (Oct 9)
+# Day 14 (Oct 9, 2024)
 
 We have [not yet set up](https://github.com/teorth/equational_theories/issues/171) an automated log of the dashboard stats, so I had been manually recording them on the front page, but I guess this is a better place to manually store them for now.
 
@@ -148,7 +148,7 @@ We are encountering a technical issue that is slowing down our work - at some po
 
 I am also pleased to see a very broad range of contributors, ranging from professional researchers and graduate students in mathematics or computer science, to various people from other professions with an undergraduate level of mathematics education.  This is one of the key advantages of a highly structured collaborative project - there are modular subtasks in the project that can be usefully contributed to by someone who does not necessarily have the complete set of skills needed to understand the entire project.  At one end, we are getting important insights from senior mathematicians with no prior expertise in Lean; we are getting volunteers to formalize a single theorem stated in the blueprint that requires only a relatively narrow amount of mathematical expertise; and we are getting a lot of invaluable technical support in maintaining the Github backend and various user interface front-ends that require little experience with either advanced mathematics or Lean.  Certainly most of the contributions coming in now are well outside of what I can readily produce with my own skill set, and it has been a real pleasure seeing the project far outgrow my own initial contributions.
 
-# Day 15 (Oct 10)
+# Day 15 (Oct 10, 2024)
 
 We [will soon be setting up](https://github.com/teorth/equational_theories/pull/479) automated logging of statistics (and even backfilling from previous days, thanks to the magic of github rollbacks).  Nevertheless, here is the current snapshot of progress.
 
@@ -170,7 +170,7 @@ These secondary issues, by the way, were caused by fragility in one of our early
 
 The "age of automated theorem provers" in this project appears to be coming to a close.  Now the focus is returning to human-generated arguments for specific equations, with secondary efforts to generalize such individual proofs to larger classes of equations.  Hopefully automation can still help with the second task at least, but it is interesting to see the significant shift in focus and activity as we move from one phase of the project to the next.
 
-# Day 16 (Oct 11)
+# Day 16 (Oct 11, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -184,7 +184,7 @@ Of the unproven claims, we conjecturally have
 
 A lot of exciting progress, some of which is just now being formalized and will not show up in the above headline statistics for a day or two.  On the technical side, the number of explicit implications proven [was transitively reduced](https://github.com/teorth/equational_theories/pull/500) by Vlad Tsyrklevich, from 30,515 to 10,657, to improve compile times.  The confluence-based conjectures [continue to be formalized at a steady pace](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.20477), thanks to contributions by Amir Livne Bar-on, lyphyser, and others.  Several variants of the "Asterix !-> Obelix" anti-implication [have](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.2065.20-.3E.20left.20cancellability) [been](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1076.20!.3D.3E.203) discovered by Daniel Weber and Pace Nielsen, potentially resolving at least a hundred anti-implications (after applying duality) and there is hope that these sorts of arguments can be partially or fully automated.  Separately, Zoltan Kocsis has introduced a class of "modified translation-invariant models" that also have created [some new anti-implications](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/1661.20-.3E.201657.20-.20another.20one.20bites.20the.20dust), for instance starting from 1661, and looks promisingly generalizable and automatable.  And, building on [his earlier contributions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Central.20groupoids) understanding the central groupoid law 168, [Bhavik Mehta has shown](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Equation.202126) that some laws (such as 2126) admit complete sets of rewriting rules despite not being confluent, and again there are prospects of automating these as well.  So a lot of the outstanding implications look very attackable in the near term.
 
-# Day 17 (Oct 12)
+# Day 17 (Oct 12, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -200,7 +200,7 @@ Steady progress on all previously reported fronts: the four methods previously d
 
 Other than that, things are relatively quiet, with discussions about minor issues such as an [uncontroversial renaming of a particular operation we defined in Lean](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/.E2.9C.94.20Magma.2Eop.20vs.20MagmaLaw.2Eop), and [how to systematically benchmark and compare](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/RECORDS.20REQUEST.3A.20data.20and.20performance.20automated.20run.20metrics) the techniques we have developed over the course of the project.  But after the hectic pace of the last few weeks, a lessening of excitement is actually somewhat welcome...
 
-# Day 18 (Oct 13)
+# Day 18 (Oct 13, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -218,7 +218,7 @@ It seemed like the right time to put out a [blog post](https://terrytao.wordpres
 
 One random observation: this project requires a combination of quite distinct, but essential, components: online collaborative research (in the style of "[Polymath](https://en.wikipedia.org/wiki/Polymath_Project)", but in this case conducted via the [Lean Zulip](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/)) + formal verification (Lean) + modern project management tools (Github) + data visualization tools ([Graphviz](https://graphviz.org/) + homebrewed tools) + automation (mostly automated theorem provers and back end data management, for us) + broad and diverse participation (academic/non-academic, junior/senior, math/CS/software engineering, etc.) + community standards (which we mostly codify using [CONTRIBUTING.md](https://github.com/teorth/equational_theories/blob/main/CONTRIBUTING.md)). Previous projects had some subset of these components, but not all; and our project would be nowhere near as effective (or perhaps completely infeasible) if one or more of these components was removed.  (Still waiting for the "+AI" component of the equation, though. For projects even larger than this, I expect to also see a "+funding" term.)
 
-# Day 19 (Oct 14)
+# Day 19 (Oct 14, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -238,7 +238,7 @@ Speaking of which, we have just launched a "betting pool" (in the [form of a pol
 
 Some [interesting further suggestions](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/How.20could.20machine.20learning.2FAI.20be.20deployed.20on.20this.20project.3F) have been made on how machine learning could be deployed on this project going forward.  There was also a [nice discussion](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/From.20graph.20ql.20.2B.20infra.20to.20pipelines.20.2B.20agents) on whether this project (or future, even larger-scale projects) could at some point be hosted on a managed graph database service such as [Neptune](https://en.wikipedia.org/wiki/Amazon_Neptune), although this would require either funding or donated credits.  
 
-# Day 20 (Oct 15)
+# Day 20 (Oct 15, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -262,7 +262,7 @@ Michael Bucko is [experimenting with ways to visualize the Lean codebase](https:
 
 Zoltan Kocsis, who contributed hugely to this project already, has had to step away for a few weeks to focus on other obligations.  He wrote a [very nice record of his impressions working on the project](https://leanprover.zulipchat.com/#narrow/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread/near/477010864), which I recommend reading.
 
-# Day 21 (Oct 16)
+# Day 21 (Oct 16, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -282,7 +282,7 @@ Vlad Tsyrklevich [has pointed out](https://leanprover.zulipchat.com/#narrow/stre
 
 One small observation: this project has often been moving too fast for the blueprint to catch up.  In past formalization projects, typically one contributor would write a human-readable version of a lemma and its proof in the blueprint, another may then formalize the statement of the lemma in a Lean file, and a third contributor may then formalize the proof.  Here, the pace is such that when a human-discovered proof of an implication is found, there are volunteers to immediately state and prove it in Lean, bypassing the blueprint altogether, or alternatively updating the blueprint some time after the formalization.  This is perhaps an inevitable consequence of this project being about discovering new theorems rather than formalizing existing ones, but it is interesting to note the change in workflow as a consequence.  
 
-# Day 22 (Oct 17)
+# Day 22 (Oct 17, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -300,7 +300,7 @@ The "highest yield" equation remaining is [1485](https://teorth.github.io/equati
 
 There was some discussion ([here](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Thoughts.20and.20impressions.20thread/near/477304644) and [here](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/A.20final.20end-to-end.20theorem.20in.20Lean)) about what the final state of the equational graph should be.  Right now only a fraction of the graph is explicitly formalized in Lean; most of it is "implicitly" recovered from the explicit portion through transitivity and duality.  But a fully explicit formalization may be a desirable end goal, if we can figure out how to "compress" the Lean formalization efficiently enough that it can still compile in a reasonable amount of time.
 
-# Day 23 (Oct 18)
+# Day 23 (Oct 18, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -320,7 +320,7 @@ Joe McCann [has volunteered](https://leanprover.zulipchat.com/#narrow/channel/45
 
 A [little bit of progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485) on the highest-yield target of [1485](https://teorth.github.io/equational_theories/implications/?1485); it has an intriguing graph-theoretic interpretation in terms of directed graphs with some special paths of length two, and a special axiom relating to cycles of length five.  Will Sawin suggests that we should now look for directed graphs with few five-cycles to find interesting classes of examples.  Hopefully more progress will be made on this front.
 
-# Day 24 (Oct 19)
+# Day 24 (Oct 19, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -342,7 +342,7 @@ A [few additional examples and observations were made](https://leanprover.zulipc
 
 Some [machine learning tools have been applied](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results) to the (nearly complete) implication graph, and it does appear that the graph is largely learnable by a convolutional neural network. It is not clear yet what features of the graph are being used by the network to discover it, though.
 
-# Day 25 (Oct 20)
+# Day 25 (Oct 20, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -374,7 +374,7 @@ The [Polynomial Freiman-Ruzsa (PFR) project](https://github.com/teorth/pfr) took
 * The workflow in PFR was managed by hand, in particular through pioneering the "Outstanding tasks" Zulip thread system of task management.  This rapidly proved unworkable in ET and we switched early on to a more sophisticated Github project-based system, that has worked well so far.  Though, as we close in on the last final equations and need to collate a lot of information outside of the formal Github repository, I have revived an "[Outstanding equations](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Outstanding.20equations.2C.20v1)" version of the old system to manage this (though now in coordination with some Github tracking issues).
 * The PFR participants were primarily Lean programming enthusiasts.  We of course have a significant fraction of such participants in ET, but we also have professional mathematicians with little prior Lean experience, as well as experts in automated theorem proving, user interfaces, data management, and machine learning.  I find the conversations on the Zulip to be quite rich and diverse as a consequence.
 
-# Day 26 (Oct 21)
+# Day 26 (Oct 21, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -394,7 +394,7 @@ It [has been proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-E
 
 Weak central groupoids (equation 1485) seem to be emerging as the "final boss" of the initial phase of the project.  As the other equations are being resolved, I expect quite a bit of attention to be drawn to this equation soon, but for now our [results are very preliminary](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485).
 
-# Day 27 (Oct 22)
+# Day 27 (Oct 22, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -410,7 +410,7 @@ The dashboard has improved, but this is mostly for technical reasons (some of th
 
 There were some technical discussions involving [the porting to Mathlib](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/MATHLIB.3A.20What.20Should.20We.20Upstream.3F), and an [unfortunate numbering error](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equation.205105.20-.3E.20Equation.202/near/478252043) for one of the sporadic equations which has now been resolved.  [Michael Bucko](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Database.20and.20new.20graph.20visualizations) and [Eric Taucher](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Graph.20of.20.204697.20nodes.20using.20Cytoscape.2Ejs) have been experimenting with new ways to visualize the implication graph.
 
-# Day 28 (Oct 23)
+# Day 28 (Oct 23, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -434,7 +434,7 @@ We split up our discussion into threads focusing on individual equations.  Two o
 
 There was [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Reconstructing.20the.204694.20expressions.20from.20the.20ground.20up.2E) about how easy it is to extend our numbering system to arbitrarily long equations, and whether it is worth refactoring to a different numbering system.  There have also been some other technical discussions and pull requests regarding optimizing the code in various ways; among other things, this has kept the "build time" of the entire project to reasonable sizes (15 minutes or so), which is a largely invisible but important achievement to keep the project running smoothly.
 
-# Day 29 (Oct 24)
+# Day 29 (Oct 24, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -456,7 +456,7 @@ The two three-variable equations, the [weak central groupoid law 1485](https://l
 
 On a lighter note, we have [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/favicon.2Eico.20for.20the.20project) on what "favicon" would be best for an visualization feature Eric Taucher is proposing.  Feel free to weigh in with your suggestions!  We may soon put it to a vote.
 
-# Day 30 (Oct 25)
+# Day 30 (Oct 25, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -470,7 +470,7 @@ Of the unproven claims, we conjecturally have
 
 Perhaps the quietest day of the project so far.  No movement on the dashboard unfortunately; the proofs remaining to formalize are somewhat lengthy, and the five outstanding equations are proving extremely stubborn.  Greedy algorithm constructions have [helped a little bit](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/478934555) with the study of weak central groupoids, leading to several new constructions and a relaxation of the constraints needed to generate counterexamples, but no actual counterexamples have been found so far, and ATP searches are indicating that they are quite rare.  For the strangely mutable equation 854, [Douglas McNeil has been steadily building](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/478941848) examples of magmas with increasingly many violations of equation 10, a precursor to the actual equations we wish to refute, so hopefully we will see a breakthrough there soon.
 
-# Day 31 (Oct 26)
+# Day 31 (Oct 26, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -490,7 +490,7 @@ Hopefully the above description demonstrates that this was truly a team effort, 
 
 Besides this progress on the primary goal of the project, there are some efforts (by [Eric Taucher](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Reconstructing.20the.204694.20expressions.20from.20the.20ground.20up.2E), [Adam Topaz](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Machine.20learning.2C.20first.20results), [Michael Bucko](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Implications.20dataset.20into.20long.20words.20for.20fine.20tuning) and others) to take the data already obtained by the project and try to present then visually in new ways, or to perform machine learning algorithms on them.  Some of this may end up being part of the paper [we are planning to write](https://github.com/teorth/equational_theories/wiki/Plan-of-paper) on this project, but some may be completely separate spinoffs.  I'm very happy to see that people are already starting to take the partial results we already have and do interesting experiments on them that I would not have anticipated. 
 
-# Day 32 (Oct 27)
+# Day 32 (Oct 27, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -506,7 +506,7 @@ After a heroic effort, Mario Carneiro [has formalized](https://github.com/teorth
 
 The remaining six implications relating to 1485, while known to all be equivalent to each other, are proving incredibly stubborn.  Not even a relaxed counterexample to such equations can be found among all small multiplication tables, despite substantial computer searchers by multiple contributors, however they are turning up some new facts about weak central groupoids, particularly relating to the properties of squares `x◇x`, that are intriguing.
 
-# Day 33 (Oct 28)
+# Day 33 (Oct 28, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -524,7 +524,7 @@ Elsewhere in the discussion, we have uncovered an unfortunate "namespace collisi
 
 I discovered today that one of the equations in our study, [equation 543](https://teorth.github.io/equational_theories/implications/?543), is actually somewhat famous: it was the equation that Tarski demonstrated in 1938 captures the operation of subtraction in abelian groups.  It makes me wonder if there are other "hidden gems" in our implication graph that we had somehow not detected in our largely automated efforts to complete the graph.
 
-# Day 34 (Oct 29)
+# Day 34 (Oct 29, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -540,7 +540,7 @@ A quiet day, with no movement on the dashboard.  We [understand the syntactic ap
 
 [Alex Meiburg proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543/near/479506013) a variant of the project in which we study implications of laws "up to change of operation".  For instance, [Tarski's axiom 543](https://teorth.github.io/equational_theories/implications/?543), which codifies subtraction in an abelian group, is neither commutative or associative, but it can define an addition law on the same group, which is both commutative and associative.  This is a type of relationship that our current project is not well equipped to detect.
 
-# Day 35 (Oct 30)
+# Day 35 (Oct 30, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -554,7 +554,7 @@ Of the unproven claims, we conjecturally have
 
 Another slow day. [I had convinced myself](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479592862) at one point that the unique factorization property recently discovered for the free 854 magma could "fix" the previously failed greedy algorithm approach; on working out the details the argument fell apart, but it did uncover a previously unnoticed partial ordering on 854 magmas which could be a useful clue.  Bernhard Reinke and Pace Nielsen are [continuing to probe](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) the piecewise noncommutative linear approach to equations such as 1323, with some highly nontrivial Grobner basis computations showing up.  [Kevin M has proposed](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479613790) a potential infinite model for weak central groupoids involving a special zero-like element.
 
-# Day 36 (Oct 31)
+# Day 36 (Oct 31, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -568,7 +568,7 @@ Of the unproven claims, we conjecturally have
 
 Some significant progress on the theoretical front.  [The greedy algorithm approach on 854 has been repaired](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/854/near/479794847), by adding an additional axiom that rules out the partial ordering discovered previously from becoming non-trivial.  Matthew Bolan was then able to use this greedy algorithm to resolve all remaining implications from 854, which is now (pending Lean formalization, which Mario Carneiro is working on with impressive efficiency) should officially "close off" this cluster of implications, although our understanding of the 854 rule is still somewhat incomplete, and this rule remains a fascinating object of study, being an algebraic structure with an alien blend of structure and randomness.  In parallel to this, [Jose Brox has revived](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323/near/479884486) an old construction method of Kisielewicz which could provide a simpler solution to the 854 problems, but also possibly resolve some of the remaining implications as well.  And over on the 1485 thread, [Andy Jiang made some further analysis](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479806797) on Kevin's proposed infinite model.
 
-# Day 37 (Nov 1)
+# Day 37 (Nov 1, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -582,7 +582,7 @@ Of the unproven claims, we conjecturally have
 
 The dashboard shows a bit of movement.  [Mario Carneiro has formalized](https://github.com/teorth/equational_theories/pull/768) the recent resolution of the 854 cluster of implications; now only four equations (1485, 1516, 1323, and 1729) remain to be analyzed.  After [some discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Remaining.20unformalized.20theorems.3F) about the remaining unformalized tasks, some minor housekeeping was done to prune the number of explicit conjectures to be formalized slightly, down to 59.  Kevin M, Matthew Bolan, Andy Jiang, and Jose Brox are [continuing to make progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1485/near/479997920) constructing an infinite model of the weak central groupoid law 1485 that will refute the remaining implications from that equation, in part with ATP assistance; the model is displaying some intriguing symmetries, but remains incomplete.
 
-# Day 38 (Nov 2)
+# Day 38 (Nov 2, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -604,7 +604,7 @@ A [technical issue has arisen](https://leanprover.zulipchat.com/#narrow/channel/
 Some GUI improvements: Amir Livne Bar-On [has implemented](https://github.com/teorth/equational_theories/pull/766) a nice additional feature for "[Equation Explorer](https://teorth.github.io/equational_theories/implications/)": implications now have a "Show proof" button that can be used to see the chain of Lean statements used to prove that implication.  And Vlad Tsyrklevich [has implemented](https://github.com/teorth/equational_theories/pull/776) a "show neighborhood" feature for "[Graphiti](https://teorth.github.io/equational_theories/graphiti/)" that lets one see all implications within a certain distance in the Hasse diagram from a given set of laws.
 
 
-# Day 39 (Nov 3)
+# Day 39 (Nov 3, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -622,7 +622,7 @@ The technical issue with using `native_decide` has been [largely resolved](https
 
 Harald Husum has created a [nice interactive plot](https://leanprover.zulipchat.com/user_uploads/3121/_9C2SC3Hf7EOsSDmgAKpJWoA/stats_with_color.html) of the different equations in the graph, depicting how many (equivalence classes) of other laws they imply, or are implied by, as well as the number of variables in the equation.  This shows visually that equations with many variables tend to imply a lot of equations but are in turn implied by relatively few equations, and conversely for equations with few variables.
 
-# Day 40 (Nov 4)
+# Day 40 (Nov 4, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -636,7 +636,7 @@ Of the unproven claims, we conjecturally have
 
 Another quiet day.  Alex Meiburg has [proven some basic implications](https://github.com/teorth/equational_theories/pull/785) concerning the Bol/Moufang laws, which are not in our initial set of 4694 equations but are in an extended set.  [Jose Brox, Bernhard Reinke, and others are experimenting](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1323) with Kisielewicz-type constructions to resolve 1323, but the constructions aren't quite obeying the law in all cases yet.  For 1516, we have a [difficult possible approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480328962) based on completely classifying the free magma, as well as a [potentially simpler approach](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1516.20-.3E.20255/near/480274735) in which we impose some additional axioms, such as requiring cubes to be constant.
 
-# Day 41 (Nov 5)
+# Day 41 (Nov 5, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -658,7 +658,7 @@ Harald Husum [produced a variant of his previous interactive image](https://lean
 
 Note: starting from this date, updates will become less frequent.
 
-# Day 43 (Nov 7)
+# Day 43 (Nov 7, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -676,7 +676,7 @@ Again, no movement on the dashboard the last two days, but work is ongoing in ma
 
 The many recent issues related to Mathlib updates [has triggered an extensive discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Mathlib.20Bump) on how frequently we should keep updating to Mathlib, and more generally what the relationship with Mathlib should be going forward.  We don't exactly have a consensus on these questions yet, but it is healthy to have these discussions, and hopefully we can converge to a sustainable solution.
 
-# Day 45 (Nov 9)
+# Day 45 (Nov 9, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -696,7 +696,7 @@ Elsewhere, more clarity has been achieved on the finite magma variant of the pro
 
 [Bernhard Reinke and Pace Nielsen](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/1518) are starting to tackle the pile of conjectures that were coming from the translation-invariant greedy method, so hopefully we will get some dashboard movement there soon.
 
-# Day 47 (Nov 11)
+# Day 47 (Nov 11, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -714,7 +714,7 @@ More progress on the dashboard: the "squares first!" method that resolved 1323, 
 
 Shreyas Srinivas [gave a preliminary update](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/About.201729.20vs.20817) on the last remaining unresolved equation, the "Ramanujan" equation 1729.  Thus far the results have mostly reported negative progress, but this follows a similar trajectory in other equations in which a number of initially promising approaches are gradually ruled out one by one until the eventually successful method is finally brought into view.
 
-# Day 49 (Nov 13)
+# Day 49 (Nov 13, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -733,7 +733,7 @@ The finite magma (or "Austin pair") variant of the project is becoming more tigh
 [Alex Meiburg, Bruno Le Floch, and others are discussing ways](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Tarski's.20axiom.20543) in which operations obeying one law can define (slightly different) operations obeying another law, for instance an operation obeying a law for addition in an abelian group could define a law for subtraction.  It seems that one might be able to get definitive answers here for laws defining well known operations, such as multiplication or division in a non-abelian group.
 
 
-# Day 51 (Nov 15)
+# Day 51 (Nov 15, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -753,7 +753,7 @@ The finite magma graph had 26 outstanding implications (after reducing by conjec
 
 Eric Taucher has [made a prototype](https://github.com/EricGT/Equational-implication-graph-four-operations) "Finite Magma game" in which one can attempt to fill in a magma in a "Sudoku" style to obey various axioms.  It is still in very early stages of development, but this could be a very nice outreach tool to popularize the project in the long term.
 
-# Day 53 (Nov 17)
+# Day 53 (Nov 17, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -771,7 +771,7 @@ There was a scare with the 1323 construction, when Bruno Le Floch [pointed out a
 
 In [the search to classify all order 8 Higman-Neumann axioms for group division](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups), Bruno Le Floch, Jose Brox, and Vlad Tsyrklevich have determined the list up to about 80 potential candidates. Interestingly, some of them can be proven to be group division axioms for finite magmas, but there is a chance that a greedy construction can show at least some of them are not of this type in the infinite case.
 
-# Day 55 (Nov 19)
+# Day 55 (Nov 19, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -807,7 +807,7 @@ The last remaining implication needed to complete the primary project, 1729->817
 
 Frédéric Chapoton has added some commentary to two equations that already appear in the literature: the "[NAP law](https://teorth.github.io/equational_theories/implications/?4673)" for non-associative permutative operads, and the "[flexible algebra](https://teorth.github.io/equational_theories/implications/?4435) law".
 
-# Day 57 (Nov 21)
+# Day 57 (Nov 21, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -839,7 +839,7 @@ Formalization of previous arguments (by [Bernhard Reinke](https://github.com/teo
 
 Jose Brox and Vlad Tsyrklevich [have also made progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205) in classifying which of the order 5 equations have only trivial models, in both the finite magma and arbitrary magma settings. Interestingly, it appears that for such lengthy laws, the choice of parameters for ATP runs becomes quite decisive in being able to use such tools effectively with reasonable computational costs.  Jose Brox [also reported some progress](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/483583803) in resolving some of the order 8 equations whose equivalence to the Higman-Neumann equation for group division was unknown.
 
-# Day 59 (Nov 23)
+# Day 59 (Nov 23, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -867,7 +867,7 @@ With the primary goal provisionally completed, work is settling down to a more s
 
 Going forward, I plan to update every three days, rather than every two days.
 
-# Day 62 (Nov 26)
+# Day 62 (Nov 26, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -901,7 +901,7 @@ Eric Taucher continues [to add features](https://leanprover.zulipchat.com/#narro
 
 The Higman-Neumann spinoff project has [located some positive implications](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/484160428) (involving laws of order 8) that are true, but take ATPs several minutes to establish.  This is in contrast with the original project involving order 4 equations, in which [all positive implications take mere seconds](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/What.20are.20the.20hardest.20positive.20implications.20for.20an.20ATP.3F/near/484163341) (and most take a fraction of a second).  This is something that we will likely note in the aforementioned "field report".
 
-# Day 64 (Nov 28)
+# Day 64 (Nov 28, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -929,7 +929,7 @@ Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has
 
 The [Higman-Neumann project](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups) continues to slowly move forward with a few more implications resolved, though it is becoming clearer that having a more integrated suite of automated tooling to analyze magmas would be helpful, as a [possible future direction](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Future.20directions/near/484603347) after the primary goals of this project are completed.  But it at least has helped give experience in how to use the various theoretical and automated tools.
 
-# Day 67 (Dec 1)
+# Day 67 (Dec 1, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -957,7 +957,7 @@ Quite a bit of progress on the dashboard the last few days.  Bernhard Reinke has
 
 Some very large ATP runs by Jose Brox and Vlad Tsyrklevich have made progress on the other problems we are tracking, namely the [order 5 Austin laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Some.20results.20from.20order.205/near/485033682) and the [Higman-Neumann order 8 laws](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Higman-Neumann.20characterization.20of.20groups/near/485477979) (the latter needing more than 15 minutes for an ATP to resolve!).  ATPs were also deployed by Jose on the topic of understanding finite 1486 magmas, although here the [results were negative](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Understanding.20Finite.201486.20Magmas/near/485083857).
 
-# Day 70 (Dec 4)
+# Day 70 (Dec 4, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -989,7 +989,7 @@ There has been [some discussion](https://leanprover.zulipchat.com/#narrow/channe
 
 The paper remains half-written, but one benefit to having the writing process done through Github is that minor corrections can be pointed out either by co-authors, or by visitors to the project; we have already collected [two](https://github.com/teorth/equational_theories/pull/971) [such](https://github.com/teorth/equational_theories/pull/975) corrections.  Traditionally, the writing process is a closed affair, with drafts only viewed by a small number of coauthors (and sometimes even individual coauthors, when tasked with writing a section, do not reveal their in-progress work to the other coauthors).  It thus requires a certain change of habit (and some self-confidence) to make the writing process more open, but with a large and complex collaboration such as this, it seems to be the best available option.
 
-# Day 73 (Dec 7)
+# Day 73 (Dec 7, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1022,7 +1022,7 @@ Eric Taucher has been working on developing a "[Finite Magma Game](https://githu
 
 We are slowly setting up a workflow for collaboratively working on the paper, with one draft section (written by Andrés Goens) [currently on Github](https://github.com/teorth/equational_theories/pull/930) as a pull request undergoing review.  This very open way of writing papers is new to me, but I think it is worth experimenting with.  (So far I have been using my administrator privileges to push changes to the paper directly without review, but I will try to also adhere to the PR framework for any major paper edits going forward.)  Pietro Monticone has made some changes to the CI to make this process smoother (in particular removing conflicts with the PDF by having the central repository perform the task of compiling the PDF form of the paper.)
 
-# Day 76 (Dec 10)
+# Day 76 (Dec 10, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1054,7 +1054,7 @@ Jose Brox has uncovered [some strange bugs](https://leanprover.zulipchat.com/#na
 
 Andy Jiang, Adam Topaz, and others have [initiated an interesting discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/clarification.20about.20magma.20cohomology) as to whether the newly discovered magma cohomology can be connected to more established cohomological concepts, for instance whether there is a topological interpretation in terms of classifying spaces.  The lack of associativity does seem to present real obstacles, though.
 
-# Day 79 (Dec 13)
+# Day 79 (Dec 13, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1084,7 +1084,7 @@ There have been some [interesting explorations](https://leanprover.zulipchat.com
 
 On a more whimsical note, [Jose Brox and Douglas McNeil set out](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Minimal.20countermodel.20to.20order.204.20equations) to find the smallest magma that doesn't obey any of the equations in our list other than the trivial ones.  It turns out that such a "maximally disobedient" magma has [order three](https://teorth.github.io/equational_theories/fme/?magma=1%202%200%0A2%200%200%0A1%202%200).
 
-# Day 82 (Dec 16)
+# Day 82 (Dec 16, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1112,7 +1112,7 @@ Not much movement the last few days.  A few new approaches to the final implicat
 
 Going forward, I plan to update every four or five days.
 
-# Day 88 (Dec 22)
+# Day 88 (Dec 22, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1140,7 +1140,7 @@ I am currently on vacation and will be updating infrequently.  In any event, it 
 
 On the other hand, Jose Brox (following a suggestion of Ibrahim Tencer) [initiated a study](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Equations.20with.20full.20spectrum) of which of the 4694 laws have "full spectrum", in the sense that models exist at every finite cardinality.  It is a measure of our accumulated tools in this area that in short order, Jose, Douglas McNeil, Bruno Le Floch, and Zoltan Kocsis that this problem was solved completely in less than a day!
 
-# Day 93 (Dec 27)
+# Day 93 (Dec 27, 2024)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1166,7 +1166,7 @@ and
 
 The holiday season continues with a lull in activity for the project.  Regarding the final unresolved implication 677 -> 255 for finite graphs, I was able to [finally construct](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/490772441) a finite non-right-cancellative model (as quickly [confirmed numerically by Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/490795390)), which is evidence towards the falsity of this implication, but unfortunately it is not structured in a way that directly helps construct a counterexample.  There are vague hints that one may need to solve some sort of "coloring problem" to resolve the implication.
 
-# Day 100 (Jan 3)
+# Day 100 (Jan 3, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1194,7 +1194,7 @@ The holidays are ending, but still not much activity on the project at present. 
 
 As the research portion of the project winds down, a bit more attention is being turned to writing up the results.  [Vlad Tsyrklevich contributed a section](https://github.com/teorth/equational_theories/pull/1035) on the user interfaces we developed for the project.
 
-# Day 108 (Jan 11)
+# Day 108 (Jan 11, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1228,7 +1228,7 @@ Daniel Weber and Vlad Tsyrklevich will give a talk on this project next Tuesday 
 
 A few more negative results were produced on the final unresolved implication of 677 -> 255 for finite magmas; a construction I proposed [was shown by Matthew Bolan](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/492642375) to not be possible to complete, and [Jose Brox reported](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/492642375) that ATPs excluded small order magmas from being counterexamples.  It now seems likely that this implication will remain open by the time the other implications are formalized, but perhaps the narrative of being able to resolve all but one of the implications makes for a better story than resolving all of them.
 
-# Day 115 (Jan 18)
+# Day 115 (Jan 18, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1258,7 +1258,7 @@ As for the stubborn anti-implication 677->255, a few more negative results were 
 
 Going forward, I plan to only update when there has been significant activity.
 
-# Day 127 (Jan 30)
+# Day 127 (Jan 30, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1288,7 +1288,7 @@ There are now three independent anti-implications remaining to be formalized (st
 
 Other than that, activity has been somewhat quiet.  A few minor corrections and updates have been made to the paper draft, and a [few more negative](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/495157354) [computational results](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/near/495546725) were collected by Jose Brox and Jihoon Hyun on the sole remaining (up to duality) unresolved finite implication 677->255, which looks increasingly likely to be an open problem when the time comes to finalize the paper.
 
-# Day 133 (Feb 5)
+# Day 133 (Feb 5, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1318,7 +1318,7 @@ A small amount of progress on the stubbornly open 677->255 finite implication: s
 
 A listing of this project has been sent as a [pull request](https://github.com/MathBases/MathBases/pull/63) to mathbases.org, although it does not appear to have made it to the [live version of the database](https://mathbases.org/) yet.
 
-# Day 153 (Feb 25)
+# Day 153 (Feb 25, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1346,7 +1346,7 @@ The formalization of the main project is almost done: Amir Livne Bar-On [has for
 
 Matthew Bolan has used computer algebra systems (most notably Singular's non-commutative Groebner basis packages) [to try to determine](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Non-commutative.20linear.20implications) exactly which anti-implications can be established by either commutative or non-commutative linear models.  A provisional answer has been given, but unfortunately the exercise seems to have turned up some non-trivial bugs in Singular.  In principle it may be possible to verify the output here in Lean, but this may require a future project.  In any event, this highlights the potential need for future computation-intensive projects for computer algebra packages to offer a way to output proof certificates in a formal language.
 
-# Day 177 (Mar 21)
+# Day 177 (Mar 21, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1374,7 +1374,7 @@ While the dashboard remains unchanged, we have [started a push](https://leanprov
 
 Another small task completed: [an outstanding task](https://github.com/teorth/equational_theories/issues/148) to code an explicit formula for the number of laws of a given order has now been completed by [snburris](https://github.com/snburris).
 
-# Day 201 (Apr 14)
+# Day 201 (Apr 14, 2025)
 
 | Explicitly true | Implicitly true | Explicitly false | Implicitly false | No proof |
 |-----------------|-----------------|------------------|------------------|----------|
@@ -1404,7 +1404,7 @@ The notoriously stubborn 677=>255 implication for finite magmas remains unresolv
 
 With this milestone, the project now enters its wrapping up phase.  We already have a [half-written draft](https://teorth.github.io/equational_theories/paper.pdf) of our results: there are several sections that still need to be contributed, but then it is "just" a matter of polishing and proofreading, then the paper can be submitted and the main phase of the project wound down.  (But the Github and Zulip channel will remain open, in case of any further queries, corrections, or spinoff projects.) 
 
-# Day 231 (May 14)
+# Day 231 (May 14, 2025)
 
 Updates are now more infrequent, given that the formalization phase of the project is largely complete.  In particular I will stop reporting on the dashboard statistics unless they change for one reason or another.
 
@@ -1417,3 +1417,10 @@ The writing of the paper (which is [now titled](https://leanprover.zulipchat.com
 After a long delay, we have [finally started](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Bump.20to.20v20.2E0-rc5/with/518092136) "bump"ing the version of Lean and Mathlib used in our project to the latest version.  It turns out that if one delays this procedure for too long, and the code base is large and complex, then there are a lot of minor (and not-so-minor) "breakages" that then need to be patched.  This is a potential issue in the long term when formalization has reached the point where we want to "cite" or otherwise incorporate proofs written in other repositories, with slightly different versions of Lean and Mathlib, into one's current project.  At some point, projects such as the Equational Theories Project will no longer be actively maintained, and their proofs, while still correct, will become gradually more incompatible with the latest versions of the core Lean libraries.  I [started a discussion thread](https://leanprover.zulipchat.com/#narrow/channel/219941-Machine-Learning-for-Theorem-Proving/topic/How.20close.20are.20we.20to.20semi-automated.20Mathlib.20bumping.3F) on how close we are as a community to automating the bumping process (which is perhaps the simplest case of the more general autoformalization problem), but we don't yet have a satisfactory long-term solution to this issue.
 
 Bruno Le Floch has [revived](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Twin.20pairs.20of.20equations) the topic of mysteriously "twinned" equations that came up at an earlier stage of the project, noting that the linear magma models can be used to at least partially illuminate this phenomenon.
+
+== Day 406 (Nov 5, 2025) ==
+
+After several months of low activity, we have made a final push towards getting the paper ready to be submitted to the arXiv, with many missing sections now contributed, and several rounds of careful proofreading and reproducing previous computations by many participants.  The unusually large number of coauthors (currently at 30) has made it somewhat challenging to [coordinate basic details](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Writing.20the.20paper) such as having everyone list their contact information and contributions to the project (and to agree upon how affiliations (or lack thereof) should be reported), but the decision to use a [https://github.com/teorth/equational_theories/blob/main/paper/contributions.md](contributions matrix) has helped significantly, as well as our reliance on the Github pull request mechanism to allow coauthors to self-report their contributions.  The paper now stands at 64 pages covering mathematical results, organizational frameworks, and use of various computer tools; it should be ready for submission within a few weeks.
+
+Some other events that happened since the last update.  Bruno Le Floch [located a single equational law](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/The.20.22modules.20over.20Gaussian.20integers.22.20law) to classify modules over the gaussian integers. I gave several talks on this project, including at the [Big Proof](https://www.newton.ac.uk/event/bprw03/) event at Cambridge ([slides](https://terrytao.wordpress.com/wp-content/uploads/2025/06/math-experiments.pdf)).  The equation commentaries (visible in [Equation Explorer](https://teorth.github.io/equational_theories/implications/)) have been greatly expanded, largely thanks to the efforts of Bruno and Fox Room.  [Some preliminary discussion](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Search.20space.20for.20.28EqX.20.E2.88.A7.20EqY.29.20.E2.86.92.20EqZ/with/475156731) was made on the feasibility of classifying compound implications of the form "Equations X and Y jointly imply Equation Z", but this will have to be a task for a future project. Bruno also [successfully shrank](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Shrinking.20the.20size-232.20magma.20for.20law.201518.20to.20size.2015) what had been the largest finite counterexample (of size 232) that had been used in the project to a mere 15, showing that there is still quite some room for improvement in many of the implications in the project. [Efforts have continued](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/FINITE.3A.20677.20-.3E.20255/with/497337336) on the notorious "Does equation 677 imply 255 for finite magmas?" question, though progress mostly still consists of reporting negative results.  Finally, the Equation Explorer is [in the process of being upgraded](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/.23848) to handle more equations than the additional 4694, and also incorporate some other UI improvements.
+
