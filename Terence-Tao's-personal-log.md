@@ -1418,7 +1418,7 @@ After a long delay, we have [finally started](https://leanprover.zulipchat.com/#
 
 Bruno Le Floch has [revived](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Twin.20pairs.20of.20equations) the topic of mysteriously "twinned" equations that came up at an earlier stage of the project, noting that the linear magma models can be used to at least partially illuminate this phenomenon.
 
-== Day 406 (Nov 5, 2025) ==
+# Day 406 (Nov 5, 2025) 
 
 After several months of low activity, we have made a final push towards getting the paper ready to be submitted to the arXiv, with many missing sections now contributed, and several rounds of careful proofreading and reproducing previous computations by many participants.  The unusually large number of coauthors (currently at 30) has made it somewhat challenging to [coordinate basic details](https://leanprover.zulipchat.com/#narrow/channel/458659-Equational/topic/Writing.20the.20paper) such as having everyone list their contact information and contributions to the project (and to agree upon how affiliations (or lack thereof) should be reported), but the decision to use a [https://github.com/teorth/equational_theories/blob/main/paper/contributions.md](contributions matrix) has helped significantly, as well as our reliance on the Github pull request mechanism to allow coauthors to self-report their contributions.  The paper now stands at 64 pages covering mathematical results, organizational frameworks, and use of various computer tools; it should be ready for submission within a few weeks.
 
